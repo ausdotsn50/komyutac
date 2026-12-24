@@ -3,8 +3,8 @@
 //   - the km of each landmark
 //   - the fares that the guide prints, at the rate that it prints
 //   - both fares at the current rate, for every pair of landmarks
-// Then it lists the five trips of each route, for a person to compare with
-// the screen. It writes nothing, and exits with 1 when a route has a problem.
+// Then it lists the five trips of each route, which pnpm data:trips-check
+// compares with the screen. It writes nothing, and exits with 1 when a route has a problem.
 //
 //   pnpm data:fares-check <folder holding the source files>
 //
@@ -23,8 +23,7 @@ const { manilaDate } = await import("../lib/dates");
 const { formatKm } = await import("../lib/distance");
 const { formatPeso } = await import("../lib/money");
 const { VEHICLE_WORDS } = await import("../lib/route-words");
-const { standInPins } = await import("../lib/route-line");
-const { checkTrips } = await import("./five-trips.mts");
+const { routeFiveTrips } = await import("./five-trips.mts");
 const { checkGuide, checkPairs, sameLandmarks } =
   await import("./guide-fares.mts");
 
@@ -111,18 +110,22 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   // Every guide of the route lists the same landmarks at the same km (the
   // check above), so each vehicle type's fares come from the same stops, at
   // the rate of its own type.
-  for (const { vehicle_class: vehicleClass } of route.fare_guides) {
+  const { standIns, vehicles } = routeFiveTrips({
+    route,
+    stops,
+    places,
+    line: routeRepository.routeLine(route),
+    periods,
+    tripDate,
+  });
+  for (const trips of vehicles) {
+    const { vehicleClass } = trips;
     const words = VEHICLE_WORDS[vehicleClass];
-    if (!periods.some((period) => period.vehicle_class === vehicleClass)) {
+    if (!trips.hasRate) {
       console.log(`     ${words}: no rate in data/fares.json, so no fare`);
       continue;
     }
-    const line = routeRepository.routeLine(route);
-    const standIns =
-      line && route.circuit_km !== undefined
-        ? standInPins(line, stops, places, route.circuit_km)
-        : [];
-    const app = {
+    const pairs = checkPairs({
       route,
       stops,
       places,
@@ -130,15 +133,14 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
       periods,
       tripDate,
       vehicleClass,
-    };
-    const pairs = checkPairs({ ...app, guide: own });
+      guide: own,
+    });
     report(
       `current rate, ${words}`,
       pairs.problems,
       `both fares agree for ${pairs.rides.length} pairs of landmarks (${pairs.wrongWay} more go the wrong way and have no fare)`,
     );
 
-    const trips = checkTrips(app);
     report(
       `five trips, ${words}`,
       trips.problems,

@@ -27,6 +27,7 @@
     "data:places": "node scripts/osm-places.mts",
     "data:status": "node --experimental-transform-types --disable-warning=ExperimentalWarning scripts/data-status.mts",
     "data:fares-check": "node --experimental-transform-types --disable-warning=ExperimentalWarning scripts/fare-check.mts",
+    "data:trips-check": "node --experimental-transform-types --disable-warning=ExperimentalWarning scripts/trips-check.mts",
     "icons": "node scripts/build-icons.mts",
     "icons:map": "node scripts/build-map-icons.mts"
   },
@@ -53,6 +54,7 @@
     "ionicons": "8.1.0",
     "lint-staged": "^17.6.0",
     "pbf": "5.1.2",
+    "playwright": "^1.66.1",
     "prettier": "^3.9.10",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "sharp": "0.35.5",

@@ -5,6 +5,8 @@
 // data/places.json. A new route needs its five trips here.
 import { tripBetween } from "../lib/distance";
 import { fare } from "../lib/fare";
+import { standInPins, type StandInPin } from "../lib/route-line";
+import type { Route, VehicleClass } from "../lib/schema";
 import { optionKey } from "../lib/trip-options";
 import { km, type Km } from "../lib/types";
 import {
@@ -132,7 +134,15 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
 };
 
 /** One of the five trips, as it should show on the trip page at `path`. */
-export type ExpectedTrip = RideFare & { kind: string; path: string };
+export type ExpectedTrip = RideFare & {
+  kind: string;
+  path: string;
+  /** The fare's source: the LTFRB guide of this vehicle type and rate. */
+  vehicleClass: VehicleClass;
+  effectiveFrom: string;
+  /** The rate shows a Provisional tag. */
+  provisional: boolean;
+};
 
 /**
  * The five trips of a route with the km written down and both fares at the
@@ -190,7 +200,67 @@ export function checkTrips({
       km: expected.km,
       regular: price.regular,
       discounted: price.discounted,
+      vehicleClass,
+      effectiveFrom: price.period.effective_from,
+      provisional: price.period.provisional,
     });
   }
   return { problems, rides };
+}
+
+/** The five trips of a route for one vehicle type, or none without a rate. */
+export type VehicleTrips = {
+  vehicleClass: VehicleClass;
+  hasRate: boolean;
+  problems: string[];
+  rides: ExpectedTrip[];
+};
+
+/**
+ * The five trips of a route for each of its vehicle types, at the rate of
+ * that type on the trip date. pnpm data:fares-check prints them, and
+ * pnpm data:trips-check compares them with the trip pages, so both use the
+ * same numbers. Also the stand-in pins, which the app uses to find a
+ * wrong-way trip.
+ */
+export function routeFiveTrips({
+  route,
+  stops,
+  places,
+  line,
+  periods,
+  tripDate,
+}: {
+  route: Pick<Route, "lptrp_no" | "circuit_km" | "fare_guides">;
+  line: Parameters<typeof standInPins>[0] | undefined;
+} & RouteData &
+  Omit<AppData, "vehicleClass" | "standIns">): {
+  standIns: StandInPin[];
+  vehicles: VehicleTrips[];
+} {
+  const standIns =
+    line && route.circuit_km !== undefined
+      ? standInPins(line, stops, places, route.circuit_km)
+      : [];
+  const vehicles = route.fare_guides.map(
+    ({ vehicle_class: vehicleClass }): VehicleTrips => {
+      if (!periods.some((period) => period.vehicle_class === vehicleClass)) {
+        return { vehicleClass, hasRate: false, problems: [], rides: [] };
+      }
+      return {
+        vehicleClass,
+        hasRate: true,
+        ...checkTrips({
+          route,
+          stops,
+          places,
+          standIns,
+          periods,
+          tripDate,
+          vehicleClass,
+        }),
+      };
+    },
+  );
+  return { standIns, vehicles };
 }

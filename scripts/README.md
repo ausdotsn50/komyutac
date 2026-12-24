@@ -18,6 +18,7 @@ A route goes through two stages (ADR 0025). In research, one agent for each rout
 - `pnpm data:places <sources>` updates which routes pass near each place on the map. Run it after the line changes.
 - `pnpm data:status` lists what each route still needs. When a route's status changes, update its row in `lib/route-status.test.ts`.
 - `pnpm data:fares-check <sources>` checks every fare of each route in `data/route-stops.json`. See "The fare check" below. A new route needs its five trips in `scripts/five-trips.mts` first.
+- `pnpm data:trips-check [<n>]` opens the five trips of each route, or of route `<n>`, in a browser, and compares each trip page with the fare check. See "The fare check" below.
 
 A route needs six parts to show in production:
 
@@ -126,7 +127,15 @@ Run `pnpm data:fares-check exclude/docs/data-sources` after the stops or the rat
 - The guide: the km of each landmark, and each printed fare at the rate printed on the same guide. The 2022 rate is read from the guide each time and never goes into `data/fares.json`.
 - The other guides of the route, such as the one for aircon modern jeepneys. A guide that lists other landmarks is named and not compared.
 - The current rate: both fares for each pair of landmarks, by the exact km, once for each vehicle type of the route that has a rate. A trip that goes the wrong way has no fare in the app, so it is only counted.
-- The five trips: that each one is a ride in the app with the km written down. It prints the km, both fares and the page of each trip for each vehicle type, to compare with the screen in `pnpm dev:preview`.
+- The five trips: that each one is a ride in the app with the km written down. It prints the km, both fares and the page of each trip for each vehicle type.
+
+Then run `pnpm data:trips-check`, or `pnpm data:trips-check <n>` for one route. It opens the page of each of the five trips in Chromium at a phone size, and compares what the screen shows with the same numbers:
+
+- the km
+- the regular and the discounted fare, which show together, each with 2 decimals
+- the fare guide that the fares come from, and the Provisional tag only while the rate is provisional
+
+It prints one line for each trip, and exits with 1 on any difference or an error on the page. It saves a screenshot of each page to `exclude/drafts/route-<n>-trips/`, for the final check. It builds the app with the routes in preview and starts it on a free port, which takes about a minute and a half. The build replaces the one in `.next`, so run `pnpm build` again before `pnpm start`. To use a preview that is already running, give its address with `--url http://localhost:3000`. A plain `pnpm dev` does not show the routes that are not complete. The first time, install the browser with `pnpm exec playwright install chromium`.
 
 The five trips are in `scripts/five-trips.mts`. Do not change them when the rate changes: only their km are written down, and the script works out the fares.
 

@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routeRepository } from "../lib/data";
 import { stopsOnPass, tripBetween } from "../lib/distance";
 import { km } from "../lib/types";
-import { checkTrips, FIVE_TRIPS } from "./five-trips.mts";
+import { checkTrips, FIVE_TRIPS, routeFiveTrips } from "./five-trips.mts";
 
 const places = routeRepository.places();
 const periods = routeRepository.farePeriods();
@@ -90,6 +90,9 @@ describe("checkTrips", () => {
       km: 8.8,
       regular: 2350,
       discounted: 1900,
+      vehicleClass: "traditional_puj",
+      effectiveFrom: "2026-09-28",
+      provisional: false,
     });
   });
 
@@ -135,5 +138,69 @@ describe("checkTrips", () => {
         vehicleClass,
       }).problems,
     ).toEqual(["No five trips are written down in scripts/five-trips.mts"]);
+  });
+});
+
+describe("routeFiveTrips", () => {
+  const tripDate = "2026-12-24";
+  const of = (lptrpNo: number, farePeriods = periods) => {
+    const { route, stops } = dataOf(lptrpNo);
+    return routeFiveTrips({
+      route,
+      stops,
+      places,
+      line: routeRepository.routeLine(route),
+      periods: farePeriods,
+      tripDate,
+    });
+  };
+
+  it("gives the five trips for each vehicle type of the route", () => {
+    const { vehicles } = of(7);
+    expect(vehicles.map((vehicle) => vehicle.vehicleClass)).toEqual([
+      "traditional_puj",
+      "aircon_modern_puj",
+    ]);
+    expect(vehicles.map((vehicle) => vehicle.rides.length)).toEqual([5, 5]);
+  });
+
+  it("gives the page, the km, both fares and the rate's source of a trip", () => {
+    const [traditional] = of(7).vehicles;
+    expect(traditional!.rides[1]).toEqual({
+      kind: "over 4 km",
+      from: "SaveMore",
+      to: "Robinsons Place Tacloban",
+      path: "/trip/savemore/robinsons-south/7-traditional",
+      km: 5,
+      regular: 1600,
+      discounted: 1275,
+      vehicleClass: "traditional_puj",
+      effectiveFrom: "2026-09-28",
+      provisional: false,
+    });
+  });
+
+  it("says when the rate is provisional", () => {
+    const provisional = periods.map((period) =>
+      period.vehicle_class === "aircon_modern_puj"
+        ? { ...period, provisional: true }
+        : period,
+    );
+    const [traditional, aircon] = of(7, provisional).vehicles;
+    expect(traditional!.rides.every((ride) => !ride.provisional)).toBe(true);
+    expect(aircon!.rides.every((ride) => ride.provisional)).toBe(true);
+  });
+
+  it("gives no trips for a vehicle type with no rate", () => {
+    const traditionalOnly = periods.filter(
+      (period) => period.vehicle_class === "traditional_puj",
+    );
+    const [, aircon] = of(8, traditionalOnly).vehicles;
+    expect(aircon).toEqual({
+      vehicleClass: "aircon_modern_puj",
+      hasRate: false,
+      problems: [],
+      rides: [],
+    });
   });
 });

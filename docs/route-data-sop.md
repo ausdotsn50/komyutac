@@ -134,7 +134,7 @@ Questions for LTFRB go together in one letter, and the person sends it. Flags an
 
 ## When the rate changes
 
-Add the new rate through `scripts/build-fares.mts`. Then do step 6 again for every live route, with the same five trips.
+Add the new rate through `scripts/build-fares.mts`. Then do step 6 again for every live route, with the same five trips: `pnpm data:fares-check`, then `pnpm data:trips-check`.
 
 ## Checklist for the route issue
 
