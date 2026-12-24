@@ -148,3 +148,5 @@ The fares that the guides print wrong are in `KNOWN_PRINT_ERRORS` in `scripts/gu
 - Overpass, the public OpenStreetMap query service, is often down on every mirror. Street names come from the map tiles in `public/map/tacloban.pmtiles` instead. Only `data:areas` uses Overpass, and its saved file keeps later runs repeatable.
 - The scripts run in Node directly. A script that imports `lib/` registers `scripts/lib-imports.mts` first and runs with `--experimental-transform-types`, as `data-status.mts` does. Scripts import each other's `.mts` files with the extension, as `./guide-places.mts`.
 - Place IDs for guide landmarks come from `guide-places.mts`, so the route builder and the pin drafts always agree. Add a new spelling of a known place there.
+- Each map street name gives exactly one route plan street name (`lptrpNameOf` in `route-streets.mts`). Where the route plan gives one map street several names, as with Luzon Avenue on route 1, T8 fails (#74).
+- Every pins file in `exclude/docs/data-sources/` counts as accepted pins, also for a route that is not in `GUIDE_ROUTES`. Route 11's hand pins stop the build of route 4 (#77).
