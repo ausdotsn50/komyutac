@@ -45,6 +45,28 @@ const RouteFareGuideSchema = z.strictObject({
 });
 export type RouteFareGuide = z.infer<typeof RouteFareGuideSchema>;
 
+// A short stretch (ADR 0026): from one landmark to a later one, by chainage,
+// the fare guide gives more km than the LPTRP's streets hold, and no pin can
+// fix it. The guide's km and fares stay as printed, and T11 compares the
+// stretch with road_km, the km of the LPTRP's streets, instead of the guide.
+// to_km can be the circuit, where the loop closes at km 0.
+const ShortStretchSchema = z
+  .strictObject({
+    from_km: distance,
+    to_km: length,
+    road_km: length,
+  })
+  .refine((stretch) => stretch.from_km < stretch.to_km, {
+    message: "from_km must come before to_km",
+    path: ["to_km"],
+  })
+  .refine((stretch) => stretch.road_km < stretch.to_km - stretch.from_km, {
+    message:
+      "road_km must be shorter than the guide's km from from_km to to_km: only a short stretch is named",
+    path: ["road_km"],
+  });
+export type ShortStretch = z.infer<typeof ShortStretchSchema>;
+
 // From the LPTRP (LTFRB MC 2024-035), except circuit_km and fare_guides,
 // which come from the LTFRB fare guides and are missing until one is
 // entered. The LPTRP's "PUJ Class 1" or "Class 2" is a vehicle size, not a
@@ -64,6 +86,7 @@ export const RouteSchema = z
     fare_guides: z.array(RouteFareGuideSchema).default([]),
     livery_colour: text.optional(),
     flags: z.array(text).default([]),
+    short_stretches: z.array(ShortStretchSchema).default([]),
   })
   .superRefine((route, ctx) => {
     const types = route.fare_guides.map((guide) => guide.vehicle_class);

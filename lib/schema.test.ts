@@ -127,6 +127,35 @@ describe("RouteSchema", () => {
     );
   });
 
+  // ADR 0026: a short stretch is where the guide gives more km than the road.
+  it("accepts a short stretch, and fills in none when there is none", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        short_stretches: [{ from_km: 9, to_km: 12, road_km: 1.73 }],
+      }),
+    ).toBe("");
+    expect(RouteSchema.parse(route7).short_stretches).toEqual([]);
+  });
+
+  it("rejects a short stretch whose road is not shorter than the guide", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        short_stretches: [{ from_km: 9, to_km: 12, road_km: 3 }],
+      }),
+    ).toContain("road_km must be shorter than the guide's km");
+  });
+
+  it("rejects a short stretch that ends before it starts", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        short_stretches: [{ from_km: 12, to_km: 9, road_km: 1 }],
+      }),
+    ).toContain("from_km must come before to_km");
+  });
+
   it("rejects a misspelt field instead of ignoring it", () => {
     const { circuit_km, ...rest } = route7;
     expect(

@@ -213,6 +213,32 @@ describe("parseDataset", () => {
     );
   });
 
+  it("accepts a short stretch between two landmarks, or back to km 0", () => {
+    const routes = [
+      {
+        ...route7,
+        short_stretches: [
+          { from_km: 2, to_km: 7, road_km: 4.5 },
+          { from_km: 12, to_km: 14, road_km: 1.5 },
+        ],
+      },
+    ];
+    expect(problems({ ...completeDataset(), routes })).toBe("");
+  });
+
+  it("rejects a short stretch whose ends aren't landmarks of the route", () => {
+    const routes = [
+      { ...route7, short_stretches: [{ from_km: 3, to_km: 9, road_km: 5 }] },
+    ];
+    const found = problems({ ...completeDataset(), routes });
+    expect(found).toContain(
+      "routes.json[0].short_stretches[0].from_km: route 7 has no landmark at km 3",
+    );
+    expect(found).toContain(
+      "routes.json[0].short_stretches[0].to_km: route 7 has no landmark at km 9",
+    );
+  });
+
   it("rejects two stops at the same km of a route", () => {
     const routeStops = [...route7Stops, { ...route7Stops[1], place_id: "nia" }];
     expect(problems({ ...completeDataset(), routeStops })).toContain(

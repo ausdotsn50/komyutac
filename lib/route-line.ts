@@ -4,8 +4,9 @@
 //   T9  the downtown loop runs once, one way, in the LPTRP's order
 //   T10 its length is within 0.5 km of the closer of the two official lengths
 //   T11 from each pinned landmark to the next, it is within 0.2 km of the guide,
-//       and each landmark with no pin has a stand-in pin on it
-// The limits are in ADR 0021.
+//       and each landmark with no pin has a stand-in pin on it; a short
+//       stretch the route names is within 0.2 km of the LPTRP's streets
+// The limits are in ADR 0021, and short stretches in ADR 0026.
 import { distanceKm, type LatLng } from "./geo";
 import type { Place, Route, RouteLine, RouteStop } from "./schema";
 import { km, type Km } from "./types";
@@ -277,6 +278,103 @@ export function lengthOffOfficial(
   return overKm === undefined ? compared : { ...compared, overKm };
 }
 
+/** A pinned landmark found along the line. */
+type LandmarkOnLine = { name: string; chainageKm: number; lineKm: number };
+
+/**
+ * T11 for the stretches between pinned landmarks. Each stretch is measured on
+ * its own, so a small difference doesn't add up along the route. The line is
+ * a loop: the last landmark's next one is the first, past the end of the line.
+ *
+ * A short stretch the route names (ADR 0026) is compared with its km on the
+ * LPTRP's streets instead of the guide's, as one stretch from end to end, and
+ * comes back as a flag when it passes. The stretches between the landmarks
+ * inside it aren't checked on their own: the guide's km don't fit there.
+ */
+function stretchResults(
+  route: Route,
+  line: RouteLine,
+  stops: readonly RouteStop[],
+  places: readonly Place[],
+): { problems: string[]; flags: string[] } {
+  const problems: string[] = [];
+  const flags: string[] = [];
+  const found: LandmarkOnLine[] = [];
+  for (const { stop, place, lineKm } of stopsAlongLine(line, stops, places)) {
+    if (lineKm === undefined) {
+      problems.push(`T11: ${place.name} isn't found along the line`);
+    } else {
+      found.push({ name: place.name, chainageKm: stop.chainage_km, lineKm });
+    }
+  }
+  const first = found[0];
+  if (first && found.length > 1 && route.circuit_km !== undefined) {
+    found.push({
+      name: first.name,
+      chainageKm: toMetre(first.chainageKm + route.circuit_km),
+      lineKm: first.lineKm + lineLengthKm(line),
+    });
+  }
+
+  const inShortStretch = (from: LandmarkOnLine, to: LandmarkOnLine) =>
+    route.short_stretches.some(
+      (stretch) =>
+        stretch.from_km <= from.chainageKm && to.chainageKm <= stretch.to_km,
+    );
+  found.slice(1).forEach((to, i) => {
+    const from = found[i]!;
+    if (inShortStretch(from, to)) return;
+    const onLineKm = to.lineKm - from.lineKm;
+    const inGuideKm = to.chainageKm - from.chainageKm;
+    const offKm = Math.abs(onLineKm - inGuideKm);
+    const overKm = kmOverLimit(offKm, STRETCH_TOLERANCE_KM);
+    if (overKm !== undefined) {
+      problems.push(
+        `T11: ${from.name} (km ${from.chainageKm}) to ${to.name} (km ${to.chainageKm}) is ${toMetre(onLineKm)} km along the line and ${toMetre(inGuideKm)} km in the fare guide, ${toMetre(offKm)} km apart (${overKm} km over the ${STRETCH_TOLERANCE_KM} km limit)`,
+      );
+    }
+  });
+
+  for (const stretch of route.short_stretches) {
+    const from = found.find((each) => each.chainageKm === stretch.from_km);
+    const to = found.find((each) => each.chainageKm === stretch.to_km);
+    if (!from || !to) {
+      problems.push(
+        `T11: the short stretch from km ${stretch.from_km} to km ${stretch.to_km} needs a pinned landmark at each end`,
+      );
+      continue;
+    }
+    const onLineKm = to.lineKm - from.lineKm;
+    const inGuideKm = toMetre(to.chainageKm - from.chainageKm);
+    const offKm = Math.abs(onLineKm - stretch.road_km);
+    const overKm = kmOverLimit(offKm, STRETCH_TOLERANCE_KM);
+    const what = `T11: ${from.name} (km ${from.chainageKm}) to ${to.name} (km ${to.chainageKm}) is a short stretch: ${toMetre(onLineKm)} km along the line`;
+    if (overKm === undefined) {
+      flags.push(
+        `${what}, ${inGuideKm} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (ADR 0026)`,
+      );
+    } else {
+      problems.push(
+        `${what} and ${stretch.road_km} km on the LPTRP's streets, ${toMetre(offKm)} km apart (${overKm} km over the ${STRETCH_TOLERANCE_KM} km limit)`,
+      );
+    }
+  }
+  return { problems, flags };
+}
+
+/**
+ * The short stretches of a route (ADR 0026) that pass T11, one line each, as
+ * flags for a person to see. Empty when the route names none.
+ */
+export function shortStretchFlags(
+  route: Route,
+  line: RouteLine,
+  stops: readonly RouteStop[],
+  places: readonly Place[],
+): string[] {
+  return stretchResults(route, line, stops, places).flags;
+}
+
 /**
  * What's wrong with a route's line, one line per problem, each starting with
  * the test it fails. Empty when the line passes T8 to T11.
@@ -331,37 +429,7 @@ export function lineProblems(
     );
   }
 
-  // T11. Each stretch is measured on its own, so a small difference doesn't
-  // add up along the route. The line is a loop: the last landmark's next one
-  // is the first, past the end of the line.
-  const found: { name: string; chainageKm: number; lineKm: number }[] = [];
-  for (const { stop, place, lineKm } of stopsAlongLine(line, stops, places)) {
-    if (lineKm === undefined) {
-      problems.push(`T11: ${place.name} isn't found along the line`);
-    } else {
-      found.push({ name: place.name, chainageKm: stop.chainage_km, lineKm });
-    }
-  }
-  const first = found[0];
-  if (first && found.length > 1 && route.circuit_km !== undefined) {
-    found.push({
-      name: first.name,
-      chainageKm: toMetre(first.chainageKm + route.circuit_km),
-      lineKm: first.lineKm + lengthKm,
-    });
-  }
-  found.slice(1).forEach((to, i) => {
-    const from = found[i]!;
-    const onLineKm = to.lineKm - from.lineKm;
-    const inGuideKm = to.chainageKm - from.chainageKm;
-    const offKm = Math.abs(onLineKm - inGuideKm);
-    const overKm = kmOverLimit(offKm, STRETCH_TOLERANCE_KM);
-    if (overKm !== undefined) {
-      problems.push(
-        `T11: ${from.name} (km ${from.chainageKm}) to ${to.name} (km ${to.chainageKm}) is ${toMetre(onLineKm)} km along the line and ${toMetre(inGuideKm)} km in the fare guide, ${toMetre(offKm)} km apart (${overKm} km over the ${STRETCH_TOLERANCE_KM} km limit)`,
-      );
-    }
-  });
+  problems.push(...stretchResults(route, line, stops, places).problems);
 
   // T11 for a landmark with no pin: a trip to it needs its stand-in pin to
   // judge the wrong way. A landmark passed both ways, such as Mikyu Mart at

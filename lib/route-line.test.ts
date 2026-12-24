@@ -6,6 +6,7 @@ import {
   lengthOffOfficial,
   lineLengthKm,
   lineProblems,
+  shortStretchFlags,
   standInPins,
   stopsAlongLine,
 } from "./route-line";
@@ -197,6 +198,139 @@ describe("lineProblems", () => {
     expect(problems).toEqual([
       "T11: Landmark 3 (km 2) to Landmark 1 (km 13.7) is 12.022 km along the line and 11.7 km in the fare guide, 0.322 km apart (0.122 km over the 0.2 km limit)",
     ]);
+  });
+});
+
+// ADR 0026: a stretch the route names as short is compared with the km of the
+// LPTRP's streets, and passes with a flag. The fixture's landmarks sit on its
+// way north at these line km; the circuit makes the last stretch, back to
+// Landmark 1, fit the guide.
+describe("lineProblems with a short stretch", () => {
+  const pinnedNorth = (
+    raw: ReturnType<typeof completeDataset>,
+    kms: number[],
+  ) => {
+    raw.places = kms.map((atKm, i) => ({
+      id: `landmark-${i + 1}`,
+      name: `Landmark ${i + 1}`,
+      coords: {
+        lat: 11.203314 + (atKm * (11.266266 - 11.203314)) / 7,
+        lng: 125.0016,
+        source: "manual",
+      },
+    }));
+    raw.routeStops = kms.map((_, i) => ({
+      ...route7Stops[0]!,
+      place_id: `landmark-${i + 1}`,
+      chainage_km: i,
+    }));
+  };
+  // Landmark 3 (km 2) to Landmark 4 (km 3) is 0.4 km on the line.
+  const shortAtTheEnd = (
+    raw: ReturnType<typeof completeDataset>,
+    shortStretches: { from_km: number; to_km: number; road_km: number }[],
+    kms = [0, 1, 2, 2.4],
+  ) => {
+    pinnedNorth(raw, kms);
+    raw.routes = [
+      {
+        ...route7,
+        circuit_km: 3 + 14.022 - kms[3]!,
+        short_stretches: shortStretches,
+      },
+    ];
+  };
+  const resultsWith = (
+    change: (raw: ReturnType<typeof completeDataset>) => void,
+  ) => {
+    const raw = completeDataset();
+    change(raw);
+    const { dataset, route, line } = parse(raw);
+    return {
+      problems: lineProblems(route, line, dataset.routeStops, dataset.places),
+      flags: shortStretchFlags(route, line, dataset.routeStops, dataset.places),
+    };
+  };
+
+  it("fails the stretch when the route names none, as before", () => {
+    expect(resultsWith((raw) => shortAtTheEnd(raw, [])).problems).toEqual([
+      "T11: Landmark 3 (km 2) to Landmark 4 (km 3) is 0.4 km along the line and 1 km in the fare guide, 0.6 km apart (0.4 km over the 0.2 km limit)",
+    ]);
+  });
+
+  it("passes a named short stretch, with a flag", () => {
+    const { problems, flags } = resultsWith((raw) =>
+      shortAtTheEnd(raw, [{ from_km: 2, to_km: 3, road_km: 0.4 }]),
+    );
+    expect(problems).toEqual([]);
+    expect(flags).toEqual([
+      "T11: Landmark 3 (km 2) to Landmark 4 (km 3) is a short stretch: 0.4 km along the line, 1 km in the fare guide and 0.4 km on the LPTRP's streets (ADR 0026)",
+    ]);
+  });
+
+  it("still fails a stretch outside it", () => {
+    // Landmark 1 to Landmark 2 is 1.5 km on the line and 1 km in the guide.
+    const { problems } = resultsWith((raw) =>
+      shortAtTheEnd(
+        raw,
+        [{ from_km: 2, to_km: 3, road_km: 0.4 }],
+        [0, 1.5, 2.5, 2.9],
+      ),
+    );
+    expect(problems).toEqual([
+      "T11: Landmark 1 (km 0) to Landmark 2 (km 1) is 1.5 km along the line and 1 km in the fare guide, 0.5 km apart (0.3 km over the 0.2 km limit)",
+    ]);
+  });
+
+  it("fails a short stretch more than 0.2 km off its km on the road", () => {
+    const { problems, flags } = resultsWith((raw) =>
+      shortAtTheEnd(raw, [{ from_km: 2, to_km: 3, road_km: 0.7 }]),
+    );
+    expect(problems).toEqual([
+      "T11: Landmark 3 (km 2) to Landmark 4 (km 3) is a short stretch: 0.4 km along the line and 0.7 km on the LPTRP's streets, 0.3 km apart (0.1 km over the 0.2 km limit)",
+    ]);
+    expect(flags).toEqual([]);
+  });
+
+  it("covers every stretch between the landmarks inside it", () => {
+    // Landmarks 2 to 4 are crowded into 0.6 km of line, and the guide gives 2.
+    const { problems, flags } = resultsWith((raw) =>
+      shortAtTheEnd(
+        raw,
+        [{ from_km: 1, to_km: 3, road_km: 0.6 }],
+        [0, 1, 1.3, 1.6],
+      ),
+    );
+    expect(problems).toEqual([]);
+    expect(flags).toHaveLength(1);
+  });
+
+  it("can end where the loop closes, at the km 0 landmark", () => {
+    // Landmark 3 (km 2) back to Landmark 1 is 12.022 km on the line, 13 in the guide.
+    const { problems, flags } = resultsWith((raw) => {
+      pinnedNorth(raw, [0, 1, 2]);
+      raw.routes = [
+        {
+          ...route7,
+          circuit_km: 15,
+          short_stretches: [{ from_km: 2, to_km: 15, road_km: 12.022 }],
+        },
+      ];
+    });
+    expect(problems).toEqual([]);
+    expect(flags).toEqual([
+      "T11: Landmark 3 (km 2) to Landmark 1 (km 15) is a short stretch: 12.022 km along the line, 13 km in the fare guide and 12.022 km on the LPTRP's streets (ADR 0026)",
+    ]);
+  });
+
+  it("fails a short stretch with no pin at one end", () => {
+    const { problems } = resultsWith((raw) => {
+      shortAtTheEnd(raw, [{ from_km: 2, to_km: 3, road_km: 0.4 }]);
+      delete (raw.places as { coords?: unknown }[])[3]!.coords;
+    });
+    expect(problems).toContain(
+      "T11: the short stretch from km 2 to km 3 needs a pinned landmark at each end",
+    );
   });
 });
 

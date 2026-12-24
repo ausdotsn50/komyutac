@@ -48,10 +48,22 @@ const NAMES_SEEN: Record<string, string[]> = {
 // Route 7 has two traditional guides with the same landmarks and km
 // (HVU429 and HVU766); it takes the first, and the fare check compares the
 // other.
+//
+// A short stretch (ADR 0026) is where the guide gives more km than the LPTRP's
+// streets hold, from one landmark to a later one, and no pin can fix it. It
+// names the chainage of both ends (`toKm` can be the circuit, where the loop
+// closes) and `roadKm`, the km of the LPTRP's streets between them. T11 then
+// compares that stretch with `roadKm`, and the route gets a flag. Name one
+// only when the sources disagree, never to pass a check.
 const GUIDES_FILE = "fare-matrices/guides.json";
+type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
 const GUIDE_ROUTES: Record<
   number,
-  { guides: { file: string; page: number }[]; inbound: 0 | 1 }
+  {
+    guides: { file: string; page: number }[];
+    inbound: 0 | 1;
+    shortStretches?: ShortStretch[];
+  }
 > = {
   7: {
     guides: [
@@ -509,6 +521,7 @@ function guideRouteRecord(
   const first = streets[0];
   const last = streets.at(-1);
   const official = entry.official_length_km;
+  const shortStretches = GUIDE_ROUTES[entry.lptrp_no]?.shortStretches ?? [];
   return {
     lptrp_no: entry.lptrp_no,
     name: entry.name,
@@ -535,7 +548,20 @@ function guideRouteRecord(
             `The LTFRB fare guide (plate ${guide.plate}) gives a ${guideCircuitKm} km circuit; the LPTRP gives ${official} km.`,
           ]
         : []),
+      ...shortStretches.map(
+        ({ fromKm, toKm, roadKm }) =>
+          `The LTFRB fare guide (plate ${guide.plate}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (ADR 0026).`,
+      ),
     ],
+    // Left out when there are none, so other routes' records don't change.
+    short_stretches:
+      shortStretches.length > 0
+        ? shortStretches.map(({ fromKm, toKm, roadKm }) => ({
+            from_km: fromKm,
+            to_km: toKm,
+            road_km: roadKm,
+          }))
+        : undefined,
   };
 }
 

@@ -208,6 +208,29 @@ export function parseDataset(raw: RawDataset): Dataset {
       );
     }
   });
+  // A short stretch (ADR 0026) runs between two of its route's landmarks.
+  // Its end can be the circuit, where the loop closes at the km 0 landmark.
+  routes.forEach((route, i) => {
+    const chainages = new Set<number>(
+      routeStops
+        .filter((stop) => stop.lptrp_no === route.lptrp_no)
+        .map((stop) => stop.chainage_km),
+    );
+    route.short_stretches.forEach((stretch, j) => {
+      const at = `${DATA_FILES.routes}[${i}].short_stretches[${j}]`;
+      if (!chainages.has(stretch.from_km)) {
+        problems.push(
+          `${at}.from_km: route ${route.lptrp_no} has no landmark at km ${stretch.from_km}`,
+        );
+      }
+      const closesLoop = stretch.to_km === route.circuit_km && chainages.has(0);
+      if (!chainages.has(stretch.to_km) && !closesLoop) {
+        problems.push(
+          `${at}.to_km: route ${route.lptrp_no} has no landmark at km ${stretch.to_km}`,
+        );
+      }
+    });
+  });
   for (const [stop, i] of duplicates(
     routeStops,
     (s) => `${s.lptrp_no} ${s.chainage_km}`,

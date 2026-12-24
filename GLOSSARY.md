@@ -24,6 +24,10 @@ _Avoid_: Own line, traced line
 The point of the **route line** at the km of a **landmark** that has no pin, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk. It is never saved, never shown on the map and never used for a fare.
 _Avoid_: Estimated pin, fake pin
 
+**Short stretch**:
+A part of a route, from one **landmark** to a later one, where the **fare guide** gives more km than the streets of the **route plan** hold. The guide's km and fares stay, the **route line** stays on the streets, and the route carries a flag (ADR 0026).
+_Avoid_: Gap, missing km
+
 **Rate**:
 The price that LTFRB sets for one **vehicle type** from a start date: a base fare for the first 4 km, then an amount for each km. A **fare guide** gives the km, and the rate turns them into pesos.
 _Avoid_: Fare table, which is the printed list of fares at one rate
