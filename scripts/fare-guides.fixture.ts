@@ -1,6 +1,7 @@
-// The printed rows of the LTFRB fare guides of routes 7 to 10, for tests. The
-// guides themselves are local files, so a test can't read them. The km, the
-// names and the fares are as printed, effective 3 October 2022.
+// The printed rows of the LTFRB fare guides of the route table, for tests.
+// The guides themselves are local files, so a test can't read them. The km,
+// the names and the fares are as printed, effective 3 October 2022. A route
+// build adds its guides here, and to GUIDES at the end.
 import type { FareGuide, GuideRow } from "./guide-fares.mts";
 
 type Row = [km: number, landmark: string, regular: string, discounted: string];
@@ -187,3 +188,26 @@ export const guide10: FareGuide = {
     },
   ],
 };
+
+/** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
+export type PlacedGuide = FareGuide & { file: string; page: number };
+
+// Every guide of the route table (GUIDE_ROUTES in scripts/build-routes.mts),
+// at its file and page. The tests write these into their copy of guides.json,
+// so the route builder and the fare check run on every route. A route build
+// adds its guides' printed rows here (docs/route-data-sop.md, step 6).
+export const GUIDES: readonly PlacedGuide[] = [
+  { ...guide7, file: "traditional", page: 1 },
+  { ...airconGuide7, file: "modern", page: 18 },
+  { ...guide8, file: "traditional", page: 3 },
+  // The aircon guide of route 8 prints the same landmarks and km.
+  {
+    ...guide8,
+    plate: "GAT7378",
+    vehicle_class: "aircon_modern_puj",
+    file: "modern",
+    page: 9,
+  },
+  { ...guide9, file: "traditional", page: 26 },
+  { ...guide10, file: "traditional", page: 22 },
+];

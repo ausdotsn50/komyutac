@@ -8,6 +8,7 @@ import {
   guide7,
   guide8,
   guide9,
+  GUIDES,
 } from "./fare-guides.fixture";
 import { checkGuide, checkPairs, sameLandmarks } from "./guide-fares.mts";
 
@@ -18,6 +19,22 @@ const dataOf = (lptrpNo: number) => {
     .find((candidate) => candidate.lptrp_no === lptrpNo)!;
   return { route, stops: routeRepository.routeStops(route) };
 };
+
+describe("the printed rows for tests", () => {
+  it("hold every guide of data/routes.json", () => {
+    const missing = routeRepository
+      .listRoutes({ includeIncomplete: true })
+      .flatMap((route) =>
+        route.fare_guides
+          .filter(({ plate }) => !GUIDES.some((guide) => guide.plate === plate))
+          .map(
+            ({ plate }) =>
+              `route ${route.lptrp_no}: copy the printed rows of guide ${plate} into GUIDES in scripts/fare-guides.fixture.ts`,
+          ),
+      );
+    expect(missing).toEqual([]);
+  });
+});
 
 describe("checkGuide", () => {
   it("gives ₱20.75 and ₱16.50 for Airport to SaveMore, 8.8 km, at the 2022 rate", () => {
@@ -31,12 +48,17 @@ describe("checkGuide", () => {
     });
   });
 
-  it.each([
-    [7, guide7],
-    [8, guide8],
-    [9, guide9],
-    [10, guide10],
-  ])("finds nothing wrong with route %i", (lptrpNo, guide) => {
+  // Each route with landmarks, against the guide its stops come from.
+  const built = routeRepository
+    .listRoutes({ includeIncomplete: true })
+    .map(
+      (route) => [route.lptrp_no, routeRepository.routeStops(route)] as const,
+    )
+    .filter(([, stops]) => stops.length > 0)
+    .map(([lptrpNo, stops]) => [lptrpNo, stops[0]!.matrix_plate] as const);
+
+  it.each(built)("finds nothing wrong with route %i", (lptrpNo, plate) => {
+    const guide = GUIDES.find((each) => each.plate === plate)!;
     const result = checkGuide({ ...dataOf(lptrpNo), guide });
     expect(result.problems).toEqual([]);
     expect(result.printErrors).toEqual([]);

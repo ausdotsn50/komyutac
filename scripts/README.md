@@ -145,6 +145,8 @@ It prints one line for each trip, and exits with 1 on any difference or an error
 
 The five trips are in `scripts/five-trips.mts`. Do not change them when the rate changes: only their km are written down, and the script works out the fares.
 
+The tests run the route builder and the fare check on a copy of `data/`, with the printed rows of every guide in `GUIDES` in `scripts/fare-guides.fixture.ts`. A new route copies its guides' rows there, at the file and page of `GUIDE_ROUTES`. If a guide is missing, the route builder stops with "no guide" in the tests, and a test names the guide. The route counts and each route's downtown end come from `data/`, so no test needs a hand edit.
+
 The fares that the guides print wrong are in `KNOWN_PRINT_ERRORS` in `scripts/guide-fares.mts`. The script shows them, and they do not make it fail. Add one only after you look at the guide itself.
 
 ## Pitfalls

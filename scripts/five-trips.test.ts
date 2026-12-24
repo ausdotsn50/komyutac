@@ -29,12 +29,17 @@ describe("the five trips", () => {
     (lptrpNo, { route, stops }) => {
       const [under, over, toDowntown, back, through] = FIVE_TRIPS[lptrpNo]!;
       const terminal = stops[0]!.place_id;
+      // The downtown end is where the guide's outbound direction starts.
+      const downtown = stops.find(
+        (stop) =>
+          stop.printed_direction === "outbound" && stop.printed_km === 0,
+      )!.place_id;
       expect(under.km).toBeLessThan(4);
       // Route 8 has no ride over 4 km.
       if (lptrpNo === 8) expect(over.kind).toBe("another pair");
       else expect(over.km).toBeGreaterThan(4);
-      expect([toDowntown.from, toDowntown.to]).toEqual([terminal, "savemore"]);
-      expect([back.from, back.to]).toEqual(["savemore", terminal]);
+      expect([toDowntown.from, toDowntown.to]).toEqual([terminal, downtown]);
+      expect([back.from, back.to]).toEqual([downtown, terminal]);
 
       const trip = tripBetween(
         stops,
@@ -47,7 +52,7 @@ describe("the five trips", () => {
         stopsOnPass(stops, trip.pass, route.circuit_km!)
           .slice(1, -1)
           .map((stop) => stop.place_id),
-      ).toContain("savemore");
+      ).toContain(downtown);
     },
   );
 

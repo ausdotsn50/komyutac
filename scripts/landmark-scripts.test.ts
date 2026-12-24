@@ -19,13 +19,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { routeRepository } from "../lib/data";
 import type { Place, Route } from "../lib/schema";
-import {
-  airconGuide7,
-  guide10,
-  guide7,
-  guide8,
-  guide9,
-} from "./fare-guides.fixture";
+import { GUIDES, type PlacedGuide } from "./fare-guides.fixture";
 import type { LandmarkList } from "./landmark-list.mts";
 import { pointOnRoad, type Position } from "./road-point.mts";
 
@@ -136,21 +130,7 @@ beforeEach(() => {
   );
   write(
     {
-      guides: [
-        { ...guide7, file: "traditional", page: 1 },
-        { ...airconGuide7, file: "modern", page: 18 },
-        { ...guide8, file: "traditional", page: 3 },
-        // The aircon guide of route 8 prints the same landmarks and km.
-        {
-          ...guide8,
-          plate: "GAT7378",
-          vehicle_class: "aircon_modern_puj",
-          file: "modern",
-          page: 9,
-        },
-        { ...guide9, file: "traditional", page: 26 },
-        { ...guide10, file: "traditional", page: 22 },
-      ].map((guide) => ({
+      guides: GUIDES.map((guide) => ({
         ...guide,
         case_no: routes
           .find(({ lptrp_no }) => lptrp_no === guide.lptrp_no)!
@@ -225,7 +205,7 @@ describe("pnpm data:routes", () => {
   });
 
   it("stops, and writes nothing, when another guide of the route gives a landmark other km", () => {
-    type Guides = { guides: (typeof airconGuide7 & { page: number })[] };
+    type Guides = { guides: PlacedGuide[] };
     const sources = read<Guides>("sources", "fare-matrices", "guides.json");
     const aircon = sources.guides.find(({ plate }) => plate === "HAG4664")!;
     // Mikyu Mart at km 1.5 from NIA, not km 1.

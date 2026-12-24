@@ -105,6 +105,8 @@ The agent writes the five trips of a new route in `scripts/five-trips.mts`, with
 
 If the guide has a part km, one of the five trips uses it. If a route is too short for one of them, take another pair of landmarks. The five trips stay the same for the life of the route.
 
+The agent copies the printed rows of each guide of the route into `GUIDES` in `scripts/fare-guides.fixture.ts`, with its file and page. The real guides are local files, so `pnpm check` compares the route's fares with these rows on every run. A test names each guide whose rows are missing.
+
 The agent commits the route. It shows in the preview, and not in production.
 
 ### 7. The final check (person)
@@ -147,6 +149,7 @@ Agent:
 - [ ] The road is drawn along the streets of the route plan.
 - [ ] Each landmark has a search result and, where the rule allows, a proposed result in the landmark list.
 - [ ] The final line goes through the pins and is within the limits.
+- [ ] The printed rows of each guide are in `scripts/fare-guides.fixture.ts`.
 - [ ] The fare check, `pnpm data:trips-check` and `pnpm check` pass.
 - [ ] The final check file is written.
 
