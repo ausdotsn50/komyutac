@@ -256,6 +256,35 @@ describe("pnpm data:routes", () => {
     );
   });
 
+  it("treats a landmark with a proposed result as a draft", () => {
+    write(
+      {
+        lptrp_no: 10,
+        landmarks: [
+          {
+            ...TEA_CUP_NOT_FOUND.landmarks[0],
+            state: "draft",
+            proposed: "not found",
+          },
+          {
+            id: "shell-gas-station-burayan",
+            name: "Shell Gas Station (Burayan)",
+            state: "draft",
+            proposed: "accepted",
+            sources: [{ kind: "OpenStreetMap", note: "a proposal note" }],
+          },
+        ],
+      },
+      "sources",
+      "route-10-landmarks.json",
+    );
+    const { status, stdout, stderr } = build();
+    expect(stderr).toBe("");
+    expect(status).toBe(0);
+    expect(stdout).not.toContain("not found: tea-cup-cafe");
+    expect(dataFiles(folder)).toEqual(dataFiles("."));
+  });
+
   it("writes no source note into data/", () => {
     const list = acceptedOn7();
     list.landmarks = list.landmarks.map((entry) =>

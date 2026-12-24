@@ -8,6 +8,8 @@ The source files are local only. Most scripts take their folder as an argument, 
 
 `docs/route-data-sop.md` has the steps for a route: their order, who does each one, the limits and the checklist. This section has only the commands.
 
+A route goes through two stages (ADR 0025). In research, one agent for each route writes only `exclude/drafts/route-<n>-*` files and runs none of the commands below that write `data/` or `scripts/`. Several routes can be in research at the same time. In the build, one route at a time, an agent adds the route to the tables and runs the commands. The build ends with `exclude/drafts/route-<n>-final-check.md`, for the one final check by a person. After that check, the agent writes the results into the landmark list and the pins file, runs `pnpm data:routes`, and traces again with `--checked-by-eye`.
+
 - `pnpm data:draw-road <n> <drafts>` draws the road of the route along the streets of the route plan, with no landmarks. For a new route, run `pnpm data:routes` first, to get its fare guide total. See "The road" below.
 - `pnpm data:draft-pins <n> <sources> <drafts>` drafts a pin for each fare-guide landmark that has no pin yet (ADR 0018). The route must be in the script's `ROUTE_GUIDES` table. The pins go on the road in `<drafts>/route-<n>-lptrp.geojson`, and the script stops when that file does not exist. A draft from an OpenStreetMap place, such as a place with the same name, a hint or the terminal, goes on the point of the road nearest to the place (ADR 0024). Open the link in `<drafts>/route-<n>-review-url.txt` to see the drafts. It also adds each draft to the landmark list of the route. See "The landmark list" below.
 - Accepted pins go in `<sources>/route-<n>-pins.geojson`. Keep the `id` of each pin. An accepted pin always wins over a draft. Each one also needs its source in the landmark list.
@@ -56,7 +58,7 @@ The limits that `pnpm data:status` checks (ADR 0021 and ADR 0022):
 
 ## The landmark list
 
-`<sources>/route-<n>-landmarks.json` says what happened to each landmark of route `<n>` (steps 3 and 4 of the SOP). It is a local file, and nothing in it goes into `data/` or the app.
+`<sources>/route-<n>-landmarks.json` says what happened to each landmark of route `<n>` (steps 3, 4 and 7 of the SOP). It is a local file, and nothing in it goes into `data/` or the app.
 
 ```json
 {
@@ -77,10 +79,23 @@ The limits that `pnpm data:status` checks (ADR 0021 and ADR 0022):
       "state": "not found",
       "date": "2026-12-21",
       "searched": ["OpenStreetMap", "Mapillary"]
+    },
+    {
+      "id": "fire-station",
+      "name": "Fire Station",
+      "state": "draft",
+      "proposed": "accepted",
+      "sources": [
+        { "kind": "OpenStreetMap", "note": "node/456, 80 m from the km" }
+      ]
     }
   ]
 }
 ```
+
+- A `draft` entry can hold the result that an agent proposes: `proposed` is `accepted` or `not found`, with the same `sources`, or `date` and `searched`, as the real result. The entry stays a draft. `pnpm data:routes` treats it as a draft, and the person gives the result in the final check.
+- The agent proposes `accepted` only for a landmark whose name matches exactly one OpenStreetMap place near the road. A different word order and extra words are allowed. The point of the road nearest to that place must also be within 0.2 km of the landmark's km. In any other case where a source shows the place, the agent proposes nothing and asks. The full rule is in step 4 of the SOP.
+- An agent never writes `visit` or `local knowledge` in a proposal.
 
 - The `kind` of a source is `OpenStreetMap`, `street photo`, `local page`, `visit`, `local knowledge` or `Google Maps`. The last one is never enough alone, and a note with a Google link counts as Google Maps too. Each kind needs a `note`, except `visit` and `local knowledge`.
 - Only the person writes `visit` or `local knowledge`. If you do not know the source of an accepted pin, leave `sources` empty (`[]`) and ask.

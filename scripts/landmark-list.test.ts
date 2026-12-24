@@ -24,6 +24,21 @@ const notFound = (id: string): Entry => ({
   date: "2026-12-21",
   searched: ["OpenStreetMap"],
 });
+const proposedAccepted = (id: string): Entry => ({
+  id,
+  name: id,
+  state: "draft",
+  proposed: "accepted",
+  sources: [{ kind: "OpenStreetMap", note: "way/1, 30 m from the pin" }],
+});
+const proposedNotFound = (id: string): Entry => ({
+  id,
+  name: id,
+  state: "draft",
+  proposed: "not found",
+  date: "2026-12-24",
+  searched: ["OpenStreetMap"],
+});
 const listOf = (lptrp_no: number, ...landmarks: Entry[]): LandmarkList => ({
   lptrp_no,
   landmarks,
@@ -74,6 +89,51 @@ describe("parseLandmarkList", () => {
     ).toContain("landmarks[0].searched");
   });
 
+  it("takes a draft with a proposed result and its evidence", () => {
+    const list = {
+      lptrp_no: 10,
+      landmarks: [
+        {
+          id: "police-station",
+          name: "Police Station",
+          state: "draft",
+          proposed: "accepted",
+          sources: [{ kind: "OpenStreetMap", note: "way/245305859, 40 m" }],
+        },
+        {
+          id: "tea-cup-cafe",
+          name: "Tea Cup Café",
+          state: "draft",
+          proposed: "not found",
+          date: "2026-12-24",
+          searched: ["OpenStreetMap", "Mapillary"],
+        },
+      ],
+    };
+    expect(parseLandmarkList(list, FILE)).toEqual({ list, problems: [] });
+  });
+
+  it("needs the same evidence for a proposal as for a result", () => {
+    const pin = { id: "old-terminal", name: "Old Terminal", state: "draft" };
+    expect(problemsOf({ ...pin, proposed: "accepted" })[0]).toContain(
+      "landmarks[0].sources",
+    );
+    expect(
+      problemsOf({ ...pin, proposed: "not found", date: "2026-12-24" })[0],
+    ).toContain("landmarks[0].searched");
+    expect(
+      problemsOf({
+        ...pin,
+        proposed: "accepted",
+        sources: [{ kind: "OpenStreetMap" }],
+      }),
+    ).toEqual([
+      'route-10-landmarks.json: "old-terminal" names OpenStreetMap as a source without a note',
+    ]);
+    expect(problemsOf({ ...pin, proposed: "maybe" })).toHaveLength(1);
+    expect(problemsOf({ ...pin, sources: [] })).toHaveLength(1);
+  });
+
   it("refuses a word it doesn't know, so a slip never passes as a result", () => {
     const pin = { id: "old-terminal", name: "Old Terminal" };
     expect(problemsOf({ ...pin, state: "notfound" })).toHaveLength(1);
@@ -115,6 +175,31 @@ describe("landmarkResults", () => {
     expect(problems).toEqual([]);
   });
 
+  it("keeps a proposed result a draft, with no sources", () => {
+    const { results, problems } = landmarkResults([
+      listOf(
+        10,
+        proposedAccepted("savemore"),
+        proposedNotFound("tea-cup-cafe"),
+      ),
+    ]);
+    expect(results.get("savemore")).toEqual({ state: "draft", sources: [] });
+    expect(results.get("tea-cup-cafe")).toEqual({
+      state: "draft",
+      sources: [],
+    });
+    expect(problems).toEqual([]);
+  });
+
+  it("lets the result in another list win over a proposal", () => {
+    const { results, problems } = landmarkResults([
+      listOf(10, proposedNotFound("savemore")),
+      listOf(7, accepted("savemore", { kind: "visit" })),
+    ]);
+    expect(results.get("savemore")?.state).toBe("accepted");
+    expect(problems).toEqual([]);
+  });
+
   it("finds two lists that disagree", () => {
     expect(
       landmarkResults([
@@ -151,6 +236,10 @@ describe("listProblems", () => {
       'route 10: the terminal "dzr-airport" can\'t be not found. Park the route.',
       'route 10: the downtown end "savemore" can\'t be not found. Park the route.',
     ]);
+  });
+
+  it("doesn't park a route whose terminal is only proposed as not found", () => {
+    expect(problemsOf(listOf(10, proposedNotFound("dzr-airport")))).toEqual([]);
   });
 
   it("finds a landmark that the route's fare guide doesn't have", () => {
@@ -224,6 +313,17 @@ describe("pinProblems", () => {
     expect(problemsOf(accepted("old-terminal", GOOGLE, OSM), "manual")).toEqual(
       [],
     );
+  });
+
+  it("stops an accepted pin whose landmark is only proposed as accepted", () => {
+    expect(problemsOf(proposedAccepted("old-terminal"), "manual")).toEqual([
+      '"old-terminal" has an accepted pin, but no landmark list accepts it with its source',
+    ]);
+  });
+
+  it("leaves the draft pin of a proposed result alone", () => {
+    expect(problemsOf(proposedAccepted("old-terminal"), "draft")).toEqual([]);
+    expect(problemsOf(proposedNotFound("old-terminal"), "draft")).toEqual([]);
   });
 
   it("lets a not found landmark have no pin, or a draft that is left over", () => {

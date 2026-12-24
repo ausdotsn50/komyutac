@@ -1,8 +1,9 @@
 // The landmark list of a route: what happened to each of its landmarks (ADR
-// 0018; docs/route-data-sop.md, steps 3 and 4). One local working file per
-// route in the sources folder, route-<n>-landmarks.json. The pin script adds
-// drafts to it, a person writes the results, and the route builder checks the
-// pins against it. Nothing in it goes into data/ or the app.
+// 0018, ADR 0025; docs/route-data-sop.md, steps 3, 4 and 7). One local
+// working file per route in the sources folder, route-<n>-landmarks.json.
+// The pin script adds drafts to it, an agent proposes a result in a draft, a
+// person writes the results, and the route builder checks the pins against
+// it. Nothing in it goes into data/ or the app.
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import * as z from "zod";
@@ -24,23 +25,45 @@ const SourceSchema = z.strictObject({
 });
 
 const landmark = { id: z.string().min(1), name: z.string().min(1) };
+const acceptedEvidence = {
+  // Empty while nobody has said where the pin comes from. The route builder
+  // stops on it.
+  sources: z.array(SourceSchema),
+};
+const notFoundEvidence = {
+  date: z.iso.date(),
+  searched: z.array(z.string().min(1)).min(1),
+};
+const draft = { ...landmark, state: z.literal("draft") };
 const LandmarkListSchema = z.strictObject({
   lptrp_no: z.int(),
   landmarks: z.array(
     z.discriminatedUnion("state", [
-      z.strictObject({ ...landmark, state: z.literal("draft") }),
+      // A draft can hold the result that an agent proposes, with the same
+      // evidence as the real result. It stays a draft until a person gives
+      // the landmark its result (ADR 0025).
+      z.discriminatedUnion("proposed", [
+        z.strictObject({ ...draft, proposed: z.undefined().optional() }),
+        z.strictObject({
+          ...draft,
+          proposed: z.literal("accepted"),
+          ...acceptedEvidence,
+        }),
+        z.strictObject({
+          ...draft,
+          proposed: z.literal("not found"),
+          ...notFoundEvidence,
+        }),
+      ]),
       z.strictObject({
         ...landmark,
         state: z.literal("accepted"),
-        // Empty while nobody has said where the pin comes from. The route
-        // builder stops on it.
-        sources: z.array(SourceSchema),
+        ...acceptedEvidence,
       }),
       z.strictObject({
         ...landmark,
         state: z.literal("not found"),
-        date: z.iso.date(),
-        searched: z.array(z.string().min(1)).min(1),
+        ...notFoundEvidence,
       }),
     ]),
   ),
@@ -71,7 +94,7 @@ export function parseLandmarkList(
       problems.push(`${file}: "${entry.id}" is listed twice`);
     }
     seen.add(entry.id);
-    if (entry.state !== "accepted") continue;
+    if (!("sources" in entry)) continue;
     for (const { kind, note } of entry.sources) {
       if (note === undefined && !FIRST_HAND.includes(kind)) {
         problems.push(
