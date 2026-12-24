@@ -6,7 +6,9 @@ import { formatDate } from "../lib/dates";
 import { formatKm } from "../lib/distance";
 import { formatPeso } from "../lib/money";
 import { VEHICLE_WORDS } from "../lib/route-words";
+import type { Centavos } from "../lib/types";
 import type { ExpectedTrip } from "./five-trips.mts";
+import { toCentavos } from "./guide-fares.mts";
 
 /** The text a browser shows on a trip page, with each tab open. */
 export type TripPageText = { fareTab: string; infoTab: string };
@@ -18,10 +20,8 @@ const fareAfter = (text: string, label: string) =>
   new RegExp(String.raw`${label}\s+(${PESO})`).exec(text)?.[1];
 
 /** "₱14.00" in centavos, or undefined when it doesn't have 2 decimals. */
-const twoDecimals = (shown: string) =>
-  /^₱\d+\.\d{2}$/.test(shown)
-    ? Math.round(Number(shown.slice(1)) * 100)
-    : undefined;
+const twoDecimals = (shown: string): Centavos | undefined =>
+  /^₱\d+\.\d{2}$/.test(shown) ? toCentavos(shown.slice(1)) : undefined;
 
 /**
  * Where the page says its fares come from, in its small print: "LTFRB
@@ -112,4 +112,38 @@ export function checkTripPage(
   }
 
   return problems;
+}
+
+/** What pnpm data:trips-check counted over all its routes. */
+export type TripsCount = {
+  /** Trip pages opened in the browser. */
+  pagesChecked: number;
+  /** Trip pages that showed their trip as expected. */
+  pagesSame: number;
+  /** Problems with the five trips themselves, before any page opens. */
+  fiveTripProblems: number;
+};
+
+/**
+ * The last lines of pnpm data:trips-check, and whether it fails: on any page
+ * that differs, any problem with the five trips, or no page checked at all.
+ */
+export function tripsSummary({
+  pagesChecked,
+  pagesSame,
+  fiveTripProblems,
+}: TripsCount): { lines: string[]; failed: boolean } {
+  const lines = [
+    `${pagesSame} of ${pagesChecked} trip pages show as expected.`,
+  ];
+  if (fiveTripProblems > 0) {
+    lines.push(
+      `${fiveTripProblems} ${fiveTripProblems === 1 ? "problem" : "problems"} with the five trips.`,
+    );
+  }
+  return {
+    lines,
+    failed:
+      pagesChecked === 0 || pagesSame < pagesChecked || fiveTripProblems > 0,
+  };
 }

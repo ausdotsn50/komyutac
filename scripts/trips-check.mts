@@ -27,7 +27,7 @@ const { formatKm } = await import("../lib/distance");
 const { formatPeso } = await import("../lib/money");
 const { VEHICLE_WORDS } = await import("../lib/route-words");
 const { routeFiveTrips } = await import("./five-trips.mts");
-const { checkTripPage } = await import("./trip-page.mts");
+const { checkTripPage, tripsSummary } = await import("./trip-page.mts");
 
 const USAGE =
   "Usage: pnpm data:trips-check [<n>] [--url <address of a running preview>]";
@@ -146,8 +146,9 @@ process.once("SIGINT", () => {
   process.exit(130);
 });
 
-let checked = 0;
-let same = 0;
+let pagesChecked = 0;
+let pagesSame = 0;
+let fiveTripProblems = 0;
 try {
   let url = values.url?.replace(/\/$/, "");
   if (!url) ({ url, server } = await startPreview());
@@ -181,13 +182,13 @@ try {
       }
       console.log(`     ${words}, on ${tripDate}`);
       for (const problem of trips.problems) {
-        checked += 1;
+        fiveTripProblems += 1;
         console.log(`       differs  ${problem}`);
       }
       const names = trips.rides.map((ride) => `${ride.from} to ${ride.to}`);
       const width = Math.max(...names.map((name) => name.length));
       for (const [i, ride] of trips.rides.entries()) {
-        checked += 1;
+        pagesChecked += 1;
         const problems: string[] = [];
         const page = await context.newPage();
         page.on("pageerror", (error) =>
@@ -227,7 +228,7 @@ try {
         }
         await page.close();
 
-        if (problems.length === 0) same += 1;
+        if (problems.length === 0) pagesSame += 1;
         console.log(
           `       ${problems.length === 0 ? "same   " : "differs"}  ${ride.kind.padEnd(21)}  ${names[i]!.padEnd(width)}  ${`${formatKm(ride.km)} km`.padStart(6)}  ${formatPeso(ride.regular)} and ${formatPeso(ride.discounted)}  ${ride.path}`,
         );
@@ -242,5 +243,6 @@ try {
   stopServer(server);
 }
 
-console.log(`\n${same} of ${checked} trips show as expected.`);
-if (checked === 0 || same < checked) process.exitCode = 1;
+const summary = tripsSummary({ pagesChecked, pagesSame, fiveTripProblems });
+console.log(`\n${summary.lines.join("\n")}`);
+if (summary.failed) process.exitCode = 1;

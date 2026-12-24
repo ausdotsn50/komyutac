@@ -5,7 +5,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { ExpectedTrip } from "./five-trips.mts";
-import { checkTripPage } from "./trip-page.mts";
+import { checkTripPage, tripsSummary } from "./trip-page.mts";
 import { centavos, km } from "../lib/types";
 
 const SOURCE =
@@ -109,5 +109,36 @@ describe("checkTripPage", () => {
     expect(checkTripPage(expected, tagged)).toEqual([
       "the screen shows a Provisional tag, and the rate is not provisional",
     ]);
+  });
+});
+
+describe("tripsSummary", () => {
+  it("counts trip pages apart from problems with the five trips", () => {
+    expect(
+      tripsSummary({ pagesChecked: 5, pagesSame: 5, fiveTripProblems: 2 }),
+    ).toEqual({
+      lines: [
+        "5 of 5 trip pages show as expected.",
+        "2 problems with the five trips.",
+      ],
+      failed: true,
+    });
+  });
+
+  it("passes only when every page shows its trip and the trips have no problem", () => {
+    expect(
+      tripsSummary({ pagesChecked: 5, pagesSame: 5, fiveTripProblems: 0 }),
+    ).toEqual({
+      lines: ["5 of 5 trip pages show as expected."],
+      failed: false,
+    });
+    expect(
+      tripsSummary({ pagesChecked: 5, pagesSame: 4, fiveTripProblems: 0 })
+        .failed,
+    ).toBe(true);
+    expect(
+      tripsSummary({ pagesChecked: 0, pagesSame: 0, fiveTripProblems: 0 })
+        .failed,
+    ).toBe(true);
   });
 });

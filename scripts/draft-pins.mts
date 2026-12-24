@@ -7,7 +7,8 @@
 // <sources> holds the transcribed fare guides (fare-matrices/guides.json)
 // and the accepted pins files; <drafts> holds the working files: the road of
 // the route along its LPTRP streets, and the review files. The road comes from
-// scripts/draw-road.mts, and a person checks it first. Without it, this stops.
+// scripts/draw-road.mts, and a person checks it in the final check (ADR 0025).
+// Without it, this stops.
 //
 // 1. The landmarks and km come from the route's fare guide (guides.json).
 // 2. Anchors are the landmarks that already have a pin (route 7's pins, the
@@ -105,7 +106,7 @@ if (!config)
 const roadFile = join(DRAFTS, `route-${lptrpNo}-lptrp.geojson`);
 if (!existsSync(roadFile))
   throw new Error(
-    `Route ${lptrpNo} has no road yet: ${roadFile} does not exist. Draw it first with pnpm data:draw-road ${lptrpNo} ${DRAFTS}, and check it by eye`,
+    `Route ${lptrpNo} has no road yet: ${roadFile} does not exist. Draw it first with pnpm data:draw-road ${lptrpNo} ${DRAFTS}. A person checks it in the final check`,
   );
 
 const guides = JSON.parse(

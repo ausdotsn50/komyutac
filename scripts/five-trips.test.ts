@@ -1,5 +1,6 @@
-// The five trips of each route, as rides in the app. What a person compares
-// with the screen must be a trip that the app gives a fare for.
+// The five trips of each route, as rides in the app. What pnpm
+// data:trips-check compares with the screen must be a trip that the app gives
+// a fare for.
 import { describe, expect, it } from "vitest";
 
 import { routeRepository } from "../lib/data";

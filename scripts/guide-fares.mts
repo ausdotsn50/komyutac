@@ -38,7 +38,8 @@ export type RouteData = {
   stops: readonly RouteStop[];
 };
 
-const toCentavos = (pesos: string): Centavos =>
+/** Pesos as printed, "20.75", in centavos. */
+export const toCentavos = (pesos: string): Centavos =>
   centavos(Math.round(Number(pesos) * 100));
 
 /**

@@ -1,12 +1,12 @@
-// The five trips of each route that a person compares with the screen
-// (docs/route-data-sop.md, step 6). They stay the same for the life of the
+// The five trips of each route, which pnpm data:trips-check compares with the
+// screen (docs/route-data-sop.md, step 6). They stay the same for the life of the
 // route, so the same trips are checked again after every rate change. That is
 // why the km are written down and the fares are not. The IDs are from
 // data/places.json. A new route needs its five trips here.
 import { tripBetween } from "../lib/distance";
 import { fare } from "../lib/fare";
 import { standInPins, type StandInPin } from "../lib/route-line";
-import type { Route, VehicleClass } from "../lib/schema";
+import type { Route, RouteLine, VehicleClass } from "../lib/schema";
 import { optionKey } from "../lib/trip-options";
 import { km, type Km } from "../lib/types";
 import {
@@ -232,7 +232,7 @@ export function routeFiveTrips({
   tripDate,
 }: {
   route: Pick<Route, "lptrp_no" | "circuit_km" | "fare_guides">;
-  line: Parameters<typeof standInPins>[0] | undefined;
+  line: RouteLine | undefined;
 } & RouteData &
   Omit<AppData, "vehicleClass" | "standIns">): {
   standIns: StandInPin[];
