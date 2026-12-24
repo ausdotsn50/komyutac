@@ -8,9 +8,8 @@ import { Tag } from "./Tag";
  * Each LTFRB fare guide, as the LTFRB shares it, by vehicle class. The
  * traditional PUJ guide effective 2026-09-28 holds both of its periods: the
  * new rate, and the old one in its "OLD FARE RATE" columns. The aircon
- * modern guide is the copy that another site links to: its rate stays
- * Provisional until a person finds it on the LTFRB website. A class without
- * a guide here is named without a link.
+ * modern guide is the same file as the one on the LTFRB fare rates page
+ * (#66). A class without a guide here is named without a link.
  */
 export const FARE_GUIDE_URLS: Partial<
   Record<FarePeriod["vehicle_class"], string>

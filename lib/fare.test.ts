@@ -24,11 +24,11 @@ describe("data/fares.json", () => {
     ]);
   });
 
-  // Nobody has found the aircon guide on the LTFRB website yet (#40).
-  it("marks only the aircon modern rate as provisional", () => {
+  // Every guide is on the LTFRB website: the aircon one matched our copy (#66).
+  it("marks no rate as provisional", () => {
     expect(
       periods.filter((period) => period.provisional).map((period) => period.id),
-    ).toEqual(["aircon-modern-2026-09-28"]);
+    ).toEqual([]);
   });
 
   // The formula prices a part km, so it must agree with every printed row.

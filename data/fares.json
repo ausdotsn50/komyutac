@@ -545,7 +545,7 @@
     "effective_from": "2026-09-28",
     "source": "Transcribed from the 'NEW FARE RATE' columns.",
     "table_origin": "transcribed",
-    "provisional": true,
+    "provisional": false,
     "base_km": 4,
     "rounding_step": 25,
     "regular": {

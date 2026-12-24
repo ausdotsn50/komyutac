@@ -47,6 +47,12 @@ const airconFiveKm = fare(
   "2026-10-24",
 );
 if (!airconFiveKm) throw new Error("no aircon fare");
+// No rate in data/ is provisional since the aircon guide was found on the
+// LTFRB website (#66), so the tests of the tag make one.
+const provisionalFiveKm = {
+  ...airconFiveKm,
+  period: { ...airconFiveKm.period, provisional: true },
+};
 
 describe("RouteOptionCard", () => {
   const card = (
@@ -99,7 +105,7 @@ describe("RouteOptionCard", () => {
         route={route}
         optionKey="7-aircon-modern"
         vehicleClass="aircon_modern_puj"
-        fare={airconFiveKm}
+        fare={provisionalFiveKm}
         rideKm={km(5)}
       />,
     );
@@ -110,6 +116,17 @@ describe("RouteOptionCard", () => {
       /<p id="option-7-aircon-modern-fare"[^>]*><span class="[^"]*text-sail[^"]*">Provisional<\/span> <span class="caption text-muted">Regular<\/span> <span[^>]*>₱19\.50<\/span>/,
     );
     expect(card()).not.toContain("Provisional");
+    expect(
+      renderToStaticMarkup(
+        <RouteOptionCard
+          route={route}
+          optionKey="7-aircon-modern"
+          vehicleClass="aircon_modern_puj"
+          fare={airconFiveKm}
+          rideKm={km(5)}
+        />,
+      ),
+    ).not.toContain("Provisional");
   });
 
   it("says “About” when the km comes from a place's point on the route", () => {
@@ -365,7 +382,7 @@ describe("FareSource", () => {
     );
   });
 
-  it("links the aircon modern guide, and tags its provisional rate", () => {
+  it("links the aircon modern guide, and tags a provisional rate", () => {
     const aircon = renderToStaticMarkup(
       <FareSource periods={[airconFiveKm.period]} />,
     );
@@ -373,6 +390,13 @@ describe("FareSource", () => {
       'href="https://drive.google.com/file/d/1xBNN-_KPeCwPeeYd4cAx1UtB2wMbA9NO/view"',
     );
     expect(aircon.replace(/<[^>]+>/g, "")).toBe(
+      "Fares: LTFRB aircon modern PUJ fare guide (PDF), opens in a new tab, effective 28 Sep 2026",
+    );
+    expect(
+      renderToStaticMarkup(
+        <FareSource periods={[provisionalFiveKm.period]} />,
+      ).replace(/<[^>]+>/g, ""),
+    ).toBe(
       "Fares: LTFRB aircon modern PUJ fare guide (PDF), opens in a new tab, effective 28 Sep 2026 Provisional",
     );
     expect(text).not.toContain("Provisional");

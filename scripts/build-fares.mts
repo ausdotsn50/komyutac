@@ -43,8 +43,10 @@ function toRoundingStep(rounding: string): number {
  * The periods whose guide nobody has found on the LTFRB website yet
  * (https://ltfrb.gov.ph/fare-rates/). Their fares show a Provisional tag.
  * Take a period out of this list once a person finds the same guide there.
+ * The aircon modern rate of 2026-09-28 left it when the guide on that page
+ * matched our copy byte for byte (#66).
  */
-const PROVISIONAL = new Set(["aircon-modern-2026-09-28"]);
+const PROVISIONAL = new Set<string>();
 
 const toRates = (rates: SourceRates) => ({
   base: toCentavos(rates.base_fare),

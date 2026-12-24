@@ -101,10 +101,16 @@ describe("TripFare", () => {
 describe("TripFare at a provisional rate", () => {
   const aircon = fare(periods, km(5), "aircon_modern_puj", "2026-11-02");
   if (!aircon) throw new Error("no aircon fare");
+  // No rate in data/ is provisional since the aircon guide was found on the
+  // LTFRB website (#66), so the test makes one.
+  const provisional = {
+    ...aircon,
+    period: { ...aircon.period, provisional: true },
+  };
 
   it("tags the fares Provisional under them", () => {
     const html = renderToStaticMarkup(
-      <TripFare fare={aircon} rideKm={km(5)} estimated={false} />,
+      <TripFare fare={provisional} rideKm={km(5)} estimated={false} />,
     );
     expect(text(html)).toMatch(
       /^RegularEveryone else₱19\.50Discounted, 20% offStudent, senior, PWD₱15\.50Provisional/,
@@ -112,6 +118,11 @@ describe("TripFare at a provisional rate", () => {
     expect(
       renderToStaticMarkup(
         <TripFare fare={fiveKm} rideKm={km(5)} estimated={false} />,
+      ),
+    ).not.toContain("Provisional");
+    expect(
+      renderToStaticMarkup(
+        <TripFare fare={aircon} rideKm={km(5)} estimated={false} />,
       ),
     ).not.toContain("Provisional");
   });
