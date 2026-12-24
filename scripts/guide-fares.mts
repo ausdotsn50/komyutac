@@ -13,6 +13,7 @@ import type {
   VehicleClass,
 } from "../lib/schema";
 import { centavos, type Centavos, type Km } from "../lib/types";
+import { outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
 
 export type GuideRow = {
@@ -161,8 +162,11 @@ function guideLoop(guide: FareGuide, startPlaceId: string | undefined) {
   const outbound = guide.directions.find(({ rows }) => rows !== inbound)?.rows;
   if (!inbound || !outbound) return undefined;
 
-  const inboundKm = inbound.at(-1)!.km;
-  // A direction's last row is the other direction's first one, so it is left
+  // Outbound starts where inbound ends, or before it where the two overlap
+  // downtown (ADR 0028).
+  const outboundKm = outboundStartKm(inbound, outbound);
+  if (outboundKm === undefined) return undefined;
+  // A direction's last row is a row of the other direction, so it is left
   // out. Whole metres, so 3.9 + 1 is 4.9.
   const stopsOf = (
     rows: GuideRow[],
@@ -179,10 +183,10 @@ function guideLoop(guide: FareGuide, startPlaceId: string | undefined) {
   return {
     inbound,
     outbound,
-    circuitKm: toMetre(inboundKm + outbound.at(-1)!.km),
+    circuitKm: toMetre(outboundKm + outbound.at(-1)!.km),
     stops: [
       ...stopsOf(inbound, "inbound", 0),
-      ...stopsOf(outbound, "outbound", inboundKm),
+      ...stopsOf(outbound, "outbound", outboundKm),
     ],
   };
 }
@@ -226,7 +230,7 @@ export function checkGuide({
   const loop = guideLoop(guide, stops[0]?.place_id);
   if (!loop) {
     problems.push(
-      `No direction of the guide starts at ${stops[0]?.place_id}, the start of the route`,
+      `No direction of the guide starts at ${stops[0]?.place_id}, the start of the route, or its outbound doesn't pass where its inbound ends`,
     );
     return { problems, printErrors, fares };
   }

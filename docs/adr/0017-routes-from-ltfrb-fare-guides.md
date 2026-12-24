@@ -1,6 +1,6 @@
 # Routes take their landmarks and km from the LTFRB fare guides
 
-Status: accepted, 2026-12-20
+Status: accepted, 2026-12-20. ADR 0028 lets the second direction start before the end of the first, where the two overlap downtown.
 
 Each number on a route has one source:
 

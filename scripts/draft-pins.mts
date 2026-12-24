@@ -29,6 +29,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+import { outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
 import {
   landmarkListFile,
@@ -118,19 +119,23 @@ const guide = guides.find(
 if (!guide) throw new Error(`No guide ${config.file} p. ${config.page}`);
 const inbound = guide.directions[config.inbound]!;
 const outbound = guide.directions[1 - config.inbound]!;
-const inboundKm = inbound.rows.at(-1)!.km;
-const circuitKm = Number((inboundKm + outbound.rows.at(-1)!.km).toFixed(3));
+const outboundKm = outboundStartKm(inbound.rows, outbound.rows);
+if (outboundKm === undefined)
+  throw new Error(
+    `Guide ${config.file} p. ${config.page}: its outbound doesn't pass where its inbound ends`,
+  );
+const circuitKm = Number((outboundKm + outbound.rows.at(-1)!.km).toFixed(3));
 
 // Each landmark at its chainage: inbound rows from km 0 at the terminal,
-// outbound rows from the end of inbound (ADR 0017). A direction's last row
-// is the other's first, so it's left out.
+// outbound rows from where outbound starts (ADR 0017, ADR 0028). A
+// direction's last row is a row of the other, so it's left out.
 const stops = [
   ...inbound.rows
     .slice(0, -1)
     .map((row) => ({ ...row, chainage: row.km, direction: "inbound" })),
   ...outbound.rows.slice(0, -1).map((row) => ({
     ...row,
-    chainage: Number((inboundKm + row.km).toFixed(3)),
+    chainage: Number((outboundKm + row.km).toFixed(3)),
     direction: "outbound",
   })),
 ].map((stop) => ({

@@ -131,7 +131,68 @@ describe("checkGuide", () => {
 
   it("finds a guide that doesn't start where the route starts", () => {
     expect(checkGuide({ ...dataOf(8), guide: guide9 }).problems).toEqual([
-      "No direction of the guide starts at new-bus-terminal, the start of the route",
+      "No direction of the guide starts at new-bus-terminal, the start of the route, or its outbound doesn't pass where its inbound ends",
+    ]);
+  });
+
+  // ADR 0028: as on route 3, inbound ends at the market, and outbound starts
+  // 1 km before it, at the corner. The corner is km 1.5 of the loop.
+  it("checks a guide whose two directions overlap downtown", () => {
+    const row = (km: number, landmark: string) => ({
+      km,
+      landmark,
+      regular_printed: km === 0 ? "0.00" : "12.00",
+      discounted_printed: km === 0 ? "0.00" : "9.50",
+    });
+    const guide = {
+      ...guide8,
+      directions: [
+        { rows: [row(0, "Terminal"), row(1, "School"), row(2.5, "Market")] },
+        {
+          rows: [
+            row(0, "Corner"),
+            row(1, "Market"),
+            row(2, "Church"),
+            row(3, "Terminal"),
+          ],
+        },
+      ],
+    };
+    const { route } = dataOf(8);
+    const stop = (
+      place_id: string,
+      chainage_km: number,
+      printed_direction: "inbound" | "outbound",
+      printed_km: number,
+    ) => ({
+      lptrp_no: 8,
+      place_id,
+      chainage_km: km(chainage_km),
+      printed_direction,
+      printed_km,
+      matrix_plate: guide8.plate,
+    });
+    const stops = [
+      stop("terminal", 0, "inbound", 0),
+      stop("school", 1, "inbound", 1),
+      stop("corner", 1.5, "outbound", 0),
+      stop("market", 2.5, "outbound", 1),
+      stop("church", 3.5, "outbound", 2),
+    ];
+    const result = checkGuide({
+      route: { ...route, circuit_km: km(4.5) },
+      stops,
+      guide,
+    });
+    expect(result.problems).toEqual([]);
+    expect(
+      result.fares.map(({ from, to, km }) => `${from} to ${to} ${km}`),
+    ).toEqual([
+      "Terminal to School 1",
+      "Terminal to Market 2.5",
+      "Corner to Market 1",
+      "Corner to Church 2",
+      "Corner to Terminal 3",
     ]);
   });
 

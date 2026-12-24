@@ -21,6 +21,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
+import { outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
 import {
   landmarkResults,
@@ -200,7 +201,8 @@ const guideNames = new Map<string, Set<string>>();
 
 /**
  * A guide's two directions as one loop from km 0, the start of `inbound`.
- * Undefined when the guide has no such direction.
+ * Undefined when the guide has no such direction, or when outbound doesn't
+ * pass where inbound ends.
  */
 function guideLoop(
   guide: Guide,
@@ -211,17 +213,20 @@ function guideLoop(
   const outRows = guide.directions[1 - inbound]?.rows ?? [];
   if (inRows.length === 0 || outRows.length === 0) return undefined;
   // Inbound starts at the LPTRP terminal end, which is km 0 of the loop.
-  // Outbound starts where inbound ends.
-  const inKm = inRows.at(-1)!.km;
-  const circuitKm = Number((inKm + outRows.at(-1)!.km).toFixed(3));
+  // Outbound starts where inbound ends, or before it where the two overlap
+  // downtown (ADR 0028).
+  const outStart = outboundStartKm(inRows, outRows);
+  if (outStart === undefined) return undefined;
+  const circuitKm = Number((outStart + outRows.at(-1)!.km).toFixed(3));
   const stops: GuideStop[] = [];
   for (const [direction, rows] of [
     ["inbound", inRows],
     ["outbound", outRows],
   ] as const) {
-    const start = direction === "inbound" ? 0 : inKm;
-    // A direction's last row is the other direction's km 0 row: a terminal is
-    // printed twice, and the stop keeps the row where it's km 0.
+    const start = direction === "inbound" ? 0 : outStart;
+    // A direction's last row is a row of the other direction: a terminal is
+    // printed twice, and the stop keeps the other direction's row. Where the
+    // two overlap downtown, that row is not km 0 (route 3's Savemore).
     for (const row of rows.slice(0, -1)) {
       stops.push({
         lptrp_no: lptrpNo,
@@ -282,11 +287,12 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
 
   const inRows = guide.directions[config.inbound]?.rows ?? [];
   const outRows = guide.directions[1 - config.inbound]?.rows ?? [];
-  // The two directions make one loop: each ends where the other starts.
-  if (inRows.at(-1)?.landmark !== outRows[0]?.landmark) {
-    problems.push(
-      `route ${lptrpNo}: inbound doesn't end where outbound starts`,
-    );
+  // The two directions make one loop: outbound passes where inbound ends,
+  // usually at its start (ADR 0028), and ends where inbound starts.
+  const passesEnd =
+    inRows.length === 0 || outboundStartKm(inRows, outRows) !== undefined;
+  if (!passesEnd) {
+    problems.push(`route ${lptrpNo}: outbound doesn't pass where inbound ends`);
   }
   if (outRows.at(-1)?.landmark !== inRows[0]?.landmark) {
     problems.push(
@@ -295,12 +301,15 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
   }
   const loop = guideLoop(guide, config.inbound, lptrpNo);
   if (!loop) {
-    problems.push(
-      `route ${lptrpNo}: guide ${guide.plate} has no two directions`,
-    );
+    // Already a problem above when outbound misses where inbound ends.
+    if (passesEnd) {
+      problems.push(
+        `route ${lptrpNo}: guide ${guide.plate} has no two directions`,
+      );
+    }
     continue;
   }
-  // As the stops: a direction's last row is the other direction's first.
+  // As the stops: a direction's last row is a row of the other direction.
   for (const row of [...inRows.slice(0, -1), ...outRows.slice(0, -1)]) {
     const landmark = row.landmark.normalize("NFC");
     const placeId = guidePlaceId(landmark);

@@ -1,0 +1,76 @@
+import { describe, expect, it } from "vitest";
+
+import { outboundStartKm } from "./guide-loop.mts";
+
+const rows = (list: [km: number, landmark: string][]) =>
+  list.map(([km, landmark]) => ({ km, landmark }));
+
+describe("outboundStartKm", () => {
+  it("starts outbound where inbound ends", () => {
+    // Route 10: inbound ends at Savemore, km 8.8, where outbound starts.
+    const inbound = rows([
+      [0, "DZR Airport"],
+      [8.8, "Savemore"],
+    ]);
+    const outbound = rows([
+      [0, "Savemore"],
+      [8.8, "DZR Airport"],
+    ]);
+    expect(outboundStartKm(inbound, outbound)).toBe(8.8);
+  });
+
+  it("starts outbound earlier where the two overlap downtown (ADR 0028)", () => {
+    // Route 3: inbound ends at Savemore, km 10.7; outbound starts at Gomez St
+    // Junction and reaches Savemore at its km 1.
+    const inbound = rows([
+      [0, "Rainbow Village Junction"],
+      [10, "Paterno St Junction"],
+      [10.7, "Savemore"],
+    ]);
+    const outbound = rows([
+      [0, "Gomez St Junction"],
+      [1, "Savemore"],
+      [2, "EVSU"],
+      [10.2, "Rainbow Village Junction"],
+    ]);
+    expect(outboundStartKm(inbound, outbound)).toBe(9.7);
+  });
+
+  it("finds the place under another spelling of the same landmark", () => {
+    const inbound = rows([
+      [0, "NIA"],
+      [6.3, "Corner Sto Niño St"],
+    ]);
+    const outbound = rows([
+      [0, "Savemore"],
+      [0.4, "Sto Niño St Junction"],
+      [7, "NIA"],
+    ]);
+    expect(outboundStartKm(inbound, outbound)).toBe(5.9);
+  });
+
+  it("gives nothing when outbound never passes where inbound ends", () => {
+    const inbound = rows([
+      [0, "NIA"],
+      [7, "Savemore"],
+    ]);
+    const outbound = rows([
+      [0, "Plaza Rizal"],
+      [7, "NIA"],
+    ]);
+    expect(outboundStartKm(inbound, outbound)).toBeUndefined();
+  });
+
+  it("gives nothing when outbound reaches it further than inbound is long", () => {
+    const inbound = rows([
+      [0, "NIA"],
+      [1.5, "Savemore"],
+    ]);
+    const outbound = rows([
+      [0, "Plaza Rizal"],
+      [2, "Savemore"],
+      [7, "NIA"],
+    ]);
+    expect(outboundStartKm(inbound, outbound)).toBeUndefined();
+  });
+});

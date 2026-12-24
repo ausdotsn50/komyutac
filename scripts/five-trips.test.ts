@@ -29,8 +29,22 @@ describe("the five trips", () => {
     (lptrpNo, { route, stops }) => {
       const [under, over, toDowntown, back, through] = FIVE_TRIPS[lptrpNo]!;
       const terminal = stops[0]!.place_id;
-      // The downtown end is where the guide's outbound direction starts.
-      const downtown = stops.find(
+      // Each full trip is one direction of the guide, end to end. Inbound
+      // ends at the first outbound stop after every inbound stop; outbound
+      // starts at its km 0. Both are the same place, except where the two
+      // overlap downtown (ADR 0028): route 3 ends at Savemore and starts
+      // back at Gomez St Junction.
+      const lastInbound = Math.max(
+        ...stops
+          .filter((stop) => stop.printed_direction === "inbound")
+          .map((stop) => stop.chainage_km),
+      );
+      const inboundEnd = stops.find(
+        (stop) =>
+          stop.printed_direction === "outbound" &&
+          stop.chainage_km > lastInbound,
+      )!.place_id;
+      const outboundStart = stops.find(
         (stop) =>
           stop.printed_direction === "outbound" && stop.printed_km === 0,
       )!.place_id;
@@ -38,8 +52,8 @@ describe("the five trips", () => {
       // Route 8 has no ride over 4 km.
       if (lptrpNo === 8) expect(over.kind).toBe("another pair");
       else expect(over.km).toBeGreaterThan(4);
-      expect([toDowntown.from, toDowntown.to]).toEqual([terminal, downtown]);
-      expect([back.from, back.to]).toEqual([downtown, terminal]);
+      expect([toDowntown.from, toDowntown.to]).toEqual([terminal, inboundEnd]);
+      expect([back.from, back.to]).toEqual([outboundStart, terminal]);
 
       const trip = tripBetween(
         stops,
@@ -52,7 +66,7 @@ describe("the five trips", () => {
         stopsOnPass(stops, trip.pass, route.circuit_km!)
           .slice(1, -1)
           .map((stop) => stop.place_id),
-      ).toContain(downtown);
+      ).toContain(inboundEnd);
     },
   );
 
