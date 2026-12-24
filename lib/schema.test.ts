@@ -156,6 +156,63 @@ describe("RouteSchema", () => {
     ).toContain("from_km must come before to_km");
   });
 
+  // ADR 0027: names of one road, and a listing the line only crosses.
+  it("accepts a same road and a crossed street, and fills in none when there is none", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        same_roads: [["Real Street", "Avenida Veteranos"]],
+        crossed_streets: [{ street: "Real Street", nth: 2 }],
+      }),
+    ).toBe("");
+    const parsed = RouteSchema.parse(route7);
+    expect(parsed.same_roads).toEqual([]);
+    expect(parsed.crossed_streets).toEqual([]);
+  });
+
+  it("rejects a same road with a name the street sequence doesn't list", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        same_roads: [["Real Street", "Real Street Extension"]],
+      }),
+    ).toContain(
+      '"Real Street Extension" is not a street of the LPTRP\'s street sequence',
+    );
+  });
+
+  it("rejects a terminal in a same road", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        same_roads: [["Marasbaras-Palo Border", "Real Street"]],
+      }),
+    ).toContain('"Marasbaras-Palo Border" is not a street');
+  });
+
+  it("rejects a street in two same roads", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        same_roads: [
+          ["Real Street", "Rizal Avenue"],
+          ["Avenida Veteranos", "Real Street"],
+        ],
+      }),
+    ).toContain('"Real Street" is in two same roads');
+  });
+
+  it("rejects a crossed listing past the street's last listing", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        crossed_streets: [{ street: "Rizal Avenue", nth: 2 }],
+      }),
+    ).toContain(
+      'the LPTRP lists "Rizal Avenue" once between its terminals, so it has no listing 2',
+    );
+  });
+
   it("rejects a misspelt field instead of ignoring it", () => {
     const { circuit_km, ...rest } = route7;
     expect(

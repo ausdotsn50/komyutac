@@ -23,8 +23,14 @@ register("./lib-imports.mts", import.meta.url);
 const { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } =
   await import("../lib/completeness");
 const { routeRepository } = await import("../lib/data");
-const { lengthOffOfficial, MAX_LENGTH_DIFFERENCE_KM, MAX_UNLISTED_KM } =
-  await import("../lib/route-line");
+const {
+  isTerminalStreet,
+  lengthOffOfficial,
+  MAX_LENGTH_DIFFERENCE_KM,
+  MAX_UNLISTED_KM,
+  roadNameOf,
+  roadSequence,
+} = await import("../lib/route-line");
 const { readRoads } = await import("./map-roads.mts");
 const { compareStreets, drawRoad, startsStreet } =
   await import("./route-road.mts");
@@ -56,7 +62,10 @@ const circuitKm =
     `Route ${lptrpNo} has no fare guide total in data/routes.json: add it to GUIDE_ROUTES in scripts/build-routes.mts and run pnpm data:routes first`,
   );
 
-const { coordinates, streets, turnsBack } = drawRoad(route.street_sequence, {
+// Names of one road as that road, and no listing the line only crosses
+// (ADR 0027): STREETS needs only the first name of each same road.
+const sequence = roadSequence(route);
+const { coordinates, streets, turnsBack } = drawRoad(sequence, {
   roads: await readRoads(
     path.join(process.cwd(), "public/map/tacloban.pmtiles"),
   ),
@@ -138,9 +147,22 @@ for (const { lptrp_name, osm_name, from_km, to_km } of streets) {
     `  ${(lptrp_name ?? "(not listed)").padEnd(32)} ${(osm_name || "(unnamed)").padEnd(32)} ${from_km.toFixed(2).padStart(6)} to ${to_km.toFixed(2).padStart(6)}  (${Math.round((to_km - from_km) * 1000)} m)`,
   );
 }
-const { missed, added } = compareStreets(
-  route.street_sequence.filter((name) => name in streetNames),
-  streets,
+const compared = compareStreets(
+  sequence.filter((name) => name in streetNames),
+  streets.map((street) => ({
+    ...street,
+    lptrp_name:
+      street.lptrp_name === null ? null : roadNameOf(route, street.lptrp_name),
+  })),
+);
+const { missed } = compared;
+// As in T8, the terminal's own street may start and end the line.
+const added = compared.added.filter(
+  (street) =>
+    !(
+      (street.from_km === 0 || street.to_km === lengthKm) &&
+      isTerminalStreet(route, street.osm_name)
+    ),
 );
 console.log(
   missed.length === 0

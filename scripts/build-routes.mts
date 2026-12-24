@@ -55,14 +55,25 @@ const NAMES_SEEN: Record<string, string[]> = {
 // closes) and `roadKm`, the km of the LPTRP's streets between them. T11 then
 // compares that stretch with `roadKm`, and the route gets a flag. Name one
 // only when the sources disagree, never to pass a check.
+//
+// A same road (ADR 0027) is a list of LPTRP street names that are one road
+// on the map, first name first: route 1's "Luzon Avenue Extension", "Entrance
+// Road" and "Kassel City Entrance Road" are one Luzon Avenue. A crossed street
+// is a listing that the line only crosses at a junction: `nth` counts the
+// street's listings between the terminals, from 1. The line checks take both
+// as written, and the route gets a flag for each. Name one only where the map
+// shows it, never to pass a check.
 const GUIDES_FILE = "fare-matrices/guides.json";
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
+type CrossedStreet = { street: string; nth: number };
 const GUIDE_ROUTES: Record<
   number,
   {
     guides: { file: string; page: number }[];
     inbound: 0 | 1;
     shortStretches?: ShortStretch[];
+    sameRoads?: string[][];
+    crossedStreets?: CrossedStreet[];
   }
 > = {
   7: {
@@ -522,6 +533,12 @@ function guideRouteRecord(
   const last = streets.at(-1);
   const official = entry.official_length_km;
   const shortStretches = GUIDE_ROUTES[entry.lptrp_no]?.shortStretches ?? [];
+  const sameRoads = GUIDE_ROUTES[entry.lptrp_no]?.sameRoads ?? [];
+  const crossedStreets = GUIDE_ROUTES[entry.lptrp_no]?.crossedStreets ?? [];
+  const quoted = (names: string[]) =>
+    names
+      .map((name, i) => `${i === names.length - 1 ? "and " : ""}"${name}"`)
+      .join(names.length > 2 ? ", " : " ");
   return {
     lptrp_no: entry.lptrp_no,
     name: entry.name,
@@ -552,6 +569,14 @@ function guideRouteRecord(
         ({ fromKm, toKm, roadKm }) =>
           `The LTFRB fare guide (plate ${guide.plate}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (ADR 0026).`,
       ),
+      ...sameRoads.map(
+        (names) =>
+          `The LPTRP names one road on the map ${quoted(names)}. The line checks take them as one street (ADR 0027).`,
+      ),
+      ...crossedStreets.map(
+        ({ street, nth }) =>
+          `The line only crosses "${street}" where the LPTRP lists it for the ${ordinal(nth)} time. T8 leaves that listing out (ADR 0027).`,
+      ),
     ],
     // Left out when there are none, so other routes' records don't change.
     short_stretches:
@@ -562,8 +587,13 @@ function guideRouteRecord(
             road_km: roadKm,
           }))
         : undefined,
+    same_roads: sameRoads.length > 0 ? sameRoads : undefined,
+    crossed_streets: crossedStreets.length > 0 ? crossedStreets : undefined,
   };
 }
+
+const ordinal = (n: number) =>
+  ["first", "second", "third", "fourth"][n - 1] ?? `${n}th`;
 
 const routes = lptrpRoutes.map(routeRecord);
 

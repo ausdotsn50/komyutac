@@ -29,7 +29,7 @@ A route needs six parts to show in production:
 - a fare guide whose vehicle type has a fare period
 - no draft pins
 
-The limits that `pnpm data:status` checks (ADR 0021, ADR 0022 and ADR 0026):
+The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026 and ADR 0027):
 
 | Check  | What it compares                                                                | Limit             |
 | ------ | ------------------------------------------------------------------------------- | ----------------- |
@@ -44,6 +44,10 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022 and ADR 0026):
 - If the two lengths differ by 2 km or less, the route continues with a flag. `pnpm data:routes` writes the flag. If they differ by more, the route stays out of production.
 - T11 measures each stretch on its own, so a small difference does not add up along the route. The last stretch goes from the last landmark back to the first one, where the loop closes.
 - A short stretch (ADR 0026) is where the guide gives more km than the streets of the route plan hold, from one pinned landmark to a later one, and no pin can fix it. Name it in `GUIDE_ROUTES` in `scripts/build-routes.mts`: `shortStretches: [{ fromKm: 9, toKm: 12, roadKm: 1.73 }]`. `toKm` can be the circuit, where the loop closes. T11 then compares the whole stretch with `roadKm` and skips the stretches inside it. `pnpm data:routes` writes a flag on the route, and `pnpm data:status` prints it. The guide's km and fares stay as printed. Never name one to pass a check.
+- A same road (ADR 0027) is two or more route plan names for one road on the map. Name it in `GUIDE_ROUTES`, first name first: `sameRoads: [["Luzon Avenue Extension", "Entrance Road", "Kassel City Entrance Road"]]`. T8 and T9 then take each name as the first one. `STREETS` in `scripts/route-streets.mts` needs only that first name, with the map's names for the road.
+- A crossed street (ADR 0027) is a listing that the line only crosses at a junction. Name it by its number among that street's listings between the terminals: `crossedStreets: [{ street: "Montilla Street", nth: 1 }]`. T8 and T9 leave that listing out. `pnpm data:routes` writes a flag for each same road and crossed street. Never name one to pass a check.
+- The map street that the route plan names the terminal by, such as Mindanao Drive for "Kassel City Mindanao Drive", can start and end the line at any length. Away from the ends, the 0.15 km limit holds.
+- On a rotonda, `pnpm data:trace` names a piece by the rotonda only when `STREETS` lists the rotonda's name. Otherwise the piece keeps the name of its exit road.
 - For each limit that a route is over, `pnpm data:status` prints the difference and how many km are over the limit.
 - A landmark with no pin gets a stand-in pin: the point of the line at its km, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk. `pnpm data:status` prints each stand-in pin with its position, for a check by eye. A route with no pinned landmark has no stand-in pins, so it fails T11.
 

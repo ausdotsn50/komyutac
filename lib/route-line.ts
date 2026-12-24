@@ -1,12 +1,15 @@
 // A route line (data/lines) checked against the route plan (LPTRP) and the
 // fare guide, T8 to T11. A route only counts as complete when its line passes:
-//   T8  its streets, in order, are the LPTRP's
+//   T8  its streets, in order, are the LPTRP's: names of one road count as one,
+//       a listing the line only crosses is left out, and the terminal's own
+//       street may start and end it
 //   T9  the downtown loop runs once, one way, in the LPTRP's order
 //   T10 its length is within 0.5 km of the closer of the two official lengths
 //   T11 from each pinned landmark to the next, it is within 0.2 km of the guide,
 //       and each landmark with no pin has a stand-in pin on it; a short
 //       stretch the route names is within 0.2 km of the LPTRP's streets
-// The limits are in ADR 0021, and short stretches in ADR 0026.
+// The limits are in ADR 0021, short stretches in ADR 0026, and same roads and
+// crossed listings in ADR 0027.
 import { distanceKm, type LatLng } from "./geo";
 import type { Place, Route, RouteLine, RouteStop } from "./schema";
 import { km, type Km } from "./types";
@@ -246,6 +249,65 @@ const collapse = (names: readonly string[]) =>
 
 const listOf = (names: readonly string[]) => names.join(" → ");
 
+/**
+ * The name the line checks use for an LPTRP street: the first name of its
+ * same road (ADR 0027), or its own name. "Kassel City Entrance Road" is
+ * "Luzon Avenue Extension" on route 1.
+ */
+export function roadNameOf(
+  route: Pick<Route, "same_roads">,
+  name: string,
+): string {
+  return route.same_roads.find((road) => road.includes(name))?.[0] ?? name;
+}
+
+/**
+ * The LPTRP's street sequence as the line must run it, terminals included:
+ * each street under its road's name, the listings that the line only
+ * crosses left out, and one road listed in a row counted once (ADR 0027).
+ */
+export function roadSequence(
+  route: Pick<Route, "street_sequence" | "same_roads" | "crossed_streets">,
+): string[] {
+  const first = route.street_sequence[0]!;
+  const last = route.street_sequence.at(-1)!;
+  // Listings are counted between the terminals, as the schema counts them.
+  const seen = new Map<string, number>();
+  const streets = route.street_sequence.slice(1, -1).filter((name) => {
+    const nth = (seen.get(name) ?? 0) + 1;
+    seen.set(name, nth);
+    return !route.crossed_streets.some(
+      (crossed) => crossed.street === name && crossed.nth === nth,
+    );
+  });
+  return collapse([
+    first,
+    ...streets.map((name) => roadNameOf(route, name)),
+    last,
+  ]);
+}
+
+const words = (name: string) =>
+  ` ${name
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim()} `;
+
+/**
+ * Whether a map street is the terminal's own street: the LPTRP names the
+ * terminal by it, as "Kassel City Mindanao Drive" names Mindanao Drive. T8
+ * allows it at either end of the line, at any length.
+ */
+export function isTerminalStreet(
+  route: Pick<Route, "street_sequence">,
+  osmName: string,
+): boolean {
+  const street = words(osmName);
+  if (street.trim() === "") return false;
+  const ends = [route.street_sequence[0]!, route.street_sequence.at(-1)!];
+  return ends.some((end) => words(end).includes(street));
+}
+
 /** The line's length compared with the closer of the two official lengths. */
 export type LengthOffOfficial = {
   source: "route plan" | "fare guide";
@@ -388,25 +450,35 @@ export function lineProblems(
   const problems: string[] = [];
   const streets = line.properties.streets;
 
-  // T8. The street sequence starts and ends at the terminal, a place.
-  const listed = route.street_sequence.slice(1, -1);
-  for (const street of streets) {
+  // T8. The street sequence starts and ends at the terminal, a place. A
+  // street of the terminal's own may start and end the line.
+  const listed = roadSequence(route).slice(1, -1);
+  for (const [i, street] of streets.entries()) {
     const lengthKm = street.to_km - street.from_km;
-    if (street.lptrp_name === null && lengthKm > MAX_UNLISTED_KM) {
+    const atAnEnd = i === 0 || i === streets.length - 1;
+    if (
+      street.lptrp_name === null &&
+      lengthKm > MAX_UNLISTED_KM &&
+      !(atAnEnd && isTerminalStreet(route, street.osm_name))
+    ) {
       problems.push(
         `T8: ${Math.round(lengthKm * 1000)} m on ${street.osm_name || "an unnamed road"} from km ${street.from_km.toFixed(2)}, a street the LPTRP doesn't list`,
       );
     }
   }
-  const onLine = collapse(streets.flatMap((street) => street.lptrp_name ?? []));
+  const onLine = collapse(
+    streets.flatMap((street) =>
+      street.lptrp_name === null ? [] : roadNameOf(route, street.lptrp_name),
+    ),
+  );
   if (listOf(onLine) !== listOf(listed)) {
     problems.push(
       `T8: the line runs ${listOf(onLine)}; the LPTRP lists ${listOf(listed)}`,
     );
   }
 
-  // T9. The downtown loop is the streets the LPTRP lists only once; the rest
-  // are passed both ways.
+  // T9. The downtown loop is the streets the LPTRP lists only once, by road;
+  // the rest are passed both ways.
   const loop = listed.filter(
     (name) => listed.indexOf(name) === listed.lastIndexOf(name),
   );

@@ -2,10 +2,12 @@ import { describe, expect, it } from "vitest";
 
 import { parseDataset } from "./dataset";
 import {
+  isTerminalStreet,
   kmAlongLine,
   lengthOffOfficial,
   lineLengthKm,
   lineProblems,
+  roadSequence,
   shortStretchFlags,
   standInPins,
   stopsAlongLine,
@@ -198,6 +200,185 @@ describe("lineProblems", () => {
     expect(problems).toEqual([
       "T11: Landmark 3 (km 2) to Landmark 1 (km 13.7) is 12.022 km along the line and 11.7 km in the fare guide, 0.322 km apart (0.122 km over the 0.2 km limit)",
     ]);
+  });
+});
+
+// ADR 0027: names of one road count as one street, a listing the line only
+// crosses is left out, and the terminal's own street may start and end the
+// line. The fixture is route 7, with its LPTRP names changed.
+describe("lineProblems with same roads, crossed streets and the terminal's street", () => {
+  // The LPTRP names Real Street "Real Street Extension" on the way back.
+  const backAsExtension =
+    (more: { same_roads?: string[][] } = {}) =>
+    (raw: ReturnType<typeof completeDataset>) => {
+      const sequence = [...route7.street_sequence];
+      sequence[6] = "Real Street Extension";
+      raw.routes = [{ ...route7, street_sequence: sequence, ...more }];
+    };
+  const oneRoad = { same_roads: [["Real Street", "Real Street Extension"]] };
+
+  it("fails T8 and T9 when the LPTRP gives one road two names", () => {
+    const problems = problemsWith(backAsExtension());
+    expect(problems).toContain(
+      "T8: the line runs Tabuan National Highway → Real Street → Justice Romualdez Street → Rizal Avenue → Avenida Veteranos → Real Street → Tabuan National Highway; the LPTRP lists Tabuan National Highway → Real Street → Justice Romualdez Street → Rizal Avenue → Avenida Veteranos → Real Street Extension → Tabuan National Highway",
+    );
+    expect(problems.some((problem) => problem.startsWith("T9:"))).toBe(true);
+  });
+
+  it("passes when the route names them as one road", () => {
+    const problems = problemsWith(backAsExtension(oneRoad));
+    expect(problems).toEqual([]);
+  });
+
+  it("takes a same road's name from the line too", () => {
+    // The line carries the second name; it is still the one road.
+    const problems = problemsWith((raw) => {
+      backAsExtension(oneRoad)(raw);
+      const line = structuredClone(route7Line);
+      line.properties.streets[6]!.lptrp_name = "Real Street Extension";
+      raw.lines["7.geojson"] = line;
+    });
+    expect(problems).toEqual([]);
+  });
+
+  it("counts two names of one road in a row once", () => {
+    // Out: Tabuan National Highway, then its "Extension", both on one road.
+    const problems = problemsWith((raw) => {
+      const sequence = [...route7.street_sequence];
+      sequence.splice(2, 0, "Tabuan Extension");
+      raw.routes = [
+        {
+          ...route7,
+          street_sequence: sequence,
+          same_roads: [["Tabuan National Highway", "Tabuan Extension"]],
+        },
+      ];
+    });
+    expect(problems).toEqual([]);
+  });
+
+  // The LPTRP lists Dadison Street between the highway and Real Street.
+  const crossingDadison =
+    (more: { crossed_streets?: { street: string; nth: number }[] } = {}) =>
+    (raw: ReturnType<typeof completeDataset>) => {
+      const sequence = [...route7.street_sequence];
+      sequence.splice(2, 0, "Dadison Street");
+      raw.routes = [{ ...route7, street_sequence: sequence, ...more }];
+    };
+
+  it("fails T8 when the LPTRP lists a street the line only crosses", () => {
+    expect(problemsWith(crossingDadison())[0]).toMatch(
+      /^T8: the line runs .*; the LPTRP lists Tabuan National Highway → Dadison Street → Real Street/,
+    );
+  });
+
+  it("passes when the route names that listing as crossed", () => {
+    const problems = problemsWith(
+      crossingDadison({
+        crossed_streets: [{ street: "Dadison Street", nth: 1 }],
+      }),
+    );
+    expect(problems).toEqual([]);
+  });
+
+  it("leaves out only the crossed listing, not the street's others", () => {
+    // Real Street is listed twice; the second listing is crossed, so the
+    // line's second run on it is one too many.
+    const problems = problemsWith((raw) => {
+      raw.routes = [
+        { ...route7, crossed_streets: [{ street: "Real Street", nth: 2 }] },
+      ];
+    });
+    expect(problems[0]).toMatch(
+      /^T8: the line runs .*; the LPTRP lists Tabuan National Highway → Real Street → Justice Romualdez Street → Rizal Avenue → Avenida Veteranos → Tabuan National Highway$/,
+    );
+  });
+
+  // The terminal is on Bliss Road, and the line starts with 200 m on it.
+  const fromBlissRoad = (raw: ReturnType<typeof completeDataset>) => {
+    const sequence = [...route7.street_sequence];
+    sequence[0] = "Marasbaras Bliss Road";
+    sequence[sequence.length - 1] = "Marasbaras Bliss Road";
+    raw.routes = [{ ...route7, street_sequence: sequence }];
+    const line = structuredClone(route7Line);
+    line.properties.streets[0]!.from_km = 0.2;
+    line.properties.streets.unshift({
+      lptrp_name: null,
+      osm_name: "Bliss Road",
+      from_km: 0,
+      to_km: 0.2,
+    });
+    raw.lines["7.geojson"] = line;
+  };
+
+  it("allows the terminal's own street at the start of the line", () => {
+    expect(problemsWith(fromBlissRoad)).toEqual([]);
+  });
+
+  it("still rejects the terminal's street away from the ends", () => {
+    const problems = problemsWith((raw) => {
+      fromBlissRoad(raw);
+      const streets = (raw.lines["7.geojson"] as typeof route7Line).properties
+        .streets;
+      // Move the Bliss Road piece to the middle of the line.
+      streets.splice(4, 0, streets.shift()!);
+    });
+    expect(problems).toContain(
+      "T8: 200 m on Bliss Road from km 0.00, a street the LPTRP doesn't list",
+    );
+  });
+});
+
+describe("roadSequence", () => {
+  it("keeps the terminals, maps each same road, drops a crossed listing and counts a road in a row once", () => {
+    expect(
+      roadSequence({
+        street_sequence: [
+          "Kassel City Mindanao Drive",
+          "Tawi-Tawi Street",
+          "Luzon Avenue Extension",
+          "Montilla Street",
+          "Entrance Road",
+          "Maharlika Highway",
+          "Kassel City Entrance Road",
+          "Montilla Street",
+          "Mindanao Drive",
+        ],
+        same_roads: [
+          [
+            "Luzon Avenue Extension",
+            "Entrance Road",
+            "Kassel City Entrance Road",
+          ],
+        ],
+        crossed_streets: [{ street: "Montilla Street", nth: 1 }],
+      }),
+    ).toEqual([
+      "Kassel City Mindanao Drive",
+      "Tawi-Tawi Street",
+      "Luzon Avenue Extension",
+      "Maharlika Highway",
+      "Luzon Avenue Extension",
+      "Montilla Street",
+      "Mindanao Drive",
+    ]);
+  });
+});
+
+describe("isTerminalStreet", () => {
+  const route = {
+    street_sequence: ["Kassel City Mindanao Drive", "Mindanao Drive"],
+  };
+
+  it("finds a street the terminal is named by", () => {
+    expect(isTerminalStreet(route, "Mindanao Drive")).toBe(true);
+    expect(isTerminalStreet(route, "mindanao drive")).toBe(true);
+  });
+
+  it("matches whole words only, and never an unnamed road", () => {
+    expect(isTerminalStreet(route, "Mindanao Dr")).toBe(false);
+    expect(isTerminalStreet(route, "Anao Drive")).toBe(false);
+    expect(isTerminalStreet(route, "")).toBe(false);
   });
 });
 

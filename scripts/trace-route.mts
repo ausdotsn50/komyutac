@@ -45,6 +45,8 @@ type Waypoint = { label: string; km?: number; position: Position };
 type OsrmStep = {
   name: string;
   ref?: string;
+  /** On the step that takes a rotonda: the rotonda's name, when it has one. */
+  rotary_name?: string;
   distance: number;
   geometry: { coordinates: Position[] };
 };
@@ -243,7 +245,14 @@ const pieces: Piece[] = [];
 for (const step of osrmRoute.legs.flatMap((leg) => leg.steps)) {
   const coordinates = step.geometry.coordinates;
   if (step.distance === 0 || coordinates.length < 2) continue;
-  const osm = step.name || step.ref || "";
+  // On a rotonda the step is named by the exit road. Where STREETS lists the
+  // rotonda's own name (route 1's Naga-Naga Rotonda), the piece takes it;
+  // elsewhere it stays the exit road's, so other routes' lines don't change.
+  const rotary =
+    step.rotary_name && lptrpNameOf(streetNames, step.rotary_name) !== null
+      ? step.rotary_name
+      : undefined;
+  const osm = rotary || step.name || step.ref || "";
   const last = pieces.at(-1);
   if (last && last.osm === osm) {
     last.coordinates.push(...coordinates.slice(1));

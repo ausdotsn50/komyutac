@@ -67,6 +67,15 @@ const ShortStretchSchema = z
   });
 export type ShortStretch = z.infer<typeof ShortStretchSchema>;
 
+// A listing of the LPTRP's street sequence that the line only crosses (ADR
+// 0027): the `nth` time that `street` is listed, counted from 1. Route 1 lists
+// Montilla Street on the way out, where the line crosses it at a junction.
+const CrossedStreetSchema = z.strictObject({
+  street: text,
+  nth: z.int().positive(),
+});
+export type CrossedStreet = z.infer<typeof CrossedStreetSchema>;
+
 // From the LPTRP (LTFRB MC 2024-035), except circuit_km and fare_guides,
 // which come from the LTFRB fare guides and are missing until one is
 // entered. The LPTRP's "PUJ Class 1" or "Class 2" is a vehicle size, not a
@@ -87,8 +96,46 @@ export const RouteSchema = z
     livery_colour: text.optional(),
     flags: z.array(text).default([]),
     short_stretches: z.array(ShortStretchSchema).default([]),
+    // LPTRP names that are one road on the map, each list in the order of
+    // its first listing (ADR 0027). The line checks take them as one street.
+    same_roads: z.array(z.array(text).min(2)).default([]),
+    crossed_streets: z.array(CrossedStreetSchema).default([]),
   })
   .superRefine((route, ctx) => {
+    // The streets between the two terminals: a same road or a crossed
+    // listing names one of them, never a terminal or a street not listed.
+    const listed = route.street_sequence.slice(1, -1);
+    const grouped = new Set<string>();
+    route.same_roads.forEach((road, i) => {
+      road.forEach((name, j) => {
+        const where = ["same_roads", i, j];
+        if (!listed.includes(name)) {
+          ctx.addIssue({
+            code: "custom",
+            path: where,
+            message: `"${name}" is not a street of the LPTRP's street sequence`,
+          });
+        } else if (grouped.has(name)) {
+          ctx.addIssue({
+            code: "custom",
+            path: where,
+            message: `"${name}" is in two same roads: a street is one road only`,
+          });
+        }
+        grouped.add(name);
+      });
+    });
+    route.crossed_streets.forEach(({ street, nth }, i) => {
+      const count = listed.filter((name) => name === street).length;
+      if (count < nth) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["crossed_streets", i, "nth"],
+          message: `the LPTRP lists "${street}" ${count === 1 ? "once" : `${count} times`} between its terminals, so it has no listing ${nth}`,
+        });
+      }
+    });
+
     const types = route.fare_guides.map((guide) => guide.vehicle_class);
     types.forEach((type, i) => {
       if (types.indexOf(type) !== i) {

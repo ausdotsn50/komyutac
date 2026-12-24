@@ -28,6 +28,14 @@ _Avoid_: Estimated pin, fake pin
 A part of a route, from one **landmark** to a later one, where the **fare guide** gives more km than the streets of the **route plan** hold. The guide's km and fares stay, the **route line** stays on the streets, and the route carries a flag (ADR 0026).
 _Avoid_: Gap, missing km
 
+**Same road**:
+Two or more **route plan** names for one road on the map, such as "Don Julio Street" and "V&G Don Julio Street". The line checks take them as one street, and the route carries a flag (ADR 0027).
+_Avoid_: Alias, which suggests the names are interchangeable everywhere
+
+**Crossed street**:
+A street that the **route plan** lists at a place where the **route line** only crosses it at a junction. The line checks leave that one listing out, and the route carries a flag (ADR 0027).
+_Avoid_: Skipped street
+
 **Rate**:
 The price that LTFRB sets for one **vehicle type** from a start date: a base fare for the first 4 km, then an amount for each km. A **fare guide** gives the km, and the rate turns them into pesos.
 _Avoid_: Fare table, which is the printed list of fares at one rate
