@@ -1,5 +1,5 @@
 // The route page (boards 2B and 2C), rendered to HTML from the real data:
-// a route with only its LPTRP row, and route 7 with its matrix.
+// a route with only its LPTRP row, and route 7 with its fare guide.
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
@@ -69,7 +69,7 @@ describe("a route with only its route plan (Sta. Elena)", async () => {
     expect(order).toEqual([...order].sort((a, b) => a - b));
   });
 
-  it("shows no fare, no km and no stops without a matrix", () => {
+  it("shows no fare, no km and no stops without a fare guide", () => {
     expect(html).not.toContain("₱");
     expect(text(html)).not.toMatch(/km \d/);
     expect(html).not.toContain("Approved landmarks in order");
@@ -82,7 +82,7 @@ describe("a route with only its route plan (Sta. Elena)", async () => {
   });
 });
 
-describe("a route with its matrix (Marasbaras)", async () => {
+describe("a route with its fare guide (Marasbaras)", async () => {
   const html = await render("7-marasbaras");
 
   it("sets its name over its photo, at the card's 20px over 14px", () => {
@@ -93,10 +93,17 @@ describe("a route with its matrix (Marasbaras)", async () => {
 
   it("lists its approved landmarks with their km, round the loop", () => {
     expect(html).toContain("Approved landmarks in order");
-    // Commuters see the OpenStreetMap name, not the matrix's "NIA".
+    // Commuters see the OpenStreetMap name, not the fare guide's "NIA".
     const nia = "National Irrigation Administration Regional Office VIII";
     expect(text(html)).toContain(`${nia}km 0`);
     expect(text(html)).toContain(`${nia}km 14`);
+  });
+
+  it("names the LTFRB fare guide as the source of the landmarks' order", () => {
+    expect(text(html)).toContain(
+      "From National Irrigation Administration Regional Office VIII and back, in the order of the LTFRB fare guide",
+    );
+    expect(text(html)).not.toContain("matrix");
   });
 
   it("drops the route plan's streets: the landmarks take their place", () => {

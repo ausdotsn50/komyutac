@@ -357,19 +357,19 @@ describe("FareSource", () => {
   // Strip tags, so a check reads the text as a screen reader would.
   const text = html.replace(/<[^>]+>/g, "");
 
-  it("names the fare guide and its date, on one line with a short month", () => {
+  it("names the rate and its date, on one line with a short month", () => {
     expect(text).toBe(
-      "Fares: LTFRB traditional PUJ fare guide (PDF), opens in a new tab, effective 28 Sep 2026",
+      "Fares: LTFRB traditional PUJ rate (PDF), opens in a new tab, effective 28 Sep 2026",
     );
   });
 
-  it("links the guide to the LTFRB's PDF, in a new tab, and says so", () => {
+  it("links the rate to the LTFRB's PDF, in a new tab, and says so", () => {
     expect(html).toContain(
-      '<a href="https://drive.google.com/file/d/15IcGdAKFdlSAqaCy8SHh759e6OP8mIZF/view" target="_blank" rel="noopener noreferrer" class="underline">LTFRB traditional PUJ fare guide (PDF)<span class="sr-only">, opens in a new tab</span></a>',
+      '<a href="https://drive.google.com/file/d/15IcGdAKFdlSAqaCy8SHh759e6OP8mIZF/view" target="_blank" rel="noopener noreferrer" class="underline">LTFRB traditional PUJ rate (PDF)<span class="sr-only">, opens in a new tab</span></a>',
     );
   });
 
-  it("names a guide without a link as plain text", () => {
+  it("names a rate without a link as plain text", () => {
     const modern = {
       ...fiveKm.period,
       id: "modern",
@@ -378,11 +378,11 @@ describe("FareSource", () => {
     const plain = renderToStaticMarkup(<FareSource periods={[modern]} />);
     expect(plain).not.toContain("<a ");
     expect(plain.replace(/<[^>]+>/g, "")).toBe(
-      "Fares: LTFRB non-aircon modern PUJ fare guide, effective 28 Sep 2026",
+      "Fares: LTFRB non-aircon modern PUJ rate, effective 28 Sep 2026",
     );
   });
 
-  it("links the aircon modern guide, and tags a provisional rate", () => {
+  it("links the aircon modern rate, and tags a provisional rate", () => {
     const aircon = renderToStaticMarkup(
       <FareSource periods={[airconFiveKm.period]} />,
     );
@@ -390,14 +390,14 @@ describe("FareSource", () => {
       'href="https://drive.google.com/file/d/1xBNN-_KPeCwPeeYd4cAx1UtB2wMbA9NO/view"',
     );
     expect(aircon.replace(/<[^>]+>/g, "")).toBe(
-      "Fares: LTFRB aircon modern PUJ fare guide (PDF), opens in a new tab, effective 28 Sep 2026",
+      "Fares: LTFRB aircon modern PUJ rate (PDF), opens in a new tab, effective 28 Sep 2026",
     );
     expect(
       renderToStaticMarkup(
         <FareSource periods={[provisionalFiveKm.period]} />,
       ).replace(/<[^>]+>/g, ""),
     ).toBe(
-      "Fares: LTFRB aircon modern PUJ fare guide (PDF), opens in a new tab, effective 28 Sep 2026 Provisional",
+      "Fares: LTFRB aircon modern PUJ rate (PDF), opens in a new tab, effective 28 Sep 2026 Provisional",
     );
     expect(text).not.toContain("Provisional");
   });

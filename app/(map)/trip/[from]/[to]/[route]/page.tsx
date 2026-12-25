@@ -46,7 +46,7 @@ export function generateStaticParams() {
 /**
  * One option's details for a trip, one route with one vehicle type: the map
  * on the ride, and a sheet with the route's photo card and two tabs. It has
- * one fare and one fare guide, the option's own. An address with only the
+ * one fare and one rate, the option's own. An address with only the
  * route number opens the route's cheapest option. Fare has both fares and the coins to
  * have ready; Info has where the km comes from, the landmarks on
  * the way and who pays the discount.

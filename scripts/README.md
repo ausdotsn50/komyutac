@@ -140,7 +140,7 @@ Then run `pnpm data:trips-check`, or `pnpm data:trips-check <n>` for one route. 
 
 - the km
 - the regular and the discounted fare, which show together, each with 2 decimals
-- the fare guide that the fares come from, and the Provisional tag only while the rate is provisional
+- the rate that the fares come from, and the Provisional tag only while the rate is provisional
 
 It prints one line for each trip, and exits with 1 on any difference or an error on the page. It saves a screenshot of each page to `exclude/drafts/route-<n>-trips/`, for the final check. It builds the app with the routes in preview into its own folder, `.next-trips-check`, and starts it on a free port, which takes about a minute and a half. At the end it removes that folder, and the build in `.next` stays as it was. Before it builds, it stops with a message when the disk has less than 1 GiB free. To use a preview that is already running, give its address with `--url http://localhost:3000`. A plain `pnpm dev` does not show the routes that are not complete. The first time, install the browser with `pnpm exec playwright install chromium`.
 

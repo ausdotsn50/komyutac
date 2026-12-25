@@ -48,8 +48,8 @@ export function generateStaticParams() {
  *
  * The sheet opens with how many options serve the trip, the commuter's first
  * question, and the trip under it, so they can check it's the one they
- * searched. Each option's fare guide is cited on its details, not here: the
- * options of one trip can be different vehicles, with different guides.
+ * searched. Each option's rate is cited on its details, not here: the
+ * options of one trip can be different vehicles, with different rates.
  */
 export default async function TripPage({
   params,

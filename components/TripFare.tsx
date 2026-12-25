@@ -23,7 +23,7 @@ type TripFareProps = {
  * the whole pesos to have ready.
  *
  * A list of terms for screen readers: "Regular, Everyone else, ₱16.00".
- * The fare guide is named in the sheet's small print and on the Info tab.
+ * The rate is named in the sheet's small print and on the Info tab.
  */
 export function TripFare({ fare, rideKm, estimated }: TripFareProps) {
   const rows = [
@@ -59,8 +59,8 @@ export function TripFare({ fare, rideKm, estimated }: TripFareProps) {
         ))}
       </dl>
       {fare.period.provisional && (
-        // The rate's guide isn't on the LTFRB website yet; the fare guide in
-        // the small print says the same.
+        // The rate isn't on the LTFRB website yet; the rate in the small
+        // print says the same.
         <p className="mt-3">
           <Tag size="sm">Provisional</Tag>
         </p>

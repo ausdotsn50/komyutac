@@ -21,7 +21,7 @@ const WORDS = {
   matching_lengths: "a fare guide and a route plan that agree on the length",
   route_line: "a line that passes T8 to T11",
   checked_line: "a line checked by eye (trace again with --checked-by-eye)",
-  fare_period: "a fare class and period",
+  fare_period: "a fare period for its vehicle type",
   accepted_pins: "accepted pins",
 } as const;
 

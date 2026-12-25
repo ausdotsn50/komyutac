@@ -46,7 +46,7 @@ type RouteOptionCardProps = {
  * compares cards. A fare for a part km says it is calculated, since no
  * LTFRB table prints it, and a fare at a rate nobody has found on the LTFRB
  * website yet says it is provisional. The vehicle type is the heading of the
- * card's section, and in its name for screen readers; the fare guide is on
+ * card's section, and in its name for screen readers; the rate is named on
  * the option's details for the trip.
  *
  * The same card whether one route serves the trip or several. The chosen

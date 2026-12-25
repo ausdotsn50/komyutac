@@ -25,21 +25,21 @@ const twoDecimals = (shown: string): Centavos | undefined =>
 
 /**
  * Where the page says its fares come from, in its small print: "LTFRB
- * traditional PUJ fare guide, effective 28 Sep 2026". The link's words for
+ * traditional PUJ rate, effective 28 Sep 2026". The link's words for
  * screen readers are left out.
  */
 function sourceOf(text: string) {
   const line = /Fares:([\s\S]*?)(?:\n\n|$)/.exec(text)?.[1];
   if (!line) return undefined;
-  const guide = /(LTFRB .+? fare guide)/.exec(line)?.[1];
+  const rate = /(LTFRB .+? rate)\b/.exec(line)?.[1];
   const effective = /effective (\d+ \w+ \d{4})/.exec(line)?.[1];
-  return guide && effective ? `${guide}, effective ${effective}` : undefined;
+  return rate && effective ? `${rate}, effective ${effective}` : undefined;
 }
 
 /**
  * What differs between a trip page and the trip it should show: the km,
- * both fares showing together with 2 decimals, the fare guide the fares
- * come from, and the Provisional tag while the rate is provisional. Empty
+ * both fares showing together with 2 decimals, the rate the fares come
+ * from, and the Provisional tag while the rate is provisional. Empty
  * when the page shows the trip.
  */
 export function checkTripPage(
@@ -94,8 +94,8 @@ export function checkTripPage(
   }
 
   const source = sourceOf(fareTab);
-  const wantedSource = `LTFRB ${VEHICLE_WORDS[expected.vehicleClass]} fare guide, effective ${formatDate(expected.effectiveFrom, { short: true })}`;
-  if (source === undefined) problems.push("the screen names no fare guide");
+  const wantedSource = `LTFRB ${VEHICLE_WORDS[expected.vehicleClass]} rate, effective ${formatDate(expected.effectiveFrom, { short: true })}`;
+  if (source === undefined) problems.push("the screen names no rate");
   else if (source !== wantedSource) {
     problems.push(`the screen names the ${source}, not the ${wantedSource}`);
   }

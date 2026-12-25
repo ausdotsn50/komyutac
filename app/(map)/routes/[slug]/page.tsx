@@ -52,12 +52,12 @@ export const instant = false;
  *      in the data's order: nothing says which type is more common. A
  *      route the route plan gives to another kind of vehicle (route 20's
  *      premium mini bus) says that jeepney fares don't apply
- *   3. its approved landmarks in order, with their km, when a fare-landmark
- *      matrix has given them; otherwise its streets in order, from the route
+ *   3. its approved landmarks in order, with their km, when an LTFRB fare
+ *      guide has given them; otherwise its streets in order, from the route
  *      plan, as a stand-in
  *   4. the route plan as its source, with the map credit
  * The map draws the route when it has a traced line; otherwise it shows the
- * whole city. A route without a matrix shows no fare, km or stop count.
+ * whole city. A route without a fare guide shows no fare, km or stop count.
  */
 export default async function RoutePage({
   params,
@@ -148,7 +148,7 @@ export default async function RoutePage({
         )}
 
         {names.length > 0 ? (
-          // A fare-landmark matrix gives the approved landmarks with their
+          // An LTFRB fare guide gives the approved landmarks with their
           // km: more exact than the route plan's streets, so they take
           // their place.
           <section aria-labelledby="route-landmarks" className="mt-6">
@@ -156,15 +156,14 @@ export default async function RoutePage({
               Approved landmarks in order
             </h2>
             <p className="caption text-muted">
-              From {names[0]} and back, in the order of the LTFRB fare-landmark
-              matrix
+              From {names[0]} and back, in the order of the LTFRB fare guide
             </p>
             <div className="mt-3">
               <RideStops names={names} details={details} kind="loop" />
             </div>
           </section>
         ) : (
-          // Without a matrix, the route plan's streets stand in for them.
+          // Without a fare guide, the route plan's streets stand in for them.
           <section aria-labelledby="route-streets" className="mt-6">
             <h2 id="route-streets" className="section-title">
               Streets in order

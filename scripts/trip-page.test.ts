@@ -9,7 +9,7 @@ import { checkTripPage, tripsSummary } from "./trip-page.mts";
 import { centavos, km } from "../lib/types";
 
 const SOURCE =
-  "Fares: LTFRB traditional PUJ fare guide (PDF)\n, opens in a new tab\n, effective 28 Sep 2026\n\nMap: Protomaps © OpenStreetMap";
+  "Fares: LTFRB traditional PUJ rate (PDF)\n, opens in a new tab\n, effective 28 Sep 2026\n\nMap: Protomaps © OpenStreetMap";
 
 const page = {
   fareTab: `Loading the map\n\nNew Bus Terminal\n\nTacloban City – New Bus Terminal\n\nFare\nInfo\nRegular\nEveryone else\n₱14.00\nDiscounted, 20% off\nStudent, senior, PWD\n₱11.25\n\nCalculated for 3.9 km. The LTFRB fare table lists whole km only.\n\nHave ₱14 ready for regular, ₱11 for discounted\n\n${SOURCE}`,
@@ -81,17 +81,17 @@ describe("checkTripPage", () => {
     ]);
   });
 
-  it("fails when the fare's source is missing or another guide", () => {
+  it("fails when the fare's source is missing or another rate", () => {
     expect(
       checkTripPage(expected, {
         ...page,
         fareTab: page.fareTab.replace(SOURCE, ""),
       }),
-    ).toEqual(["the screen names no fare guide"]);
+    ).toEqual(["the screen names no rate"]);
     expect(
       checkTripPage({ ...expected, vehicleClass: "aircon_modern_puj" }, page),
     ).toEqual([
-      "the screen names the LTFRB traditional PUJ fare guide, effective 28 Sep 2026, not the LTFRB aircon modern PUJ fare guide, effective 28 Sep 2026",
+      "the screen names the LTFRB traditional PUJ rate, effective 28 Sep 2026, not the LTFRB aircon modern PUJ rate, effective 28 Sep 2026",
     ]);
   });
 
