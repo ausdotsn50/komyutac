@@ -10,6 +10,7 @@ import {
   lineLengthKm,
   lineProblems,
   lineStretch,
+  standInPins,
   stopsAlongLine,
 } from "./route-line";
 import type { Place } from "./schema";
@@ -231,10 +232,16 @@ describe("route 7's ride stretches, for the map", () => {
   const line = routeRepository.routeLine(route);
   if (!line) throw new Error("data/lines has no line for route 7");
   const onLine = stopsAlongLine(line, stops, routeRepository.places());
+  const standIns = standInPins(
+    line,
+    stops,
+    routeRepository.places(),
+    circuitKm,
+  );
   const stretch = (from: string, to: string) => {
     const pass = shortestForwardPass(stops, circuitKm, from, to);
     if (!pass) throw new Error(`route 7 doesn't ride ${from} to ${to}`);
-    return lineStretch(line, onLine, pass, circuitKm);
+    return lineStretch(line, onLine, standIns, pass, circuitKm);
   };
   const at = ([lng, lat]: [number, number]) => ({ lng, lat });
   const lengthKm = (points: [number, number][]) =>
@@ -270,7 +277,7 @@ describe("route 7's ride stretches, for the map", () => {
     expect(lengthKm(points)).toBeCloseTo(2, 0);
   });
 
-  it("places a stop without a pin by its chainage", () => {
+  it("places a stop without a pin by its km in the guide", () => {
     // Mikyu Mart has no pin: km 1 on the guide, so about 1 km from NIA.
     const unpinned = routeRepository.places();
     const pass = shortestForwardPass(
@@ -283,6 +290,7 @@ describe("route 7's ride stretches, for the map", () => {
     const points = lineStretch(
       line,
       stopsAlongLine(line, stops, unpinned),
+      standInPins(line, stops, unpinned, circuitKm),
       pass,
       circuitKm,
     );
@@ -290,5 +298,19 @@ describe("route 7's ride stretches, for the map", () => {
     expect(distanceKm(at(points[0]!), pin("nia"))).toBeCloseTo(1, 0);
     expect(lengthKm(points)).toBeCloseTo(6, 0);
     expect(distanceKm(at(points.at(-1)!), pin("savemore"))).toBeLessThan(0.05);
+  });
+
+  it("ends a ride to a landmark with no pin at its stand-in pin", () => {
+    // Robinsons (km 12) to Mikyu Mart (km 13), which has no pin. Its stand-in
+    // pin is 13.127 km along the line; the guide's km scaled to the whole
+    // line would put it at 13.118 km, about 9 m short.
+    const mikyu = standIns.find(
+      (pin) => pin.id === "mikyu-mart" && pin.stop.chainage_km === 13,
+    );
+    if (!mikyu) throw new Error("Mikyu Mart (km 13) has no stand-in pin");
+    expect(mikyu.lineKm).toBeCloseTo(13.127, 3);
+    const points = stretch("robinsons-south", "mikyu-mart");
+    expect(distanceKm(at(points.at(-1)!), mikyu.coords)).toBeLessThan(0.001);
+    expect(lengthKm(points)).toBeCloseTo(1, 0);
   });
 });

@@ -21,7 +21,7 @@ The path of a route that we draw on the map, along the streets of the **route pl
 _Avoid_: Own line, traced line
 
 **Stand-in pin**:
-The point of the **route line** at the km of a **landmark** that has no pin, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk. It is never saved, never shown on the map and never used for a fare.
+The point of the **route line** at the km of a **landmark** that has no pin, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk, and to end the stretch of a ride that the map draws. It is never saved, never shown on the map as a pin and never used for a fare.
 _Avoid_: Estimated pin, fake pin
 
 **Short stretch**:

@@ -118,7 +118,8 @@ export async function tripOptions(from: string, to: string) {
       },
     );
     const stops = [...matrixStops, ...onRoute.flatMap((at) => at.stops)];
-    // A landmark with no pin is judged by its stand-in pin, only here.
+    // A landmark with no pin is judged by its stand-in pin, and its ride
+    // stretch ends there; neither shows the pin itself.
     const standIns = line
       ? standInPins(line, matrixStops, places, circuitKm)
       : [];
@@ -160,6 +161,7 @@ export async function tripOptions(from: string, to: string) {
                 ...stopsAlongLine(line, matrixStops, places),
                 ...onRoute.flatMap((at) => at.onLine),
               ],
+              standIns,
               trip.pass,
               circuitKm,
             )

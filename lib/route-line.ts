@@ -175,8 +175,9 @@ function pointAtKm(
 
 /**
  * A landmark with no pin, placed on the line by its km in the fare guide.
- * Used only to judge a wrong-way trip and its walk: never saved, never on
- * the map, never used for a fare.
+ * Used only to judge a wrong-way trip and its walk, and to end the stretch
+ * of a ride the map draws: never saved, never on the map as a pin, never
+ * used for a fare.
  */
 export type StandInPin = {
   /** The landmark's place id, which trips look pins up by. */
@@ -544,13 +545,16 @@ export function lineProblems(
  * The stretch of the line a trip rides, from where you board to where you
  * get off, for the map to draw. `pass` is the trip's pair of stops
  * (`shortestForwardPass`) and `stopsOnLine` places the pinned stops on the
- * line (`stopsAlongLine`); a stop without a pin is placed by its chainage,
- * scaled to the line's length. A pass that wraps past km 0 (Robinsons at
- * km 12 to NIA) runs on from the line's end to its start.
+ * line (`stopsAlongLine`); a stop without a pin is placed at its stand-in pin
+ * (`standInPins`), as the wrong-way check places it. Only a stop with neither,
+ * on a route with no pinned landmark, falls back to its chainage scaled to
+ * the line's length. A pass that wraps past km 0 (Robinsons at km 12 to NIA)
+ * runs on from the line's end to its start.
  */
 export function lineStretch(
   line: RouteLine,
   stopsOnLine: readonly StopOnLine[],
+  standIns: readonly StandInPin[],
   pass: { from: RouteStop; to: RouteStop },
   circuitKm: number,
 ): LngLat[] {
@@ -558,12 +562,13 @@ export function lineStretch(
   const vertexKm = vertexKms(line);
   const lineKm = vertexKm.at(-1)!;
 
+  const sameStop = (stop: RouteStop) => (found: { stop: RouteStop }) =>
+    found.stop.place_id === stop.place_id &&
+    found.stop.chainage_km === stop.chainage_km;
   const stopKm = (stop: RouteStop) =>
-    stopsOnLine.find(
-      (found) =>
-        found.stop.place_id === stop.place_id &&
-        found.stop.chainage_km === stop.chainage_km,
-    )?.lineKm ?? (stop.chainage_km * lineKm) / circuitKm;
+    stopsOnLine.find(sameStop(stop))?.lineKm ??
+    standIns.find(sameStop(stop))?.lineKm ??
+    (stop.chainage_km * lineKm) / circuitKm;
   const fromKm = stopKm(pass.from);
   const toKm = stopKm(pass.to);
 

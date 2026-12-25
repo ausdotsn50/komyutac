@@ -50,7 +50,7 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026 and ADR 
 - The map street that the route plan names the terminal by, such as Mindanao Drive for "Kassel City Mindanao Drive", can start and end the line at any length. Away from the ends, the 0.15 km limit holds.
 - On a rotonda, `pnpm data:trace` names a piece by the rotonda only when `STREETS` lists the rotonda's name. Otherwise the piece keeps the name of its exit road.
 - For each limit that a route is over, `pnpm data:status` prints the difference and how many km are over the limit.
-- A landmark with no pin gets a stand-in pin: the point of the line at its km, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk. `pnpm data:status` prints each stand-in pin with its position, for a check by eye. A route with no pinned landmark has no stand-in pins, so it fails T11.
+- A landmark with no pin gets a stand-in pin: the point of the line at its km, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk, and to end the stretch of a ride that the map draws. `pnpm data:status` prints each stand-in pin with its position, for a check by eye. A route with no pinned landmark has no stand-in pins, so it fails T11.
 
 ## The road
 
