@@ -86,6 +86,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The preview of pnpm data:trips-check, if a check was stopped hard.
+    ".next-trips-check/**",
     // Local-only folder, not in git.
     "exclude/**",
     // MapLibre's worker, copied from node_modules (scripts/copy-map-worker.mts).

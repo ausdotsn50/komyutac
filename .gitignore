@@ -17,6 +17,8 @@
 
 # next.js
 /.next/
+# the preview that pnpm data:trips-check builds, removed when it ends
+/.next-trips-check/
 /out/
 
 # production

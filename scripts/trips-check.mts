@@ -7,11 +7,22 @@
 //   pnpm data:trips-check [<n>] [--url <address of a running preview>]
 //
 // Without --url it builds the app with the routes in preview
-// (NEXT_PUBLIC_SHOW_INCOMPLETE=1) and starts it on a free port, then stops
-// it at the end. The expected values come from scripts/five-trips.mts, as
-// in pnpm data:fares-check. Screenshots go to exclude/drafts/route-<n>-trips/.
+// (NEXT_PUBLIC_SHOW_INCOMPLETE=1) into its own folder, .next-trips-check,
+// and starts it on a free port. At the end it stops it and removes the
+// folder, so the build in .next stays as it was. Before it builds, it stops
+// when the disk has too little free space. The expected values come from
+// scripts/five-trips.mts, as in pnpm data:fares-check. Screenshots go to
+// exclude/drafts/route-<n>-trips/.
 import { spawn, spawnSync, type ChildProcess } from "node:child_process";
-import { mkdirSync, readdirSync, rmSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  statfsSync,
+  writeFileSync,
+} from "node:fs";
 import { register } from "node:module";
 import { createServer } from "node:net";
 import path from "node:path";
@@ -28,6 +39,7 @@ const { formatPeso } = await import("../lib/money");
 const { VEHICLE_WORDS } = await import("../lib/route-words");
 const { routeFiveTrips } = await import("./five-trips.mts");
 const { checkTripPage, tripsSummary } = await import("./trip-page.mts");
+const { diskSpaceCheck } = await import("./disk-space.mts");
 
 const USAGE =
   "Usage: pnpm data:trips-check [<n>] [--url <address of a running preview>]";
@@ -40,6 +52,29 @@ const only = positionals[0] === undefined ? undefined : Number(positionals[0]);
 if (positionals.length > 1 || (only !== undefined && !Number.isInteger(only))) {
   console.error(USAGE);
   process.exit(1);
+}
+
+/** The folder the preview is built into, in .gitignore. */
+const PREVIEW_DIR = ".next-trips-check";
+/**
+ * The free disk space the preview build needs. The preview of route 7 took
+ * 161 MiB at most in its folder, and .next with its dev state and cache
+ * takes about 294 MB. The route 1 build (#69) failed half written with
+ * 151 MiB left. 1 GiB leaves room for the build, its cache and what the
+ * system writes while it builds.
+ */
+const PREVIEW_BUILD_BYTES = 1024 ** 3;
+
+if (!values.url) {
+  const disk = statfsSync(".");
+  const space = diskSpaceCheck({
+    freeBytes: disk.bavail * disk.bsize,
+    neededBytes: PREVIEW_BUILD_BYTES,
+  });
+  if (!space.ok) {
+    console.error(space.message);
+    process.exit(1);
+  }
 }
 
 const DRAFTS = "exclude/drafts";
@@ -84,7 +119,34 @@ function freePort(): Promise<number> {
 }
 
 const NEXT = path.resolve("node_modules/next/dist/bin/next");
-const PREVIEW_ENV = { ...process.env, NEXT_PUBLIC_SHOW_INCOMPLETE: "1" };
+const PREVIEW_ENV = {
+  ...process.env,
+  NEXT_PUBLIC_SHOW_INCOMPLETE: "1",
+  TRIPS_CHECK_DIST_DIR: PREVIEW_DIR,
+};
+
+/**
+ * Files that `next build` points at its build folder. They are put back as
+ * they were, so the check leaves no change behind.
+ */
+const NEXT_REWRITES = ["tsconfig.json", "next-env.d.ts"];
+let savedFiles: { file: string; text: string | undefined }[] | undefined;
+
+function putBackFiles() {
+  for (const { file, text } of savedFiles ?? []) {
+    if (text === undefined) rmSync(file, { force: true });
+    else if (!existsSync(file) || readFileSync(file, "utf8") !== text) {
+      writeFileSync(file, text);
+    }
+  }
+}
+
+/** Removes the preview build and puts back what the build changed. */
+function removePreview() {
+  if (!savedFiles) return;
+  putBackFiles();
+  rmSync(PREVIEW_DIR, { recursive: true, force: true });
+}
 
 /**
  * Builds the app with the routes in preview and starts it. A production
@@ -92,14 +154,20 @@ const PREVIEW_ENV = { ...process.env, NEXT_PUBLIC_SHOW_INCOMPLETE: "1" };
  * second `next dev` would not.
  */
 async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
-  console.log("Building the app with the routes in preview");
+  console.log(`Building the app with the routes in preview, in ${PREVIEW_DIR}`);
+  savedFiles = NEXT_REWRITES.map((file) => ({
+    file,
+    text: existsSync(file) ? readFileSync(file, "utf8") : undefined,
+  }));
   const build = spawnSync(process.execPath, [NEXT, "build"], {
     env: PREVIEW_ENV,
     encoding: "utf8",
   });
+  putBackFiles();
   if (build.status !== 0) {
     console.error(build.stdout, build.stderr);
     console.error("The build failed, so no trip was checked.");
+    removePreview();
     process.exit(1);
   }
   const port = await freePort();
@@ -119,18 +187,26 @@ async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
     }
     await new Promise((resolve) => setTimeout(resolve, 500));
   }
-  stopServer(server);
+  await stopServer(server);
+  removePreview();
   console.error(`The preview did not start on ${url}.`);
   process.exit(1);
 }
 
-function stopServer(server: ChildProcess | undefined) {
-  if (!server?.pid) return;
+/** Stops the server and waits until it has stopped, so it writes nothing more. */
+async function stopServer(server: ChildProcess | undefined) {
+  if (!server?.pid || server.exitCode !== null || server.signalCode !== null)
+    return;
+  const stopped = new Promise((resolve) => server.once("exit", resolve));
   try {
     process.kill(-server.pid, "SIGTERM");
   } catch {
-    // Already stopped.
+    return; // Already stopped.
   }
+  await Promise.race([
+    stopped,
+    new Promise((resolve) => setTimeout(resolve, 10_000)),
+  ]);
 }
 
 /** The map has drawn its first view: its curtain is lifting or gone. */
@@ -142,8 +218,10 @@ const mapDrawn = () =>
 let server: ChildProcess | undefined;
 let browser: Browser | undefined;
 process.once("SIGINT", () => {
-  stopServer(server);
-  process.exit(130);
+  void stopServer(server).then(() => {
+    removePreview();
+    process.exit(130);
+  });
 });
 
 let pagesChecked = 0;
@@ -240,7 +318,8 @@ try {
   }
 } finally {
   await browser?.close();
-  stopServer(server);
+  await stopServer(server);
+  removePreview();
 }
 
 const summary = tripsSummary({ pagesChecked, pagesSame, fiveTripProblems });
