@@ -349,5 +349,105 @@
       "lng": 125.02255,
       "source": "draft"
     }
+  },
+  {
+    "id": "melon-st",
+    "name": "Melon St.",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.198253,
+      "lng": 124.994702,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "v-and-g-dela-cruz-memorial-school",
+    "name": "V&G Dela Cruz Memorial School",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.204962,
+      "lng": 124.996631,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "remedios-trinidad-romualdez-hospital",
+    "name": "Remedios Trinidad Romualdez Hospital",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.211703,
+      "lng": 125.000034,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "kingdom-hall-of-jejovas-witness-sagkahan",
+    "name": "Kingdom Hall of Jejova's Witness (Sagkahan)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.220052,
+      "lng": 125.003651,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "chooks-to-go-real-st",
+    "name": "Chooks To Go (Real St.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.22778,
+      "lng": 125.001557,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "hotel-estrella-real-st",
+    "name": "Hotel Estrella (Real St.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.236775,
+      "lng": 125.003139,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "big-bear-pizza-chicken-justice-rom-st",
+    "name": "Big Bear Pizza Chicken (Justice Rom. St.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.241802,
+      "lng": 125.006605,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sagkahan-national-high-school",
+    "name": "Sagkahan National High School",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.216084,
+      "lng": 125.00201,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "puregold-talipapa",
+    "name": "Puregold/Talipapa",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.208073,
+      "lng": 124.999237,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "dona-gorgonia-ave-corner-caimito-st",
+    "name": "Dona Gorgonia Ave. corner Caimito St.",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.20275,
+      "lng": 124.995241,
+      "source": "draft"
+    }
   }
 ]

@@ -133,6 +133,32 @@ export const ROUTE_GUIDES: Record<
     inbound: 1,
     terminal: PLACES["Tagpuro Villa Sofia"]!,
   },
+  12: {
+    file: "traditional",
+    page: 14,
+    inbound: 1,
+    terminal: PLACES["Cor. Diamond Street and Pearl Street"]!,
+    // OpenStreetMap places that are probably the guide's landmark, but whose
+    // names don't match by the script's rule. Drafts like the rest.
+    hints: {
+      "V&G Dela Cruz Memorial School": {
+        position: [124.996412, 11.204995],
+        note: "OpenStreetMap V & G Memorial Elementary School (node/12947014905) on Doña Gorgonia Avenue",
+      },
+      "Remedios Trinidad Romualdez Hospital": {
+        position: [124.999467, 11.211891],
+        note: "OpenStreetMap RTR Medical Foundation Hospital (relation/3318262) on Calanipawan Road",
+      },
+      "Kingdom Hall of Jejova's Witness (Sagkahan)": {
+        position: [125.003461, 11.2202],
+        note: "OpenStreetMap Kingdom Hall of Jehovah's Witnesses (node/4182790989) on Calanipawan Road",
+      },
+      "Dona Gorgonia Ave. corner Caimito St.": {
+        position: [124.99524, 11.20275],
+        note: "Where Caimito Street meets Doña Gorgonia Avenue on public/map/tacloban.pmtiles",
+      },
+    },
+  },
 };
 
 const config = ROUTE_GUIDES[lptrpNo];

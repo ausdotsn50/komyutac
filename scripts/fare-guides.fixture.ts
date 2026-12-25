@@ -252,6 +252,73 @@ export const guide10: FareGuide = {
   ],
 };
 
+export const guide12: FareGuide = {
+  plate: "HVU793",
+  lptrp_no: 12,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Sto Niño St Junction", "12.00", "9.50"],
+        [2, "Redemptorist Church", "12.00", "9.50"],
+        [3, "Kalipayan Road Junction", "12.00", "9.50"],
+        [4, "Sagkahan National High School", "12.00", "9.50"],
+        [5, "Puregold/Talipapa", "13.75", "11.00"],
+        [6, "Dona Gorgonia Ave. corner Caimito St.", "15.50", "12.50"],
+        [7, "Melon St.", "17.50", "14.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Melon St.", "0.00", "0.00"],
+        [1, "V&G Dela Cruz Memorial School", "12.00", "9.50"],
+        [2, "Remedios Trinidad Romualdez Hospital", "12.00", "9.50"],
+        [3, "Kingdom Hall of Jejova's Witness (Sagkahan)", "12.00", "9.50"],
+        [4, "Chooks To Go (Real St.)", "12.00", "9.50"],
+        [5, "Hotel Estrella (Real St.)", "13.75", "11.00"],
+        [6, "Big Bear Pizza Chicken (Justice Rom. St.)", "15.50", "12.50"],
+        [7, "Savemore", "17.50", "14.00"],
+      ]),
+    },
+  ],
+};
+
+/** Prints ₱16.20 at km 5 one way, and ₱16.25 the other way. */
+export const airconGuide12: FareGuide = {
+  plate: "HAC1926",
+  lptrp_no: 12,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Sto Niño St Junction", "14.00", "11.25"],
+        [2, "Redemptorist Church", "14.00", "11.25"],
+        [3, "Kalipayan Road Junction", "14.00", "11.25"],
+        [4, "Sagkahan National High School", "14.00", "11.25"],
+        [5, "Puregold/Talipapa", "16.20", "13.00"],
+        [6, "Dona Gorgonia Ave. corner Caimito St.", "18.50", "14.75"],
+        [7, "Melon St.", "20.50", "16.50"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Melon St.", "0.00", "0.00"],
+        [1, "V&G Dela Cruz Memorial School", "14.00", "11.25"],
+        [2, "Remedios Trinidad Romualdez Hospital", "14.00", "11.25"],
+        [3, "Kingdom Hall of Jejova's Witness (Sagkahan)", "14.00", "11.25"],
+        [4, "Chooks To Go (Real St.)", "14.00", "11.25"],
+        [5, "Hotel Estrella (Real St.)", "16.25", "13.00"],
+        [6, "Big Bear Pizza Chicken (Justice Rom. St.)", "18.50", "14.75"],
+        [7, "Savemore", "20.50", "16.50"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -275,4 +342,6 @@ export const GUIDES: readonly PlacedGuide[] = [
   },
   { ...guide9, file: "traditional", page: 26 },
   { ...guide10, file: "traditional", page: 22 },
+  { ...guide12, file: "traditional", page: 14 },
+  { ...airconGuide12, file: "modern", page: 5 },
 ];

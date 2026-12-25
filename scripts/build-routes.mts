@@ -119,6 +119,32 @@ const GUIDE_ROUTES: Record<
   },
   9: { guides: [{ file: "traditional", page: 26 }], inbound: 1 },
   10: { guides: [{ file: "traditional", page: 22 }], inbound: 1 },
+  // LTFRB has two pairs of guides for route 12. They differ only at km 6 of
+  // the way out. The "V&G (Phase 3 & 6)" pair puts it at the corner of Doña
+  // Gorgonia Avenue and Caimito Street, both on the LPTRP's streets. The
+  // "V&G (Phase 2 & 3)" pair (traditional p. 13, modern p. 6) puts it at the
+  // corner of Santan and Palmera Streets, which are not (ADR 0021).
+  12: {
+    guides: [
+      { file: "traditional", page: 14 },
+      { file: "modern", page: 5 },
+    ],
+    inbound: 1,
+    // Accepted for acceptance testing on 2026-12-25 (#81): Hotel Estrella
+    // (km 5) to Savemore (km 7) on the way in, and the corner of Doña
+    // Gorgonia Avenue and Caimito Street (km 13) back to Melon St. (km 14).
+    shortStretches: [
+      { fromKm: 5, toKm: 7, roadKm: 1.57 },
+      { fromKm: 13, toKm: 14, roadKm: 0.69 },
+    ],
+    // OpenStreetMap has one Doña Gorgonia Avenue from Caimito Street to
+    // Calanipawan Road, and one Don Julio Street, which the LPTRP calls
+    // "V&G Don Julio Street" on the way back.
+    sameRoads: [
+      ["Doña Gorgonia Avenue Extension", "Doña Gorgonia Avenue"],
+      ["Don Julio Street", "V&G Don Julio Street"],
+    ],
+  },
 };
 
 const VEHICLE_CLASSES = new Set([

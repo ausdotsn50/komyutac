@@ -163,6 +163,28 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5.8),
     },
   ],
+  12: [
+    {
+      kind: "under 4 km",
+      from: "remedios-trinidad-romualdez-hospital",
+      to: "hotel-estrella-real-st",
+      km: km(3),
+    },
+    { kind: "over 4 km", from: "savemore", to: "puregold-talipapa", km: km(5) },
+    {
+      kind: "full trip to downtown",
+      from: "melon-st",
+      to: "savemore",
+      km: km(7),
+    },
+    { kind: "full trip back", from: "savemore", to: "melon-st", km: km(7) },
+    {
+      kind: "through downtown",
+      from: "chooks-to-go-real-st",
+      to: "kalipayan-road",
+      km: km(6),
+    },
+  ],
 };
 
 /** One of the five trips, as it should show on the trip page at `path`. */

@@ -259,6 +259,66 @@
       "street": "Airport Road",
       "barangay": "Barangay 88",
       "city": "Tacloban City"
+    },
+    {
+      "place_id": "melon-st",
+      "street": "Diamond Street",
+      "barangay": "Barangay 109",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "v-and-g-dela-cruz-memorial-school",
+      "street": "Doña Gorgonia Avenue",
+      "barangay": "Barangay 109",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "remedios-trinidad-romualdez-hospital",
+      "street": "Calanipawan Road",
+      "barangay": "96 Calanipawan",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "kingdom-hall-of-jejovas-witness-sagkahan",
+      "street": "Calanipawan Road",
+      "barangay": "63 Mangga",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "chooks-to-go-real-st",
+      "street": "Real Street",
+      "barangay": "59-A Sampaguita",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "hotel-estrella-real-st",
+      "street": "Real Street",
+      "barangay": "Barangay 51",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "big-bear-pizza-chicken-justice-rom-st",
+      "street": "Real Street",
+      "barangay": "Barangay 25",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "sagkahan-national-high-school",
+      "street": "Calanipawan Road",
+      "barangay": "Barangay 64",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "puregold-talipapa",
+      "street": "Calanipawan Road",
+      "barangay": "96 Calanipawan",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "dona-gorgonia-ave-corner-caimito-st",
+      "street": "Caimito Street",
+      "barangay": "Barangay 109",
+      "city": "Tacloban City"
     }
   ],
   "places": [
@@ -287,7 +347,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -342,7 +403,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -377,7 +439,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -394,7 +457,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 31",
@@ -411,7 +475,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -461,7 +526,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -478,7 +544,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Arellano Street",
       "barangay": "Barangay 52",
@@ -495,7 +562,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -525,7 +593,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 14",
@@ -542,7 +611,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 29",
@@ -615,7 +685,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -662,7 +733,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -679,7 +751,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 27",
@@ -720,7 +793,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 43-A",
@@ -769,7 +843,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -796,7 +871,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 21-A",
@@ -824,7 +900,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -852,7 +929,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -940,7 +1018,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -1007,7 +1086,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21",
@@ -1024,7 +1104,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -1075,7 +1156,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -1106,7 +1188,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -1133,7 +1216,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 24",
@@ -1173,7 +1257,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -1190,7 +1275,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48",
@@ -1207,7 +1293,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -1252,7 +1339,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 26",
@@ -1303,7 +1391,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 29",
@@ -1320,7 +1409,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -1356,7 +1446,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -1373,7 +1464,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 7",
@@ -1447,7 +1539,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -1472,7 +1565,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "56 Pericohon",
@@ -1500,7 +1594,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -1557,7 +1652,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -1585,7 +1681,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -1602,7 +1699,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -1619,7 +1717,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -1655,7 +1754,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -1693,7 +1793,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 47",
@@ -1720,7 +1821,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 42",
@@ -1814,7 +1916,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "V. Mapa Street",
       "barangay": "Libertad",
@@ -1901,7 +2004,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -1961,7 +2065,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -1978,7 +2083,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -1995,7 +2101,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -2025,7 +2132,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 40",
@@ -2158,7 +2266,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -2193,7 +2302,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -2263,7 +2373,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 31",
@@ -2340,7 +2451,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 26",
@@ -2432,7 +2544,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 30",
@@ -2458,7 +2571,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Barangay 5-A",
@@ -2497,7 +2611,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -2514,7 +2629,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -2526,7 +2642,9 @@
       "kind": "school",
       "lat": 11.216793,
       "lng": 125.001508,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 62-A",
       "city": "Tacloban City"
@@ -2542,7 +2660,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -2586,7 +2705,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 41",
@@ -2603,7 +2723,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -2631,7 +2752,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -2696,7 +2818,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 43-B",
@@ -2726,7 +2849,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -2762,7 +2886,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -2789,7 +2914,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -2852,7 +2978,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -2929,7 +3056,9 @@
       "kind": "townhall",
       "lat": 11.204798,
       "lng": 124.999502,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Saint Paul Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -3101,7 +3230,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 46",
@@ -3146,7 +3276,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 29",
@@ -3237,7 +3368,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -3254,7 +3386,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -3311,7 +3444,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 60",
@@ -3373,7 +3507,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 29",
@@ -3390,7 +3525,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -3418,7 +3554,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 45",
@@ -3435,7 +3572,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -3452,7 +3590,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 48-A",
@@ -3469,7 +3608,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 5",
@@ -3486,7 +3626,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -3503,7 +3644,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6-A",
@@ -3518,7 +3660,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Elong",
       "barangay": "Barangay 62-A",
@@ -3541,7 +3684,9 @@
       "kind": "townhall",
       "lat": 11.220579,
       "lng": 124.999754,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
     },
@@ -3554,7 +3699,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -3632,7 +3778,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 8",
@@ -3838,7 +3985,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 25",
@@ -3878,7 +4026,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "V. Mapa Street",
       "barangay": "Libertad",
@@ -4091,7 +4240,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "63 Mangga",
@@ -4108,7 +4258,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -4204,7 +4355,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -4221,7 +4373,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 29",
@@ -4238,7 +4391,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -4255,7 +4409,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -4272,7 +4427,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -4308,7 +4464,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -4325,7 +4482,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 41",
@@ -4362,7 +4520,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -4388,7 +4547,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -4405,7 +4565,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -4422,7 +4583,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 20",
@@ -4439,7 +4601,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 27",
@@ -4456,7 +4619,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -4481,7 +4645,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -4509,7 +4674,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -4592,7 +4758,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -4609,7 +4776,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -4626,7 +4794,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -4656,7 +4825,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -4682,7 +4852,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -4699,7 +4870,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 30",
@@ -4738,7 +4910,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -4755,7 +4928,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -4772,7 +4946,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 5-A",
@@ -4789,7 +4964,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -4871,7 +5047,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -4946,7 +5123,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -5008,7 +5186,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -5025,7 +5204,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -5082,7 +5262,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -5107,7 +5288,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -5122,7 +5304,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Aslum Sagkahan Road",
       "barangay": "Barangay 60",
@@ -5139,7 +5322,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -5182,7 +5366,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48",
@@ -5199,7 +5384,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -5262,7 +5448,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -5279,7 +5466,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 5-A",
@@ -5296,7 +5484,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -5313,7 +5502,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -5340,7 +5530,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -5409,7 +5600,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 37",
@@ -5426,7 +5618,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -5498,7 +5691,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -5515,7 +5709,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 44",
@@ -5532,7 +5727,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -5568,7 +5764,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Sampaguita Street",
       "barangay": "59-A Sampaguita",
@@ -5595,7 +5792,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -5672,7 +5870,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "63 Mangga",
@@ -5687,7 +5886,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "63 Mangga",
@@ -5704,7 +5904,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -5721,7 +5922,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 28",
@@ -5764,7 +5966,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -5781,7 +5984,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 16",
@@ -6093,7 +6297,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -6105,7 +6310,9 @@
       "kind": "fast_food",
       "lat": 11.2091,
       "lng": 124.999421,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -6156,7 +6363,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -6224,7 +6432,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 33",
@@ -6254,7 +6463,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -6271,7 +6481,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -6288,7 +6499,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 51",
@@ -6447,7 +6659,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 24",
@@ -6474,7 +6687,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 29",
@@ -6489,7 +6703,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -6506,7 +6721,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -6534,7 +6750,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 28",
@@ -6555,7 +6772,9 @@
       "kind": "school",
       "lat": 11.20925,
       "lng": 124.994631,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -6566,7 +6785,9 @@
       "kind": "residential",
       "lat": 11.201451,
       "lng": 124.99436,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Mangga Street",
       "barangay": "Barangay 109",
       "city": "Tacloban City"
@@ -6590,7 +6811,9 @@
       "kind": "townhall",
       "lat": 11.208968,
       "lng": 124.998853,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -6621,7 +6844,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "63 Mangga",
@@ -6648,7 +6872,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Independencia Street",
       "barangay": "Barangay 47",
@@ -6763,7 +6988,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -7226,7 +7452,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 19",
@@ -7247,7 +7474,9 @@
       "kind": "car_wash",
       "lat": 11.217124,
       "lng": 125.002482,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -7285,7 +7514,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 54-A",
@@ -7323,7 +7553,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -7349,7 +7580,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 52",
@@ -7366,7 +7598,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -7595,7 +7828,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -7612,7 +7846,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6-A",
@@ -7653,7 +7888,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -7670,7 +7906,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -7697,7 +7934,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -7714,7 +7952,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -7731,7 +7970,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -7758,7 +7998,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 32",
@@ -7799,7 +8040,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -7816,7 +8058,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -7833,7 +8076,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -7861,7 +8105,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 25",
@@ -7888,7 +8133,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 25",
@@ -7915,7 +8161,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 41",
@@ -7967,7 +8214,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -7979,7 +8227,9 @@
       "kind": "fast_food",
       "lat": 11.207158,
       "lng": 124.997056,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Doña Gorgonia Avenue",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -8015,7 +8265,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -8032,7 +8283,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -8068,7 +8320,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -8111,7 +8364,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 27",
@@ -8149,7 +8403,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -8166,7 +8421,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 24",
@@ -8183,7 +8439,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -8200,7 +8457,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -8212,7 +8470,9 @@
       "kind": "cemetery",
       "lat": 11.214604,
       "lng": 124.998389,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -8228,7 +8488,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -8286,7 +8547,9 @@
       "kind": "fast_food",
       "lat": 11.208529,
       "lng": 124.999429,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -8302,7 +8565,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -8369,7 +8633,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "59-A Sampaguita",
@@ -8386,7 +8651,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -8442,7 +8708,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -8464,7 +8731,9 @@
       "kind": "hardware",
       "lat": 11.208897,
       "lng": 124.999518,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -8480,7 +8749,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -8495,7 +8765,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Utap",
@@ -8577,7 +8848,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -8594,7 +8866,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -8640,7 +8913,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -8655,7 +8929,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 60",
@@ -8672,7 +8947,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 32",
@@ -8699,7 +8975,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 20",
@@ -8716,7 +8993,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -8731,7 +9009,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "56 Pericohon",
@@ -8759,7 +9038,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -8786,7 +9066,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -8844,7 +9125,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -8871,7 +9153,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -8888,7 +9171,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -8905,7 +9189,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -8922,7 +9207,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 26",
@@ -9003,7 +9289,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -9090,7 +9377,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 52",
@@ -9204,7 +9492,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -9221,7 +9510,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -9236,7 +9526,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -9271,7 +9562,9 @@
       "kind": "fast_food",
       "lat": 11.20905,
       "lng": 124.999368,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -9287,7 +9580,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -9304,7 +9598,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -9321,7 +9616,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -9338,7 +9634,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 17",
@@ -9355,7 +9652,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 29",
@@ -9372,7 +9670,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 27",
@@ -9389,7 +9688,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -9451,7 +9751,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -9503,7 +9804,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -9520,7 +9822,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 27",
@@ -9547,7 +9850,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -9564,7 +9868,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -9598,7 +9903,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -9615,7 +9921,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 22",
@@ -9655,7 +9962,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Trece Martirez Street",
       "barangay": "Libertad",
@@ -9672,7 +9980,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -9689,7 +9998,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -9797,7 +10107,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 34",
@@ -9814,7 +10125,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -9858,7 +10170,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -9875,7 +10188,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -9908,7 +10222,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -9978,7 +10293,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -10059,7 +10375,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -10076,7 +10393,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -10163,7 +10481,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -10210,7 +10529,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -10227,7 +10547,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 24",
@@ -10255,7 +10576,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -10345,7 +10667,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -10362,7 +10685,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -10408,7 +10732,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -10430,7 +10755,9 @@
       "kind": "hairdresser",
       "lat": 11.208345,
       "lng": 124.999118,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -10446,7 +10773,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -10461,7 +10789,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 60-A",
@@ -10488,7 +10817,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 5-A",
@@ -10525,7 +10855,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -10580,7 +10911,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -10606,7 +10938,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 48",
@@ -10623,7 +10956,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 18",
@@ -10750,7 +11084,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 25",
@@ -10762,7 +11097,9 @@
       "kind": "fast_food",
       "lat": 11.199296,
       "lng": 124.993161,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -10789,7 +11126,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -10881,7 +11219,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -10908,7 +11247,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -10925,7 +11265,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -10963,7 +11304,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Kalipayan Road",
       "barangay": "Barangay 59-B",
@@ -10991,7 +11333,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -11022,7 +11365,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -11039,7 +11383,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 14",
@@ -11056,7 +11401,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Quezon Boulevard",
       "barangay": "Barangay 37",
@@ -11099,7 +11445,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -11130,7 +11477,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -11175,7 +11523,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -11192,7 +11541,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 13",
@@ -11209,7 +11559,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -11249,7 +11600,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 24",
@@ -11266,7 +11618,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -11283,7 +11636,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 29",
@@ -11300,7 +11654,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -11350,7 +11705,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -11514,7 +11870,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -11570,7 +11927,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -11587,7 +11945,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -11604,7 +11963,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -11662,7 +12022,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 49",
@@ -11679,7 +12040,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 18",
@@ -11696,7 +12058,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -11727,7 +12090,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -11744,7 +12108,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -11761,7 +12126,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21",
@@ -11786,7 +12152,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "El Reposo",
       "barangay": "55 El Reposo",
@@ -11803,7 +12170,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -11842,7 +12210,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -11859,7 +12228,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 42",
@@ -11876,7 +12246,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -11893,7 +12264,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -11910,7 +12282,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -11927,7 +12300,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -12002,7 +12376,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -12049,7 +12424,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -12123,7 +12499,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -12188,7 +12565,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -12215,7 +12593,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -12271,7 +12650,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -12288,7 +12668,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -12325,7 +12706,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 37",
@@ -12340,7 +12722,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -12376,7 +12759,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -12393,7 +12777,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -12410,7 +12795,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 19",
@@ -12427,7 +12813,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 43-B",
@@ -12455,7 +12842,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -12510,7 +12898,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 14",
@@ -12527,7 +12916,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 47",
@@ -12544,7 +12934,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 13",
@@ -12561,7 +12952,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 15",
@@ -12598,7 +12990,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -12656,7 +13049,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -12685,7 +13079,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -12702,7 +13097,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -12752,7 +13148,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -12767,7 +13164,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "59-A Sampaguita",
@@ -12832,7 +13230,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Quezon Boulevard",
       "barangay": "Barangay 37",
@@ -12893,7 +13292,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "V. Mapa Street",
       "barangay": "Libertad",
@@ -12923,7 +13323,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 43-B",
@@ -12975,7 +13376,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 51-A",
@@ -13003,7 +13405,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -13057,7 +13460,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -13092,7 +13496,9 @@
       "kind": "car",
       "lat": 11.21332,
       "lng": 125.00467,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -13117,7 +13523,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -13149,7 +13556,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -13219,7 +13627,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -13236,7 +13645,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -13253,7 +13663,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 26",
@@ -13268,7 +13679,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -13299,7 +13711,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Mendiola Boulevard",
       "barangay": "Barangay 37",
@@ -13316,7 +13729,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Mendiola Boulevard",
       "barangay": "Barangay 37",
@@ -13333,7 +13747,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 20",
@@ -13382,7 +13797,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 29",
@@ -13394,7 +13810,9 @@
       "kind": "appliance",
       "lat": 11.213783,
       "lng": 125.001202,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -13421,7 +13839,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 15",
@@ -13454,7 +13873,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 52",
@@ -13469,7 +13889,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 52",
@@ -13486,7 +13907,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 13",
@@ -13503,7 +13925,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -13520,7 +13943,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -13537,7 +13961,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 44-A",
@@ -13554,7 +13979,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -13575,7 +14001,9 @@
       "kind": "pitch",
       "lat": 11.208508,
       "lng": 124.999628,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -13586,7 +14014,9 @@
       "kind": "fitness_centre",
       "lat": 11.208008,
       "lng": 124.999993,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -13634,7 +14064,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -13697,7 +14128,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 28",
@@ -13712,7 +14144,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -13729,7 +14162,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -13746,7 +14180,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -13773,7 +14208,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -13790,7 +14226,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -13807,7 +14244,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -13824,7 +14262,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -13855,7 +14294,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 37",
@@ -13867,7 +14307,9 @@
       "kind": "laundry",
       "lat": 11.208979,
       "lng": 125.000333,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Taboan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -13883,7 +14325,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -13955,7 +14398,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -14032,7 +14476,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -14059,7 +14504,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -14076,7 +14522,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -14093,7 +14540,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 17",
@@ -14144,7 +14592,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 40",
@@ -14185,7 +14634,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -14202,7 +14652,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -14271,7 +14722,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -14302,7 +14754,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -14333,7 +14786,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -14364,7 +14818,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -14379,7 +14834,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -14396,7 +14852,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -14413,7 +14870,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 30",
@@ -14449,7 +14907,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 32",
@@ -14466,7 +14925,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 27",
@@ -14509,7 +14969,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 62-A",
@@ -14526,7 +14987,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 48",
@@ -14563,7 +15025,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 30",
@@ -14594,7 +15057,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -14644,7 +15108,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -14675,7 +15140,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -14753,7 +15219,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -14765,7 +15232,9 @@
       "kind": "residential",
       "lat": 11.207487,
       "lng": 124.996305,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Area 1",
       "barangay": "Barangay 109",
       "city": "Tacloban City"
@@ -14781,7 +15250,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21",
@@ -14798,7 +15268,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 47",
@@ -14829,7 +15300,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -14856,7 +15328,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -14883,7 +15356,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -14952,7 +15426,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -14969,7 +15444,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -15024,7 +15500,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -15069,7 +15546,9 @@
       "kind": "guest_house",
       "lat": 11.199118,
       "lng": 124.993268,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -15083,7 +15562,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -15109,7 +15589,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -15126,7 +15607,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -15154,7 +15636,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -15176,7 +15659,9 @@
       "kind": "yes",
       "lat": 11.200736,
       "lng": 124.991793,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -15230,7 +15715,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Barangay 8-A",
@@ -15247,7 +15733,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -15264,7 +15751,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -15302,7 +15790,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -15380,7 +15869,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -15395,7 +15885,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 60",
@@ -15496,7 +15987,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 28",
@@ -15513,7 +16005,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 22",
@@ -15530,7 +16023,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -15558,7 +16052,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 49",
@@ -15614,7 +16109,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 50",
@@ -15631,7 +16127,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -15648,7 +16145,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -15665,7 +16163,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 7",
@@ -15694,7 +16193,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 50",
@@ -15831,7 +16331,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 18",
@@ -15881,7 +16382,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -15925,7 +16427,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 20",
@@ -15942,7 +16445,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -16026,7 +16530,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -16043,7 +16548,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -16069,7 +16575,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 47",
@@ -16086,7 +16593,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -16103,7 +16611,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -16128,7 +16637,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6",
@@ -16145,7 +16655,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 26",
@@ -16172,7 +16683,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21",
@@ -16189,7 +16701,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -16206,7 +16719,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -16223,7 +16737,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 43-B",
@@ -16240,7 +16755,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -16278,7 +16794,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 34",
@@ -16316,7 +16833,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -16348,7 +16866,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -16386,7 +16905,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -16403,7 +16923,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -16455,7 +16976,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -16472,7 +16994,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 20",
@@ -16489,7 +17012,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 6-A",
@@ -16506,7 +17030,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 13",
@@ -16523,7 +17048,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 6-A",
@@ -16563,7 +17089,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -16578,7 +17105,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -16614,7 +17142,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -16631,7 +17160,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -16658,7 +17188,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -16675,7 +17206,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -16705,7 +17237,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 25",
@@ -16759,7 +17292,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 5",
@@ -16787,7 +17321,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 31",
@@ -16804,7 +17339,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Jones Street",
       "barangay": "Libertad",
@@ -16841,7 +17377,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -16870,7 +17407,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -16897,7 +17435,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -16914,7 +17453,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 26",
@@ -16931,7 +17471,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -16989,7 +17530,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -17019,7 +17561,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 30",
@@ -17056,7 +17599,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -17073,7 +17617,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -17085,7 +17630,9 @@
       "kind": "industrial",
       "lat": 11.212604,
       "lng": 125.000481,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -17111,7 +17658,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -17128,7 +17676,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -17145,7 +17694,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -17162,7 +17712,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -17193,7 +17744,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -17248,7 +17800,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -17265,7 +17818,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -17282,7 +17836,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -17318,7 +17873,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 27",
@@ -17335,7 +17891,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 25",
@@ -17362,7 +17919,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 28",
@@ -17379,7 +17937,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -17409,7 +17968,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -17444,7 +18004,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -17474,7 +18035,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -17524,7 +18086,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -17584,7 +18147,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 26",
@@ -17601,7 +18165,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -17633,7 +18198,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 41",
@@ -17650,7 +18216,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -17662,7 +18229,9 @@
       "kind": "residential",
       "lat": 11.216333,
       "lng": 125.000376,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "barangay": "Barangay 62-A",
       "city": "Tacloban City"
     },
@@ -17672,7 +18241,9 @@
       "kind": "residential",
       "lat": 11.214904,
       "lng": 125.002219,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -17698,7 +18269,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -17715,7 +18287,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21",
@@ -17741,7 +18314,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -17758,7 +18332,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -17785,7 +18360,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -17832,7 +18408,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -17849,7 +18426,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 30",
@@ -17866,7 +18444,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -17881,7 +18460,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -17947,7 +18527,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -18001,7 +18582,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -18040,7 +18622,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -18081,7 +18664,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -18112,7 +18696,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -18167,7 +18752,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 62",
@@ -18215,7 +18801,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -18232,7 +18819,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8",
@@ -18249,7 +18837,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 13",
@@ -18266,7 +18855,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -18293,7 +18883,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 28",
@@ -18333,7 +18924,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -18350,7 +18942,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -18409,7 +19002,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -18426,7 +19020,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -18460,7 +19055,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 50-A",
@@ -18477,7 +19073,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -18494,7 +19091,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -18511,7 +19109,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -18548,7 +19147,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -18565,7 +19165,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -18611,7 +19212,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -18661,7 +19263,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -18717,7 +19320,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -18734,7 +19338,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 21-A",
@@ -18751,7 +19356,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -18809,7 +19415,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 59-B",
@@ -18826,7 +19433,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -18852,7 +19460,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -18919,7 +19528,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -18949,7 +19559,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -18966,7 +19577,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -19010,7 +19622,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -19027,7 +19640,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -19053,7 +19667,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -19119,7 +19734,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -19161,7 +19777,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -19217,7 +19834,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -19234,7 +19852,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -19305,7 +19924,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -19320,7 +19940,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 49",
@@ -19337,7 +19958,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Independencia Street",
       "barangay": "Barangay 50",
@@ -19354,7 +19976,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Independencia Street",
       "barangay": "Barangay 50",
@@ -19369,7 +19992,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 49",
@@ -19397,7 +20021,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -19414,7 +20039,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -19517,7 +20143,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 49",
@@ -19534,7 +20161,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -19551,7 +20179,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -19586,7 +20215,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 28",
@@ -19603,7 +20233,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -19620,7 +20251,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -19637,7 +20269,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -19652,7 +20285,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "4th Street",
       "barangay": "59-A Sampaguita",
@@ -19669,7 +20303,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 16",
@@ -19742,7 +20377,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 49",
@@ -19759,7 +20395,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 49",
@@ -19776,7 +20413,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 49",
@@ -19863,7 +20501,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 44",
@@ -19880,7 +20519,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -19905,7 +20545,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 50-A",
@@ -19928,7 +20569,9 @@
       "kind": "residential",
       "lat": 11.205779,
       "lng": 124.998292,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Gutan Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -19944,7 +20587,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 6-A",
@@ -19994,7 +20638,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 25",
@@ -20021,7 +20666,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 25",
@@ -20079,7 +20725,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -20091,7 +20738,9 @@
       "kind": "residential",
       "lat": 11.212915,
       "lng": 125.002428,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
     },
@@ -20125,7 +20774,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -20155,7 +20805,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -20172,7 +20823,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -20219,7 +20871,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Tarcela Street",
       "barangay": "Barangay 37",
@@ -20236,7 +20889,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -20263,7 +20917,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 40",
@@ -20290,7 +20945,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -20477,7 +21133,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -20504,7 +21161,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -20521,7 +21179,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -20538,7 +21197,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -20555,7 +21215,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -20567,7 +21228,9 @@
       "kind": "hairdresser",
       "lat": 11.209016,
       "lng": 124.99936,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -20603,7 +21266,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -20671,7 +21335,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -20702,7 +21367,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -20742,7 +21408,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -20818,7 +21485,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -20924,7 +21592,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -20991,7 +21660,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -21016,7 +21686,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 61",
@@ -21033,7 +21704,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -21059,7 +21731,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 32",
@@ -21074,7 +21747,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -21119,7 +21793,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -21136,7 +21811,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 15",
@@ -21153,7 +21829,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 5",
@@ -21170,7 +21847,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -21201,7 +21879,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -21227,7 +21906,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -21305,7 +21985,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -21336,7 +22017,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Quezon Boulevard",
       "barangay": "Barangay 13",
@@ -21363,7 +22045,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 47",
@@ -21380,7 +22063,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 30",
@@ -21397,7 +22081,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Tarcela Street",
       "barangay": "Barangay 37",
@@ -21424,7 +22109,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 50",
@@ -21451,7 +22137,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -21520,7 +22207,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -21588,7 +22276,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Torres Street",
       "barangay": "Barangay 37",
@@ -21605,7 +22294,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -21640,7 +22330,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 62",
@@ -21679,7 +22370,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -21696,7 +22388,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -21741,7 +22434,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -21758,7 +22452,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -21773,7 +22468,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Dadison Street",
       "barangay": "Barangay 54",
@@ -21804,7 +22500,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -21821,7 +22518,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 19",
@@ -21838,7 +22536,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -21865,7 +22564,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -21910,7 +22610,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -21941,7 +22642,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Jones Street",
       "barangay": "Libertad",
@@ -21999,7 +22701,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -22016,7 +22719,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -22033,7 +22737,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -22060,7 +22765,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -22110,7 +22816,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -22157,7 +22864,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -22174,7 +22882,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -22191,7 +22900,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -22218,7 +22928,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -22264,7 +22975,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 13",
@@ -22281,7 +22993,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -22293,7 +23006,9 @@
       "kind": "car",
       "lat": 11.214212,
       "lng": 125.002141,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -22309,7 +23024,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -22347,7 +23063,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 48-A",
@@ -22409,7 +23126,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 62",
@@ -22426,7 +23144,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Tarcela Street",
       "barangay": "Barangay 37",
@@ -22506,7 +23225,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -22542,7 +23262,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -22588,7 +23309,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 27",
@@ -22638,7 +23360,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -22710,7 +23433,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -22761,7 +23485,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -22789,7 +23514,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -22870,7 +23596,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Barangay 42",
@@ -22913,7 +23640,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -22986,7 +23714,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 46",
@@ -23003,7 +23732,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -23030,7 +23760,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -23119,7 +23850,9 @@
       "kind": "public_building",
       "lat": 11.216922,
       "lng": 125.002522,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -23208,7 +23941,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 25",
@@ -23225,7 +23959,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -23292,7 +24027,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -23328,7 +24064,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 7",
@@ -23365,7 +24102,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -23420,7 +24158,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 29",
@@ -23512,7 +24251,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -23529,7 +24269,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -23546,7 +24287,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -23563,7 +24305,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 41",
@@ -23596,7 +24339,9 @@
       "kind": "supermarket",
       "lat": 11.206595,
       "lng": 124.997959,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Gurami Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -23612,7 +24357,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48-A",
@@ -23668,7 +24414,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -23685,7 +24432,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -23744,7 +24492,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -23761,7 +24510,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -23788,7 +24538,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -23805,7 +24556,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -23850,7 +24602,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Barangay 5-A",
@@ -23867,7 +24620,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -23884,7 +24638,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -23901,7 +24656,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -24012,7 +24768,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -24029,7 +24786,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -24100,7 +24858,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -24131,7 +24890,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -24219,7 +24979,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -24273,7 +25034,9 @@
       "kind": "place_of_worship",
       "lat": 11.207127,
       "lng": 124.999376,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Saint Paul Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -24284,7 +25047,9 @@
       "kind": "school",
       "lat": 11.206677,
       "lng": 124.997603,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Don Julio Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -24295,7 +25060,9 @@
       "kind": "place_of_worship",
       "lat": 11.206495,
       "lng": 124.999161,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Don Julio Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -24383,7 +25150,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -24436,7 +25204,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -24507,7 +25276,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -24585,7 +25355,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -24602,7 +25373,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -24619,7 +25391,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -24636,7 +25409,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Barangay 5-A",
@@ -24653,7 +25427,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -24680,7 +25455,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 7",
@@ -24717,7 +25493,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23",
@@ -24734,7 +25511,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 40",
@@ -25007,7 +25785,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6",
@@ -25019,7 +25798,9 @@
       "kind": "appliance",
       "lat": 11.213673,
       "lng": 125.001127,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -25035,7 +25816,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -25065,7 +25847,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 29",
@@ -25092,7 +25875,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -25134,7 +25918,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -25151,7 +25936,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -25180,7 +25966,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -25197,7 +25984,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 26",
@@ -25235,7 +26023,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -25399,7 +26188,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -25411,7 +26201,9 @@
       "kind": "cafe",
       "lat": 11.213609,
       "lng": 125.001084,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -25422,7 +26214,9 @@
       "kind": "medical_supply",
       "lat": 11.213815,
       "lng": 125.001224,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -25555,7 +26349,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -25582,7 +26377,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -25599,7 +26395,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -25636,7 +26433,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -25663,7 +26461,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -25733,7 +26532,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 8",
@@ -25750,7 +26550,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 50",
@@ -25777,7 +26578,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -25817,7 +26619,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Barangay 8",
@@ -25834,7 +26637,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -25851,7 +26655,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -25891,7 +26696,9 @@
       "kind": "fuel",
       "lat": 11.214757,
       "lng": 125.00062,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -25948,7 +26755,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -25965,7 +26773,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 37",
@@ -26010,7 +26819,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -26050,7 +26860,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -26174,7 +26985,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -26189,7 +27001,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 53",
@@ -26218,7 +27031,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -26235,7 +27049,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -26279,7 +27094,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -26305,7 +27121,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -26343,7 +27160,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -26371,7 +27189,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -26388,7 +27207,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -26428,7 +27248,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -26455,7 +27276,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -26472,7 +27294,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -26512,7 +27335,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 30",
@@ -26529,7 +27353,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 26",
@@ -26585,7 +27410,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -26684,7 +27510,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 28",
@@ -26701,7 +27528,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Libertad",
@@ -26718,7 +27546,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "barangay": "Libertad",
       "city": "Tacloban City"
@@ -26745,7 +27574,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 16",
@@ -26757,7 +27587,9 @@
       "kind": "car_wash",
       "lat": 11.209203,
       "lng": 124.999807,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Taboan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -26798,7 +27630,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -26815,7 +27648,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -26832,7 +27666,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -26860,7 +27695,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -26887,7 +27723,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -26904,7 +27741,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 29",
@@ -26919,7 +27757,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 57",
@@ -26951,7 +27790,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6",
@@ -26979,7 +27819,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 7",
@@ -26991,7 +27832,9 @@
       "kind": "copyshop",
       "lat": 11.208274,
       "lng": 124.999421,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -27031,7 +27874,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -27048,7 +27892,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 38",
@@ -27094,7 +27939,9 @@
       "kind": "supermarket",
       "lat": 11.208147,
       "lng": 124.999016,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -27110,7 +27957,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 35",
@@ -27174,7 +28022,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -27191,7 +28040,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -27208,7 +28058,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -27223,7 +28074,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "55 El Reposo",
@@ -27240,7 +28092,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 7",
@@ -27297,7 +28150,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Trece Martirez Street",
       "barangay": "Libertad",
@@ -27337,7 +28191,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -27354,7 +28209,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -27371,7 +28227,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21",
@@ -27388,7 +28245,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 29",
@@ -27405,7 +28263,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -27422,7 +28281,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -27449,7 +28309,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -27466,7 +28327,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -27483,7 +28345,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -27520,7 +28383,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Senator Enage Street",
       "barangay": "Libertad",
@@ -27545,7 +28409,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Dadison Street",
       "barangay": "56 Pericohon",
@@ -27560,7 +28425,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "56 Pericohon",
@@ -27577,7 +28443,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -27594,7 +28461,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -27611,7 +28479,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -27628,7 +28497,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 30",
@@ -27645,7 +28515,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -27662,7 +28533,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -27679,7 +28551,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 29",
@@ -27701,7 +28574,9 @@
       "kind": "hardware",
       "lat": 11.199183,
       "lng": 124.991729,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -27717,7 +28592,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -27744,7 +28620,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -27761,7 +28638,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -27778,7 +28656,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -27795,7 +28674,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -27822,7 +28702,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 17",
@@ -27839,7 +28720,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -27856,7 +28738,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -27883,7 +28766,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -27900,7 +28784,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -27950,7 +28835,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -27981,7 +28867,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -28026,7 +28913,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santa Cruz Street",
       "barangay": "Barangay 49",
@@ -28043,7 +28931,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 18",
@@ -28085,7 +28974,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 6",
@@ -28131,7 +29021,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -28246,7 +29137,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -28274,7 +29166,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -28314,7 +29207,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 13",
@@ -28351,7 +29245,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -28368,7 +29263,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -28385,7 +29281,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 41",
@@ -28412,7 +29309,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 34",
@@ -28439,7 +29337,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -28456,7 +29355,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -28473,7 +29373,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 25",
@@ -28490,7 +29391,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 8",
@@ -28507,7 +29409,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -28595,7 +29498,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48",
@@ -28612,7 +29516,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 22",
@@ -28629,7 +29534,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -28646,7 +29552,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 31",
@@ -28906,7 +29813,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 34",
@@ -28939,7 +29847,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -28956,7 +29865,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Mendiola Boulevard",
       "barangay": "Barangay 37",
@@ -28973,7 +29883,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 27",
@@ -28990,7 +29901,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -29007,7 +29919,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -29044,7 +29957,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -29061,7 +29975,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -29078,7 +29993,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -29114,7 +30030,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -29141,7 +30058,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 30",
@@ -29158,7 +30076,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -29221,7 +30140,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -29238,7 +30158,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -29255,7 +30176,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -29272,7 +30194,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 14",
@@ -29298,7 +30221,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -29310,7 +30234,9 @@
       "kind": "college",
       "lat": 11.212252,
       "lng": 124.999333,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -29321,7 +30247,9 @@
       "kind": "hospital",
       "lat": 11.211891,
       "lng": 124.999467,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -29337,7 +30265,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -29354,7 +30283,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -29371,7 +30301,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -29388,7 +30319,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 32",
@@ -29414,7 +30346,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -29450,7 +30383,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 27",
@@ -29486,7 +30420,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -29513,7 +30448,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 6",
@@ -29530,7 +30466,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -29565,7 +30502,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -29580,7 +30518,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 61",
@@ -29595,7 +30534,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Elong",
       "barangay": "Barangay 62-B",
@@ -29607,7 +30547,9 @@
       "kind": "school",
       "lat": 11.215912,
       "lng": 125.002535,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -29700,7 +30642,9 @@
       "kind": "place_of_worship",
       "lat": 11.219803,
       "lng": 125.000432,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Elong",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -29727,7 +30671,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -29754,7 +30699,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -29908,7 +30854,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -29951,7 +30898,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "4th Street",
       "barangay": "59-A Sampaguita",
@@ -29968,7 +30916,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -29985,7 +30934,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -30084,7 +31034,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lukban Street",
       "barangay": "Barangay 54",
@@ -30533,7 +31484,9 @@
       "kind": "chemist",
       "lat": 11.203772,
       "lng": 124.991562,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -30847,7 +31800,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 6",
@@ -30862,7 +31816,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 50",
@@ -30879,7 +31834,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6",
@@ -30900,7 +31856,9 @@
       "kind": "convenience",
       "lat": 11.200891,
       "lng": 124.992568,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -30916,7 +31874,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -30933,7 +31892,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 25",
@@ -30961,7 +31921,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -30978,7 +31939,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -31013,7 +31975,9 @@
       "kind": "hardware",
       "lat": 11.214357,
       "lng": 125.001701,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -31043,7 +32007,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 19",
@@ -31070,7 +32035,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 28",
@@ -31087,7 +32053,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 28",
@@ -31156,7 +32123,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -31228,7 +32196,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 34",
@@ -31245,7 +32214,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 41",
@@ -31262,7 +32232,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -31279,7 +32250,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6-A",
@@ -31363,7 +32335,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 13",
@@ -31378,7 +32351,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 60-A",
@@ -31393,7 +32367,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lukban Street",
       "barangay": "Barangay 54",
@@ -31481,7 +32456,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 26",
@@ -31498,7 +32474,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -31523,7 +32500,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -31540,7 +32518,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -31598,7 +32577,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48",
@@ -31635,7 +32615,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 52",
@@ -31746,7 +32727,9 @@
       "kind": "dog_park",
       "lat": 11.206048,
       "lng": 124.996667,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Doña Gorgonia Avenue",
       "barangay": "Barangay 109",
       "city": "Tacloban City"
@@ -31775,7 +32758,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 50",
@@ -31878,7 +32862,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Trece Martirez Street",
       "barangay": "Libertad",
@@ -31913,7 +32898,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6-A",
@@ -31941,7 +32927,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Sampaguita Street",
       "barangay": "59-A Sampaguita",
@@ -32116,7 +33103,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -32147,7 +33135,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -32198,7 +33187,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 24",
@@ -32215,7 +33205,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 24",
@@ -32243,7 +33234,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 7",
@@ -32260,7 +33252,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -32277,7 +33270,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -32294,7 +33288,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -32322,7 +33317,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -32339,7 +33335,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -32356,7 +33353,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -32373,7 +33371,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -32390,7 +33389,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 34",
@@ -32407,7 +33407,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -32433,7 +33434,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 2",
@@ -32463,7 +33465,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -32480,7 +33483,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -32497,7 +33501,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Libertad",
@@ -32567,7 +33572,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -32618,7 +33624,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 14",
@@ -32660,7 +33667,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -32677,7 +33685,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 52",
@@ -32704,7 +33713,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 6-A",
@@ -32773,7 +33783,9 @@
       "kind": "religious",
       "lat": 11.195066,
       "lng": 124.994054,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "barangay": "Barangay 36-A",
       "city": "Tacloban City"
     },
@@ -32788,7 +33800,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -32858,7 +33871,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -32875,7 +33889,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23",
@@ -32928,7 +33943,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "56 Pericohon",
@@ -32984,7 +34000,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 45",
@@ -33094,7 +34111,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -33121,7 +34139,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 27",
@@ -33138,7 +34157,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 24",
@@ -33163,7 +34183,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 50",
@@ -33180,7 +34201,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 25",
@@ -33207,7 +34229,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -33224,7 +34247,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -33241,7 +34265,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -33258,7 +34283,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -33284,7 +34310,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -33301,7 +34328,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 37",
@@ -33410,7 +34438,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -33440,7 +34469,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 22",
@@ -33500,7 +34530,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -33556,7 +34587,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 50-A",
@@ -33573,7 +34605,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 20",
@@ -33613,7 +34646,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 45",
@@ -33655,7 +34689,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 44",
@@ -33670,7 +34705,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -33687,7 +34723,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 25",
@@ -33702,7 +34739,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -33719,7 +34757,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Mendiola Boulevard",
       "barangay": "Barangay 37",
@@ -33736,7 +34775,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "barangay": "Barangay 25",
       "city": "Tacloban City"
@@ -33752,7 +34792,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -33807,7 +34848,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Athletic Road",
       "barangay": "Barangay 49",
@@ -33824,7 +34866,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Extension",
       "barangay": "Barangay 25",
@@ -33889,7 +34932,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 16",
@@ -33906,7 +34950,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 8-A",
@@ -33918,7 +34963,9 @@
       "kind": "place_of_worship",
       "lat": 11.215328,
       "lng": 124.999569,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-A",
       "city": "Tacloban City"
@@ -33934,7 +34981,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -33951,7 +34999,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Quezon Boulevard",
       "barangay": "Barangay 37",
@@ -33987,7 +35036,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -34004,7 +35054,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -34032,7 +35083,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Trece Martirez Street",
       "barangay": "Libertad",
@@ -34049,7 +35101,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Quezon Boulevard",
       "barangay": "Barangay 13",
@@ -34087,7 +35140,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 40",
@@ -34104,7 +35158,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Mendiola Boulevard",
       "barangay": "Barangay 37",
@@ -34203,7 +35258,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 35",
@@ -34568,7 +35624,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 33",
@@ -34585,7 +35642,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 33",
@@ -34602,7 +35660,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 15",
@@ -34646,7 +35705,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 33",
@@ -34663,7 +35723,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 30",
@@ -34727,7 +35788,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -34753,7 +35815,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 6-A",
@@ -34781,7 +35844,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -34837,7 +35901,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -34854,7 +35919,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 31",
@@ -34885,7 +35951,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 20",
@@ -34927,7 +35994,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 21-A",
@@ -34974,7 +36042,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 2",
@@ -34991,7 +36060,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -35008,7 +36078,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 22",
@@ -35068,7 +36139,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 28",
@@ -35085,7 +36157,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Magsaysay Boulevard",
       "barangay": "Barangay 25",
@@ -35111,7 +36184,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 16",
@@ -35151,7 +36225,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 24",
@@ -35168,7 +36243,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 18",
@@ -35273,7 +36349,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -35300,7 +36377,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 17",
@@ -35351,7 +36429,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -35464,7 +36543,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 15",
@@ -35481,7 +36561,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -35511,7 +36592,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -35600,7 +36682,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 31",
@@ -35617,7 +36700,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 22",
@@ -35634,7 +36718,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -35651,7 +36736,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -35688,7 +36774,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Private Road",
       "barangay": "Barangay 6-A",
@@ -35705,7 +36792,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -35722,7 +36810,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -35850,7 +36939,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 27",
@@ -35880,7 +36970,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -35895,7 +36986,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -35912,7 +37004,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -35929,7 +37022,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 25",
@@ -35957,7 +37051,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 48",
@@ -36020,7 +37115,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 8",
@@ -36048,7 +37144,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -36079,7 +37176,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 6",
@@ -36096,7 +37194,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 15",
@@ -36149,7 +37248,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 14",
@@ -36208,7 +37308,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -36267,7 +37368,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 32",
@@ -36317,7 +37419,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -36358,7 +37461,9 @@
       "kind": "doctors",
       "lat": 11.204956,
       "lng": 124.999174,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Saint Paul Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -36369,7 +37474,9 @@
       "kind": "school",
       "lat": 11.204995,
       "lng": 124.996412,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Doña Gorgonia Avenue",
       "barangay": "Barangay 109",
       "city": "Tacloban City"
@@ -36400,7 +37507,9 @@
       "kind": "residential",
       "lat": 11.202346,
       "lng": 124.992815,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95-A",
       "city": "Tacloban City"
@@ -36420,7 +37529,9 @@
       "kind": "marketplace",
       "lat": 11.207708,
       "lng": 124.999255,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -36445,7 +37556,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -36462,7 +37574,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -36479,7 +37592,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 24",
@@ -36506,7 +37620,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 8",
@@ -36523,7 +37638,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -36535,7 +37651,9 @@
       "kind": "hotel",
       "lat": 11.209937,
       "lng": 124.998381,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Narra Street",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -36561,7 +37679,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -36591,7 +37710,9 @@
       "kind": "police",
       "lat": 11.207519,
       "lng": 124.998488,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -36607,7 +37728,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 25",
@@ -36685,7 +37807,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 19",
@@ -36732,7 +37855,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 27",
@@ -36760,7 +37884,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Juan Luna Street",
       "barangay": "Barangay 33",
@@ -36823,7 +37948,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 47",
@@ -36848,7 +37974,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 17",
@@ -36897,7 +38024,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 27",
@@ -36937,7 +38065,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 43",
@@ -36954,7 +38083,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -37041,7 +38171,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 22",
@@ -37058,7 +38189,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -37075,7 +38207,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -37092,7 +38225,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 23-A",
@@ -37109,7 +38243,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 26",
@@ -37126,7 +38261,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -37143,7 +38279,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 19",
@@ -37188,7 +38325,9 @@
       "kind": "water",
       "lat": 11.209087,
       "lng": 124.999582,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Taboan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -37225,7 +38364,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 22",
@@ -37255,7 +38395,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "A. Mabini Street",
       "barangay": "Libertad",
@@ -37283,7 +38424,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 27",
@@ -37300,7 +38442,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Santo Niño Street",
       "barangay": "Barangay 32",
@@ -37327,7 +38470,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "T. Claudio Street",
       "barangay": "Barangay 6",
@@ -37344,7 +38488,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 16",
@@ -37370,7 +38515,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -37387,7 +38533,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -37412,7 +38559,9 @@
       "kind": "supermarket",
       "lat": 11.204756,
       "lng": 124.996739,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Doña Gorgonia Avenue",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
@@ -37433,7 +38582,9 @@
       "kind": "supermarket",
       "lat": 11.208211,
       "lng": 124.998971,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -37449,7 +38600,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Tarcela Street",
       "barangay": "Barangay 40",
@@ -37485,7 +38637,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 25",
@@ -37536,7 +38689,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 19",
@@ -37553,7 +38707,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Justice Romualdez Street",
       "barangay": "Barangay 14",
@@ -37570,7 +38725,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Rizal Avenue",
       "barangay": "Barangay 40",
@@ -37597,7 +38753,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -37612,7 +38769,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 60",
@@ -37662,7 +38820,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Paterno Street",
       "barangay": "Barangay 46",
@@ -37702,7 +38861,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 27",
@@ -37719,7 +38879,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 23-A",
@@ -37746,7 +38907,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 13",
@@ -37771,7 +38933,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Esperas Avenue",
       "barangay": "Barangay 61",
@@ -37871,7 +39034,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Salazar Street",
       "barangay": "Barangay 19",
@@ -37888,7 +39052,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Barangay 49",
@@ -37905,7 +39070,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 2",
@@ -37922,7 +39088,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 18",
@@ -37949,7 +39116,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 21",
@@ -37966,7 +39134,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Lopez Jaena Street",
       "barangay": "Barangay 6-A",
@@ -37993,7 +39162,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Zamora Street",
       "barangay": "Barangay 16",
@@ -38010,7 +39180,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Gomez Street",
       "barangay": "Barangay 21-A",
@@ -38022,7 +39193,9 @@
       "kind": "restaurant",
       "lat": 11.21266,
       "lng": 125.00051,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        12
+      ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -38051,7 +39224,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Real Street",
       "barangay": "Barangay 54",
@@ -38068,7 +39242,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 20",
@@ -38085,7 +39260,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 44-A",
@@ -38102,7 +39278,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "P. Burgos Street",
       "barangay": "Barangay 23-A",
@@ -38137,7 +39314,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "Avenida Veteranos",
       "barangay": "Barangay 46",
@@ -38154,7 +39332,8 @@
         7,
         8,
         9,
-        10
+        10,
+        12
       ],
       "street": "M. H. del Pilar Street",
       "barangay": "Barangay 15",
@@ -38178,7 +39357,8 @@
       "lptrp_nos": [
         7,
         9,
-        10
+        10,
+        12
       ],
       "street": "Dadison Street",
       "barangay": "56 Pericohon",

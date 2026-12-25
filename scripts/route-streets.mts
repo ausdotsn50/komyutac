@@ -75,6 +75,25 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Rizal Avenue": [],
     "Avenida Veteranos": [],
   },
+  // Pearl Street, the terminal's street, is left out: the first and last
+  // names of route 12's sequence are the terminal (PLACES), not streets.
+  12: {
+    "Melon Street": [],
+    "Avocado Street": [],
+    "Caimito Street": [],
+    // No road on OpenStreetMap is named Doña Gorgonia Avenue Extension: one
+    // Doña Gorgonia Avenue runs from Palmera Street past Caimito Street to
+    // Calanipawan Road. A same road in GUIDE_ROUTES (ADR 0027). To check by
+    // eye.
+    "Doña Gorgonia Avenue Extension": ["Doña Gorgonia Avenue"],
+    // Also the LPTRP's "V&G Don Julio Street", a same road in GUIDE_ROUTES.
+    "Don Julio Street": [],
+    "Calanipawan Road": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Rizal Avenue": [],
+    "Avenida Veteranos": [],
+  },
 };
 
 // "Real St." and "Real Street" compare equal.
@@ -125,4 +144,7 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   // Drive": both are this point.
   "Kassel City Mindanao Drive": [124.983185, 11.236354],
   "Mindanao Drive": [124.983185, 11.236354],
+  // OpenStreetMap node/1146585086, where Diamond Street (way/440700521)
+  // meets Pearl Street (way/245616740).
+  "Cor. Diamond Street and Pearl Street": [124.994702, 11.198253],
 };

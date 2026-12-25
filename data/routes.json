@@ -421,9 +421,48 @@
       "Melon Street",
       "Cor. Diamond Street and Pearl Street"
     ],
-    "fare_guides": [],
+    "circuit_km": 14,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "HVU793",
+        "case_no": "VIII-2020-0210"
+      },
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "HAC1926",
+        "case_no": "VIII-2020-0210"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: Source prints 'Calanipawan Road - Tacloban City - V&G Don Julio Street' on the return; 'Tacloban City -' read as a stray fragment and dropped."
+      "LPTRP transcription: Source prints 'Calanipawan Road - Tacloban City - V&G Don Julio Street' on the return; 'Tacloban City -' read as a stray fragment and dropped.",
+      "The LTFRB fare guide (plate HVU793) gives a 14 km circuit; the LPTRP gives 13.39 km.",
+      "The LTFRB fare guide (plate HVU793) gives 2 km from km 5 to km 7; the LPTRP's streets give 1.57 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate HVU793) gives 1 km from km 13 to km 14; the LPTRP's streets give 0.69 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LPTRP names one road on the map \"Doña Gorgonia Avenue Extension\" and \"Doña Gorgonia Avenue\". The line checks take them as one street (ADR 0027).",
+      "The LPTRP names one road on the map \"Don Julio Street\" and \"V&G Don Julio Street\". The line checks take them as one street (ADR 0027)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 5,
+        "to_km": 7,
+        "road_km": 1.57
+      },
+      {
+        "from_km": 13,
+        "to_km": 14,
+        "road_km": 0.69
+      }
+    ],
+    "same_roads": [
+      [
+        "Doña Gorgonia Avenue Extension",
+        "Doña Gorgonia Avenue"
+      ],
+      [
+        "Don Julio Street",
+        "V&G Don Julio Street"
+      ]
     ]
   },
   {

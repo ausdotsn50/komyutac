@@ -29,6 +29,9 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   // Route 1's guide; route 11's prints "JE Mondejar Computer College", one km
   // before MV Eva Jocelyn Shrine on both.
   "JE Mondejar College": "je-mondejar-computer-college",
+  // Routes 12, 13 and 18: route 7's Kalipayan Road, 3 km after Savemore on
+  // Real Street on every one of these guides.
+  "Kalipayan Road Junction": "kalipayan-road",
 };
 
 /** A landmark's name as an ID: "Tea Cup Café" is "tea-cup-cafe". */
