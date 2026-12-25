@@ -8,6 +8,29 @@ export type StreetNames = Readonly<Record<string, readonly string[]>>;
 // OpenStreetMap's names for each LPTRP street, as compared by normalize().
 // The LPTRP's own name always matches; other names only once checked by eye.
 export const STREETS: Readonly<Record<number, StreetNames>> = {
+  // "Mindanao Drive", the terminal's street, is left out: the first and last
+  // names of route 1's sequence are places (PLACES), not streets.
+  1: {
+    "Tawi-Tawi Street": [],
+    // OpenStreetMap names the whole road from Tawi-Tawi Street to the highway
+    // "Luzon Avenue". The LPTRP calls it "Luzon Avenue Extension", "Entrance
+    // Road" and "Kassel City Entrance Road": a same road in GUIDE_ROUTES
+    // (ADR 0027), so only its first name is here. To check by eye.
+    "Luzon Avenue Extension": ["Luzon Avenue"],
+    "Montilla Street": [],
+    "Maharlika Highway": [],
+    // No road is named Naga-naga Highway on OpenStreetMap. The Naga-Naga
+    // Rotonda joins Maharlika Highway and Anibong Road where the LPTRP puts
+    // it, in barangay 72 Naga-Naga. To check by eye.
+    "Naga-naga Highway": ["Naga-Naga Rotonda"],
+    "Anibong Road": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Quezon Boulevard": [],
+  },
   7: {
     // OpenStreetMap names the whole road from Marasbaras to Real Street
     // "Tacloban-Baybay South Road"; the LPTRP calls this stretch Tabuan
@@ -96,4 +119,10 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   "DZR Airport": [125.0253, 11.22695],
   // The hand pin.
   "Tagpuro Villa Sofia": [124.954919, 11.344751],
+  // OpenStreetMap's "Kassel City Turning Point" (node/13309824179), the end
+  // stop of OpenStreetMap's route 1 relations, on Mindanao Drive. The LPTRP
+  // starts route 1 at "Kassel City Mindanao Drive" and ends it at "Mindanao
+  // Drive": both are this point.
+  "Kassel City Mindanao Drive": [124.983185, 11.236354],
+  "Mindanao Drive": [124.983185, 11.236354],
 };

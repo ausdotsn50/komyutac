@@ -73,6 +73,40 @@ export const ROUTE_GUIDES: Record<
     hints?: Record<string, { position: Position; note: string }>;
   }
 > = {
+  1: {
+    file: "traditional",
+    page: 24,
+    inbound: 1,
+    terminal: PLACES["Kassel City Mindanao Drive"]!,
+    // OpenStreetMap places that are probably the guide's landmark, but whose
+    // names don't match by the script's rule. Drafts like the rest.
+    hints: {
+      "Re Phil Gas Station (Abucay)": {
+        position: [124.985211, 11.240287],
+        note: "OpenStreetMap RePhil (node/3402071764) on Maharlika Highway, Abucay",
+      },
+      "JE Mondejar College": {
+        position: [124.986062, 11.24699],
+        note: "OpenStreetMap JE Computer Mondejar College (node/2541972727) on Anibong Road",
+      },
+      "MV Eva Jocelyn Shrine": {
+        position: [124.991149, 11.252422],
+        note: "OpenStreetMap M/V Eva Jocelyn (way/245986620), the wreck by the Yolanda Memorial on Anibong Road",
+      },
+      "Tacloban Fish Port / Bagsakan": {
+        position: [124.997174, 11.247079],
+        note: "OpenStreetMap Tacloban City Fish Port (way/821745120) on Mendiola Boulevard",
+      },
+      "Cor Justice Romualdez St & Sto Niño St": {
+        position: [125.004612, 11.244018],
+        note: "Where Santo Niño Street crosses Justice Romualdez Street on public/map/tacloban.pmtiles",
+      },
+      "Kassel Homes": {
+        position: [124.981472, 11.24511],
+        note: "OpenStreetMap Kassel Homes (node/2541926860, a neighbourhood label) west of the Naga-Naga Rotonda",
+      },
+    },
+  },
   8: {
     file: "traditional",
     page: 3,

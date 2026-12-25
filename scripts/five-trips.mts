@@ -32,6 +32,38 @@ type FiveTrips = [
 ];
 
 export const FIVE_TRIPS: Record<number, FiveTrips> = {
+  1: [
+    {
+      kind: "under 4 km",
+      from: "kassel-city",
+      to: "mv-eva-jocelyn-shrine",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "tacloban-fish-port-bagsakan",
+      to: "kassel-city",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "kassel-city",
+      to: "cor-justice-romualdez-st-and-sto-nino-st",
+      km: km(6),
+    },
+    {
+      kind: "full trip back",
+      from: "cor-justice-romualdez-st-and-sto-nino-st",
+      to: "kassel-city",
+      km: km(6),
+    },
+    {
+      kind: "through downtown",
+      from: "gv-hotel",
+      to: "mv-eva-jocelyn-shrine",
+      km: km(3),
+    },
+  ],
   7: [
     {
       kind: "under 4 km",

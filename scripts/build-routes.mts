@@ -78,6 +78,31 @@ const GUIDE_ROUTES: Record<
     crossedStreets?: CrossedStreet[];
   }
 > = {
+  // Both guides print the same landmarks and km ("Abucay to Kassel").
+  1: {
+    guides: [
+      { file: "traditional", page: 24 },
+      { file: "modern", page: 8 },
+    ],
+    inbound: 1,
+    // The way back from JE Mondejar College to Kassel City: 3 km in the
+    // guide, against about 1.73 km on the LPTRP's streets. Accepted for
+    // acceptance testing on 2026-12-25 (#81).
+    shortStretches: [{ fromKm: 9, toKm: 12, roadKm: 1.73 }],
+    // OpenStreetMap names this whole road Luzon Avenue.
+    sameRoads: [
+      ["Luzon Avenue Extension", "Entrance Road", "Kassel City Entrance Road"],
+    ],
+    // On the way out, the line only crosses Montilla Street from Luzon
+    // Avenue Extension to Entrance Road, which are one road. On the way in,
+    // it only passes the Naga-Naga Rotonda (the LPTRP's Naga-naga Highway) at
+    // one node, where Maharlika Highway meets the ring and Anibong Road
+    // leaves it.
+    crossedStreets: [
+      { street: "Montilla Street", nth: 1 },
+      { street: "Naga-naga Highway", nth: 1 },
+    ],
+  },
   7: {
     guides: [
       { file: "traditional", page: 1 },

@@ -1,5 +1,101 @@
 [
   {
+    "lptrp_no": 1,
+    "place_id": "kassel-city",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "re-phil-gas-station-abucay",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "je-mondejar-computer-college",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "mv-eva-jocelyn-shrine",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "cosmic-marketing",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "gv-hotel",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "cor-justice-romualdez-st-and-sto-nino-st",
+    "chainage_km": 6,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "tacloban-fish-port-bagsakan",
+    "chainage_km": 7,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "mv-eva-jocelyn-shrine",
+    "chainage_km": 8,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "je-mondejar-computer-college",
+    "chainage_km": 9,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "kassel-homes",
+    "chainage_km": 10,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "HVU734"
+  },
+  {
+    "lptrp_no": 1,
+    "place_id": "re-phil-gas-station-abucay",
+    "chainage_km": 11,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "HVU734"
+  },
+  {
     "lptrp_no": 7,
     "place_id": "nia",
     "chainage_km": 0,

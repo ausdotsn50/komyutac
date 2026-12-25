@@ -26,6 +26,9 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   "AEP Signshop/Show & Go Autoshop": "aep-signshop",
   "McDonald's Real": "mcdo-real",
   "New Kawayan Junction": "north-kawayan-junction",
+  // Route 1's guide; route 11's prints "JE Mondejar Computer College", one km
+  // before MV Eva Jocelyn Shrine on both.
+  "JE Mondejar College": "je-mondejar-computer-college",
 };
 
 /** A landmark's name as an ID: "Tea Cup Café" is "tea-cup-cafe". */

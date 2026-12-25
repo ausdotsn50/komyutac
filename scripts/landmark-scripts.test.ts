@@ -162,7 +162,13 @@ beforeEach(() => {
   );
   write(pinFile(pinned(7, "manual")), "sources", "route-7-pins.geojson");
   write(pinFile(own8()), "sources", "route-8-pins.geojson");
-  write(pinFile(pinned(10, "draft")), "sources", "route-10-pins.draft.geojson");
+  // The draft pins of every route that has them, as data/ holds them.
+  for (const { lptrp_no } of routes) {
+    const drafts = pinned(lptrp_no, "draft");
+    if (drafts.length > 0) {
+      write(pinFile(drafts), "sources", `route-${lptrp_no}-pins.draft.geojson`);
+    }
+  }
   write(acceptedOn7(), "sources", "route-7-landmarks.json");
   write(acceptedOn8(), "sources", "route-8-landmarks.json");
   // The line that the pin script puts the drafts on.

@@ -33,6 +33,69 @@ const AIRCON_MODERN = [
   "NOTE: Fares are rounded off to the nearest 25 centavos",
 ];
 
+export const guide1: FareGuide = {
+  plate: "HVU734",
+  lptrp_no: 1,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Cor Justice Romualdez St & Sto Niño St", "0.00", "0.00"],
+        [1, "Tacloban Fish Port / Bagsakan", "12.00", "9.50"],
+        [2, "MV Eva Jocelyn Shrine", "12.00", "9.50"],
+        [3, "JE Mondejar College", "12.00", "9.50"],
+        [4, "Kassel Homes", "12.00", "9.50"],
+        [5, "Re Phil Gas Station (Abucay)", "13.75", "11.00"],
+        [6, "Kassel City", "15.50", "12.50"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Kassel City", "0.00", "0.00"],
+        [1, "Re Phil Gas Station (Abucay)", "12.00", "9.50"],
+        [2, "JE Mondejar College", "12.00", "9.50"],
+        [3, "MV Eva Jocelyn Shrine", "12.00", "9.50"],
+        [4, "Cosmic Marketing", "12.00", "9.50"],
+        [5, "GV Hotel", "13.75", "11.00"],
+        [6, "Cor Justice Romualdez St & Sto Niño St", "15.50", "12.50"],
+      ]),
+    },
+  ],
+};
+
+/** Prints ₱16.20 at km 5 one way, and ₱16.25 the other way. */
+export const airconGuide1: FareGuide = {
+  plate: "GAT7368",
+  lptrp_no: 1,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Cor Justice Romualdez St & Sto Niño St", "0.00", "0.00"],
+        [1, "Tacloban Fish Port / Bagsakan", "14.00", "11.25"],
+        [2, "MV Eva Jocelyn Shrine", "14.00", "11.25"],
+        [3, "JE Mondejar College", "14.00", "11.25"],
+        [4, "Kassel Homes", "14.00", "11.25"],
+        [5, "Re Phil Gas Station (Abucay)", "16.20", "13.00"],
+        [6, "Kassel City", "18.50", "14.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Kassel City", "0.00", "0.00"],
+        [1, "Re Phil Gas Station (Abucay)", "14.00", "11.25"],
+        [2, "JE Mondejar College", "14.00", "11.25"],
+        [3, "MV Eva Jocelyn Shrine", "14.00", "11.25"],
+        [4, "Cosmic Marketing", "14.00", "11.25"],
+        [5, "GV Hotel", "16.25", "13.00"],
+        [6, "Cor Justice Romualdez St & Sto Niño St", "18.50", "14.75"],
+      ]),
+    },
+  ],
+};
+
 const route7Rows = {
   outbound: rows([
     [0, "Savemore", "0.00", "0.00"],
@@ -197,6 +260,8 @@ export type PlacedGuide = FareGuide & { file: string; page: number };
 // so the route builder and the fare check run on every route. A route build
 // adds its guides' printed rows here (docs/route-data-sop.md, step 6).
 export const GUIDES: readonly PlacedGuide[] = [
+  { ...guide1, file: "traditional", page: 24 },
+  { ...airconGuide1, file: "modern", page: 8 },
   { ...guide7, file: "traditional", page: 1 },
   { ...airconGuide7, file: "modern", page: 18 },
   { ...guide8, file: "traditional", page: 3 },

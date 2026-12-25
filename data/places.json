@@ -93,6 +93,96 @@
     }
   },
   {
+    "id": "kassel-city",
+    "name": "Kassel City",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.236332,
+      "lng": 124.983187,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "re-phil-gas-station-abucay",
+    "name": "Re Phil Gas Station (Abucay)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.240241,
+      "lng": 124.98509,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "je-mondejar-computer-college",
+    "name": "JE Mondejar College",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.246841,
+      "lng": 124.986382,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mv-eva-jocelyn-shrine",
+    "name": "MV Eva Jocelyn Shrine",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.252316,
+      "lng": 124.991015,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cosmic-marketing",
+    "name": "Cosmic Marketing",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245824,
+      "lng": 124.996073,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "gv-hotel",
+    "name": "GV Hotel",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.239377,
+      "lng": 125.003549,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cor-justice-romualdez-st-and-sto-nino-st",
+    "name": "Cor Justice Romualdez St & Sto Niño St",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.244017,
+      "lng": 125.004611,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-fish-port-bagsakan",
+    "name": "Tacloban Fish Port / Bagsakan",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.246727,
+      "lng": 124.996933,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "kassel-homes",
+    "name": "Kassel Homes",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245472,
+      "lng": 124.982843,
+      "source": "draft"
+    }
+  },
+  {
     "id": "new-bus-terminal",
     "name": "New Bus Terminal",
     "names_seen": [],
