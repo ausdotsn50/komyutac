@@ -11,10 +11,10 @@ type TripInfoProps = {
   rideKm: Km;
   /** The km comes from a place's point on the route. */
   estimated: boolean;
-  /** The LTFRB fare guide the fare comes from, when there is a fare. */
+  /** The LTFRB rate that prices the km, when there is a fare. */
   period?: FarePeriod;
   /**
-   * The stops the ride passes, in order, both ends included. A matrix
+   * The stops the ride passes, in order, both ends included. A fare guide
    * landmark has its km on the route; a place on the map has none of its
    * own, so it shows without one.
    */
@@ -23,7 +23,7 @@ type TripInfoProps = {
 
 /**
  * A trip's Info tab, by the questions behind the fare: where the km comes
- * from and which guide prices it, the landmarks on the way, so a commuter
+ * from and which rate prices it, the landmarks on the way, so a commuter
  * can follow the ride, and who pays the discounted fare.
  *
  * The two facts are a list of terms, label left and value right, so they
@@ -35,12 +35,12 @@ export function TripInfo({ rideKm, estimated, period, stops }: TripInfoProps) {
       term: "Distance",
       value: estimated
         ? `About ${formatKm(rideKm)} km, estimated between landmarks`
-        : `${formatKm(rideKm)} km, Tacloban City fare-landmark matrix`,
+        : `${formatKm(rideKm)} km, LTFRB fare guide`,
     },
     ...(period
       ? [
           {
-            term: "Fare guide",
+            term: "Rate",
             value: `LTFRB, effective ${formatDate(period.effective_from, { short: true })}`,
           },
         ]

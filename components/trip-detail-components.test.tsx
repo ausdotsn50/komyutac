@@ -188,11 +188,10 @@ describe("TripInfo", () => {
     />,
   );
 
-  it("says where the km comes from and which fare guide prices it", () => {
-    expect(text(html)).toContain(
-      "Distance5 km, Tacloban City fare-landmark matrix",
-    );
-    expect(text(html)).toContain("Fare guideLTFRB, effective 28 Sep 2026");
+  it("says the fare guide gives the km and which rate prices it", () => {
+    expect(text(html)).toContain("Distance5 km, LTFRB fare guide");
+    expect(text(html)).toContain("RateLTFRB, effective 28 Sep 2026");
+    expect(text(html)).not.toContain("matrix");
   });
 
   it("says “About” when the km is estimated from a place on the map", () => {
@@ -202,7 +201,7 @@ describe("TripInfo", () => {
     expect(text(estimated)).toContain(
       "DistanceAbout 5 km, estimated between landmarks",
     );
-    expect(text(estimated)).not.toContain("Fare guide");
+    expect(text(estimated)).not.toContain("Rate");
   });
 
   it("shows a part km with one decimal", () => {
@@ -212,9 +211,7 @@ describe("TripInfo", () => {
           <TripInfo rideKm={km(rideKm)} estimated={estimated} stops={stops} />,
         ),
       );
-    expect(info(8.8, false)).toContain(
-      "Distance8.8 km, Tacloban City fare-landmark matrix",
-    );
+    expect(info(8.8, false)).toContain("Distance8.8 km, LTFRB fare guide");
     expect(info(4.357, true)).toContain(
       "DistanceAbout 4.4 km, estimated between landmarks",
     );

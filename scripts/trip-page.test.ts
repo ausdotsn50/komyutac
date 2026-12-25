@@ -13,7 +13,7 @@ const SOURCE =
 
 const page = {
   fareTab: `Loading the map\n\nNew Bus Terminal\n\nTacloban City – New Bus Terminal\n\nFare\nInfo\nRegular\nEveryone else\n₱14.00\nDiscounted, 20% off\nStudent, senior, PWD\n₱11.25\n\nCalculated for 3.9 km. The LTFRB fare table lists whole km only.\n\nHave ₱14 ready for regular, ₱11 for discounted\n\n${SOURCE}`,
-  infoTab: `Loading the map\n\nNew Bus Terminal\n\nTacloban City – New Bus Terminal\n\nFare\nInfo\nDistance\n3.9 km, Tacloban City fare-landmark matrix\nFare guide\nLTFRB, effective 28 Sep 2026\nLandmarks on this ride\nTacloban New Bus Terminal\n, where you board\nkm 0\nSaveMore\n, where you get off\nkm 3.9\n20% discount\n\nStudents, senior citizens and PWDs pay 20% less, every day, including weekends and holidays.\n\n${SOURCE}`,
+  infoTab: `Loading the map\n\nNew Bus Terminal\n\nTacloban City – New Bus Terminal\n\nFare\nInfo\nDistance\n3.9 km, LTFRB fare guide\nRate\nLTFRB, effective 28 Sep 2026\nLandmarks on this ride\nTacloban New Bus Terminal\n, where you board\nkm 0\nSaveMore\n, where you get off\nkm 3.9\n20% discount\n\nStudents, senior citizens and PWDs pay 20% less, every day, including weekends and holidays.\n\n${SOURCE}`,
 };
 
 const expected: ExpectedTrip = {
