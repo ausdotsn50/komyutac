@@ -40,6 +40,7 @@ const { VEHICLE_WORDS } = await import("../lib/route-words");
 const { routeFiveTrips } = await import("./five-trips.mts");
 const { checkTripPage, tripsSummary } = await import("./trip-page.mts");
 const { diskSpaceCheck } = await import("./disk-space.mts");
+const { stopServer } = await import("./preview-server.mts");
 
 const USAGE =
   "Usage: pnpm data:trips-check [<n>] [--url <address of a running preview>]";
@@ -60,10 +61,11 @@ const PREVIEW_DIR = ".next-trips-check";
  * The free disk space the preview build needs. The preview of route 7 took
  * 161 MiB at most in its folder, and .next with its dev state and cache
  * takes about 294 MB. The route 1 build (#69) failed half written with
- * 151 MiB left. 1 GiB leaves room for the build, its cache and what the
- * system writes while it builds.
+ * 151 MiB left. During the route 7 build (#80) free space fell by about
+ * 1.25 GiB, because macOS added a 1 GiB swap file. 1.5 GiB leaves room for
+ * the build, its cache and what the system writes while it builds.
  */
-const PREVIEW_BUILD_BYTES = 1024 ** 3;
+const PREVIEW_BUILD_BYTES = 1.5 * 1024 ** 3;
 
 if (!values.url) {
   const disk = statfsSync(".");
@@ -149,11 +151,17 @@ function removePreview() {
 }
 
 /**
- * Builds the app with the routes in preview and starts it. A production
- * build runs beside a `next dev` that is already running here, which a
- * second `next dev` would not.
+ * The preview server, from the moment it is spawned, so Ctrl-C can stop it
+ * even while the check still waits for it to answer.
  */
-async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
+let server: ChildProcess | undefined;
+
+/**
+ * Builds the app with the routes in preview, starts it and returns its
+ * address. A production build runs beside a `next dev` that is already
+ * running here, which a second `next dev` would not.
+ */
+async function startPreview(): Promise<string> {
   console.log(`Building the app with the routes in preview, in ${PREVIEW_DIR}`);
   savedFiles = NEXT_REWRITES.map((file) => ({
     file,
@@ -173,7 +181,7 @@ async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
   const port = await freePort();
   const url = `http://localhost:${port}`;
   // Its own process group, so stopping it also stops what it starts.
-  const server = spawn(process.execPath, [NEXT, "start", "-p", String(port)], {
+  server = spawn(process.execPath, [NEXT, "start", "-p", String(port)], {
     env: PREVIEW_ENV,
     stdio: "ignore",
     detached: true,
@@ -181,7 +189,7 @@ async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
   const until = Date.now() + 60_000;
   while (Date.now() < until) {
     try {
-      if ((await fetch(url)).ok) return { url, server };
+      if ((await fetch(url)).ok) return url;
     } catch {
       // Not listening yet.
     }
@@ -193,29 +201,12 @@ async function startPreview(): Promise<{ url: string; server: ChildProcess }> {
   process.exit(1);
 }
 
-/** Stops the server and waits until it has stopped, so it writes nothing more. */
-async function stopServer(server: ChildProcess | undefined) {
-  if (!server?.pid || server.exitCode !== null || server.signalCode !== null)
-    return;
-  const stopped = new Promise((resolve) => server.once("exit", resolve));
-  try {
-    process.kill(-server.pid, "SIGTERM");
-  } catch {
-    return; // Already stopped.
-  }
-  await Promise.race([
-    stopped,
-    new Promise((resolve) => setTimeout(resolve, 10_000)),
-  ]);
-}
-
 /** The map has drawn its first view: its curtain is lifting or gone. */
 const mapDrawn = () =>
   ![...document.querySelectorAll("p")].some(
     (p) => p.textContent === "Loading the map" && !p.closest("[aria-hidden]"),
   );
 
-let server: ChildProcess | undefined;
 let browser: Browser | undefined;
 process.once("SIGINT", () => {
   void stopServer(server).then(() => {
@@ -229,7 +220,7 @@ let pagesSame = 0;
 let fiveTripProblems = 0;
 try {
   let url = values.url?.replace(/\/$/, "");
-  if (!url) ({ url, server } = await startPreview());
+  if (!url) url = await startPreview();
   console.log(`Checking the trip pages on ${url}\n`);
 
   browser = await chromium.launch();
