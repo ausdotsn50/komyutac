@@ -12,7 +12,8 @@
 // Routes in GUIDE_ROUTES take their landmarks and km from their LTFRB fare
 // guide. Their pins come from route-<n>-pins.geojson (placed or accepted by
 // eye) and, for the rest, route-<n>-pins.draft.geojson (placed by a script,
-// ADR 0018), which keep the route out of production until accepted. The
+// ADR 0018), which keep the route out of production until accepted. The pins
+// files of routes outside GUIDE_ROUTES are not read. The
 // landmark lists, route-<n>-landmarks.json, must give each accepted pin a
 // source, and a landmark that is "not found" there gets no pin and doesn't
 // hold its route back. No source goes into data/. Each route's line comes from
@@ -388,11 +389,14 @@ const isNotFound = (id: string) =>
 
 // --- Pins: accepted ones first, then drafts ---
 
+// Only the pins files of the routes in GUIDE_ROUTES. The pins of another
+// route wait until that route is built, so they never count as accepted for
+// a route that shares their places (#77).
 const coords = new Map<
   string,
   { lat: number; lng: number; source: PinSource }
 >();
-for (const lptrpNo of [...guideRoutes.keys(), 11]) {
+for (const lptrpNo of guideRoutes.keys()) {
   const placesOfRoute = new Set(
     guideRoutes.get(lptrpNo)?.stops.map((stop) => stop.place_id),
   );

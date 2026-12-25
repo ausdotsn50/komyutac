@@ -106,6 +106,24 @@ const acceptedOn8 = (): LandmarkList => ({
     },
   ],
 });
+/**
+ * Pins in the files of route 11, which is in no route table: a hand pin and a
+ * draft for Tea Cup Café, a landmark of route 10 (#77).
+ */
+const writeRoute11Pins = () => {
+  const teaCup = (lng: number, lat: number) => ({
+    type: "FeatureCollection",
+    features: [
+      {
+        type: "Feature",
+        properties: { id: "tea-cup-cafe" },
+        geometry: { type: "Point", coordinates: [lng, lat] },
+      },
+    ],
+  });
+  write(teaCup(125.03, 11.22), "sources", "route-11-pins.geojson");
+  write(teaCup(125.031, 11.221), "sources", "route-11-pins.draft.geojson");
+};
 const TEA_CUP_NOT_FOUND: LandmarkList = {
   lptrp_no: 10,
   landmarks: [
@@ -178,6 +196,24 @@ describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(stderr).toBe("");
     expect(status).toBe(0);
     expect(dataFiles(folder)).toEqual(dataFiles("."));
+  });
+
+  it("reads no pins file of a route outside its route table (#77)", () => {
+    // Only route 11's files pin Tea Cup Café: route 10 has no draft of it.
+    write(
+      pinFile(pinned(10, "draft").filter(({ id }) => id !== "tea-cup-cafe")),
+      "sources",
+      "route-10-pins.draft.geojson",
+    );
+    writeRoute11Pins();
+    const { status, stderr } = build();
+    expect(stderr).toBe("");
+    expect(status).toBe(0);
+    expect(
+      read<Place[]>("data", "places.json").find(
+        ({ id }) => id === "tea-cup-cafe",
+      ),
+    ).toEqual({ id: "tea-cup-cafe", name: "Tea Cup Café", names_seen: [] });
   });
 
   it("stops, and writes nothing, on a pin without a source or with only Google Maps", () => {
@@ -318,6 +354,14 @@ describe("pnpm data:draft-pins", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(new Set(list().landmarks.map(({ state }) => state))).toEqual(
       new Set(["draft"]),
     );
+  });
+
+  it("drafts a landmark that only a pins file of a route outside the route table pins (#77)", () => {
+    writeRoute11Pins();
+    const { status, stdout } = draftPins();
+    expect(status).toBe(0);
+    expect(drafted()).toContain("tea-cup-cafe");
+    expect(stdout).not.toContain("route 11");
   });
 
   it("brings back no draft for a not found landmark, twice in a row", () => {

@@ -11,9 +11,10 @@
 // Without it, this stops.
 //
 // 1. The landmarks and km come from the route's fare guide (guides.json).
-// 2. Anchors are the landmarks that already have a pin (route 7's pins, the
-//    route's own hand pins) and the terminal, each at its nearest point of the
-//    road, in chainage order.
+// 2. Anchors are the landmarks that already have a pin (the accepted pins in
+//    data/places.json, and the hand pins of the routes in GUIDE_ROUTES of
+//    scripts/build-routes.mts) and the terminal, each at its nearest point of
+//    the road, in chainage order.
 // 3. Each landmark without a pin is put at its km between the anchors before
 //    and after it, along the road.
 // 4. If an OpenStreetMap place with the same name is within 500 m, the pin
@@ -164,8 +165,20 @@ if (problems.length > 0) {
 }
 const isNotFound = (id: string) => results.get(id)?.state === "not found";
 
-// Pins that exist: route 7's places, and every accepted pins file.
+// Pins that exist: the accepted pins in data/places.json, and the accepted
+// pins files of the routes in GUIDE_ROUTES of scripts/build-routes.mts, which
+// are the routes with a fare guide in data/routes.json. The pins of another
+// route wait until that route is built, so a landmark they pin is drafted
+// here like any other (#77).
 const known = new Map<string, { position: Position; how: string }>();
+const builtRoutes = (
+  JSON.parse(readFileSync("data/routes.json", "utf8")) as {
+    lptrp_no: number;
+    fare_guides: unknown[];
+  }[]
+)
+  .filter((route) => route.fare_guides.length > 0)
+  .map((route) => route.lptrp_no);
 for (const place of JSON.parse(readFileSync("data/places.json", "utf8")) as {
   id: string;
   coords?: { lat: number; lng: number; source: string };
@@ -176,7 +189,7 @@ for (const place of JSON.parse(readFileSync("data/places.json", "utf8")) as {
       how: "existing pin",
     });
 }
-for (let n = 1; n <= 20; n++) {
+for (const n of builtRoutes) {
   const file = `${SOURCES}/route-${n}-pins.geojson`;
   if (!existsSync(file)) continue;
   for (const f of JSON.parse(readFileSync(file, "utf8")).features) {
