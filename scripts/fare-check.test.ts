@@ -15,6 +15,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { routeRepository } from "../lib/data";
 import { GUIDES } from "./fare-guides.fixture";
+import { SCRIPT_TEST_TIMEOUT } from "./script-tests";
 
 let folder: string;
 
@@ -48,7 +49,7 @@ const run = (...args: string[]) =>
     { cwd: folder, encoding: "utf8" },
   );
 
-describe("pnpm data:fares-check", () => {
+describe("pnpm data:fares-check", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
   it("passes when every route agrees with its guide, and lists the trips", () => {
     const { status, stdout, stderr } = run("sources");
     expect(stderr).toBe("");

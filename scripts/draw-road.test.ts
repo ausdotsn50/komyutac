@@ -14,6 +14,7 @@ import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import type { Route, RouteStop } from "../lib/schema";
+import { SCRIPT_TEST_TIMEOUT } from "./script-tests";
 
 let folder: string;
 beforeEach(() => {
@@ -49,7 +50,7 @@ type Drawn = {
   }[];
 };
 
-describe("pnpm data:draw-road", () => {
+describe("pnpm data:draw-road", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
   it("draws route 7 within 0.5 km of an official length", () => {
     const { status, stdout, stderr } = run("7", "drafts");
     expect(stderr).toBe("");

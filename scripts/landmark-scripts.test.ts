@@ -22,6 +22,7 @@ import type { Place, Route } from "../lib/schema";
 import { GUIDES, type PlacedGuide } from "./fare-guides.fixture";
 import type { LandmarkList } from "./landmark-list.mts";
 import { pointOnRoad, type Position } from "./road-point.mts";
+import { SCRIPT_TEST_TIMEOUT } from "./script-tests";
 
 let folder: string;
 const at = (...parts: string[]) => path.join(folder, ...parts);
@@ -171,7 +172,7 @@ const DATA_FILES = ["routes.json", "places.json", "route-stops.json"];
 const dataFiles = (root: string) =>
   DATA_FILES.map((file) => readFileSync(path.join(root, "data", file), "utf8"));
 
-describe("pnpm data:routes", () => {
+describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
   it("writes the same data/ as before when every accepted pin has a source", () => {
     const { status, stderr } = build();
     expect(stderr).toBe("");
@@ -300,7 +301,7 @@ describe("pnpm data:routes", () => {
   });
 });
 
-describe("pnpm data:draft-pins", () => {
+describe("pnpm data:draft-pins", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
   const drafted = () =>
     read<Pins>("sources", "route-10-pins.draft.geojson").features.map(
       ({ properties }) => properties.id,
