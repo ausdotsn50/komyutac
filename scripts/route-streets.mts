@@ -120,6 +120,25 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Rizal Avenue": [],
     "Avenida Veteranos": [],
   },
+  // Jupiter Alley, the terminal, is left out: the first and last names of
+  // route 13's sequence are the terminal (PLACES), not streets.
+  13: {
+    "Japan Street": [],
+    "New York Street": [],
+    // No road on OpenStreetMap is named Guran Street. Gutan Street
+    // (way/889174065) runs to Don Julio Street, where the LPTRP puts it; one
+    // letter off. New York Street ends on Our Lady of Lourdes Avenue 156 m
+    // east of Gutan Street, and the avenue is the map's only link between
+    // them, so it counts as part of Guran Street. To check by eye.
+    "Guran Street": ["Gutan Street", "Our Lady of Lourdes Avenue"],
+    // Also the LPTRP's "V&G Don Julio Street", a same road in GUIDE_ROUTES.
+    "Don Julio Street": [],
+    "Calanipawan Road": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Rizal Avenue": [],
+    "Avenida Veteranos": [],
+  },
 };
 
 // "Real St." and "Real Street" compare equal.
@@ -178,4 +197,9 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   // guide's Rainbow Village Junction. OpenStreetMap's route 3 relations
   // start and end at the stops "Manlurip Road/Rainbow Village", 35 m away.
   Manlurip: [125.013178, 11.19139],
+  // The first point of Jupiter Alley Street on our map
+  // (public/map/tacloban.pmtiles), where it meets Sun Alley Street: the end
+  // of Jupiter Alley nearest Japan Street, 87 m along Sun Alley Street from
+  // it.
+  "Jupiter Alley": [124.998673, 11.196521],
 };

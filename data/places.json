@@ -649,5 +649,95 @@
       "lng": 124.995241,
       "source": "draft"
     }
+  },
+  {
+    "id": "corner-hwy-301-and-japan-st",
+    "name": "Corner HWY 301 and Japan St.",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.196521,
+      "lng": 124.998673,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "belazel-forwarder-cargo-fedex-5-8",
+    "name": "Belazel Forwarder Cargo FedEx (5-8)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.204463,
+      "lng": 124.998,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "joel-electrical-shop-calanipawan",
+    "name": "Joel Electrical Shop (Calanipawan)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.212648,
+      "lng": 125.000385,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-city-convention-center",
+    "name": "Tacloban City Convention Center",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.221251,
+      "lng": 125.004394,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "leyeco-main-2-office-sagkahan",
+    "name": "Leyeco Main 2 Office Sagkahan",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.229346,
+      "lng": 125.001508,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "imperial-appliance-plaza-real-st",
+    "name": "Imperial Appliance Plaza (Real St.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.238024,
+      "lng": 125.003887,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "eastwest-bank-justice-rom-st",
+    "name": "Eastwest Bank (Justice Rom. St.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245003,
+      "lng": 125.003389,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "los-angeles-st",
+    "name": "Los Angeles St.",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.202572,
+      "lng": 124.998799,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sun-alley-st",
+    "name": "Sun Alley St.",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.196901,
+      "lng": 124.998763,
+      "source": "draft"
+    }
   }
 ]

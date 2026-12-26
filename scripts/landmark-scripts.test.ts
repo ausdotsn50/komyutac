@@ -214,9 +214,9 @@ describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     )
       .filter(({ place_id }) => place_id === "corner-sto-nino-st")
       .map(({ lptrp_no }) => lptrp_no);
-    // Routes 10 and 12 print "Sto Niño St Junction", route 7 and 9 "Corner
-    // Sto Niño St".
-    expect(atCorner).toEqual([7, 9, 10, 12]);
+    // Routes 10, 12 and 13 print "Sto Niño St Junction", route 7 and 9
+    // "Corner Sto Niño St".
+    expect(atCorner).toEqual([7, 9, 10, 12, 13]);
     expect(
       read<Place[]>("data", "places.json").map(({ id }) => id),
     ).not.toContain("sto-nino-st-junction");

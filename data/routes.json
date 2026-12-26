@@ -507,9 +507,43 @@
       "Japan Street",
       "Jupiter Alley"
     ],
-    "fare_guides": [],
+    "circuit_km": 15,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "HVD939",
+        "case_no": "VIII-2020-0208"
+      },
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "HAC1927",
+        "case_no": "VIII-2020-0208"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: Title phases printed as '4, 4 EXT.2B.3B'; read as Phase 4, 4 Ext, 2B, 3B."
+      "LPTRP transcription: Title phases printed as '4, 4 EXT.2B.3B'; read as Phase 4, 4 Ext, 2B, 3B.",
+      "The LTFRB fare guide (plate HVD939) gives a 15 km circuit; the LPTRP gives 13.22 km.",
+      "The LTFRB fare guide (plate HVD939) gives 4 km from km 3 to km 7; the LPTRP's streets give 3.38 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate HVD939) gives 4 km from km 11 to km 15; the LPTRP's streets give 2.46 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LPTRP names one road on the map \"Don Julio Street\" and \"V&G Don Julio Street\". The line checks take them as one street (ADR 0027)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 3,
+        "to_km": 7,
+        "road_km": 3.38
+      },
+      {
+        "from_km": 11,
+        "to_km": 15,
+        "road_km": 2.46
+      }
+    ],
+    "same_roads": [
+      [
+        "Don Julio Street",
+        "V&G Don Julio Street"
+      ]
     ]
   },
   {

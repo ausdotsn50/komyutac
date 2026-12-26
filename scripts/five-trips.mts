@@ -217,6 +217,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(6),
     },
   ],
+  13: [
+    {
+      kind: "under 4 km",
+      from: "corner-hwy-301-and-japan-st",
+      to: "tacloban-city-convention-center",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "joel-electrical-shop-calanipawan",
+      to: "savemore",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "corner-hwy-301-and-japan-st",
+      to: "savemore",
+      km: km(7),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "corner-hwy-301-and-japan-st",
+      km: km(8),
+    },
+    {
+      kind: "through downtown",
+      from: "tacloban-city-convention-center",
+      to: "corner-sto-nino-st",
+      km: km(5),
+    },
+  ],
 };
 
 /** One of the five trips, as it should show on the trip page at `path`. */

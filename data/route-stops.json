@@ -766,5 +766,125 @@
     "printed_direction": "outbound",
     "printed_km": 6,
     "matrix_plate": "HVU793"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "corner-hwy-301-and-japan-st",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "belazel-forwarder-cargo-fedex-5-8",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "joel-electrical-shop-calanipawan",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "tacloban-city-convention-center",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "leyeco-main-2-office-sagkahan",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "imperial-appliance-plaza-real-st",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "eastwest-bank-justice-rom-st",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "savemore",
+    "chainage_km": 7,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "corner-sto-nino-st",
+    "chainage_km": 8,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "redemptorist-church",
+    "chainage_km": 9,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "kalipayan-road",
+    "chainage_km": 10,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "sagkahan-national-high-school",
+    "chainage_km": 11,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "puregold-talipapa",
+    "chainage_km": 12,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "los-angeles-st",
+    "chainage_km": 13,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 13,
+    "place_id": "sun-alley-st",
+    "chainage_km": 14,
+    "printed_direction": "outbound",
+    "printed_km": 7,
+    "matrix_plate": "HVD939"
   }
 ]

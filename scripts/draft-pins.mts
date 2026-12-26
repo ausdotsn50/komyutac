@@ -225,6 +225,41 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  13: {
+    file: "traditional",
+    page: 12,
+    inbound: 1,
+    terminal: PLACES["Jupiter Alley"]!,
+    // OpenStreetMap places and map corners that are probably the guide's
+    // landmark, but whose names don't match by the script's rule. Drafts like
+    // the rest.
+    hints: {
+      "Leyeco Main 2 Office Sagkahan": {
+        position: [125.001287, 11.229352],
+        note: "OpenStreetMap LEYECO II (way/220187973), a building on Real Street",
+      },
+      "Eastwest Bank (Justice Rom. St.)": {
+        position: [125.003284, 11.244875],
+        note: "OpenStreetMap EastWest Unibank (node/3167934438) on Justice Romualdez Street",
+      },
+      // Route 12's draft: the same place on the same road.
+      "Puregold/Talipapa": {
+        position: [124.999016, 11.208147],
+        note: "OpenStreetMap Puregold (node/4384822302) on Calanipawan Road, as route 12's draft",
+      },
+      "Los Angeles St.": {
+        position: [124.999174, 11.202772],
+        note: "Where Los Angeles Street meets Our Lady of Lourdes Avenue on public/map/tacloban.pmtiles",
+      },
+      // The route runs 87 m of Sun Alley Street, from Japan Street to the
+      // terminal at Jupiter Alley Street. A pin at the Japan Street corner
+      // snaps onto Diamond Street, and the router loops round to reach it.
+      "Sun Alley St.": {
+        position: [124.998766, 11.1969],
+        note: "Sun Alley Street between Japan Street and Jupiter Alley Street on public/map/tacloban.pmtiles, 44 m from each",
+      },
+    },
+  },
 };
 
 const config = ROUTE_GUIDES[lptrpNo];

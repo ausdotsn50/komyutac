@@ -130,4 +130,23 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       ["Don Julio Street", "V&G Don Julio Street"],
     ],
   },
+  // Both guides print the same landmarks and km ("V&G (Phase 4 Ext. 2B)").
+  // Traditional p. 13 and modern pp. 5 and 6 are route 12's.
+  13: {
+    guides: [
+      { file: "traditional", page: 12 },
+      { file: "modern", page: 7 },
+    ],
+    inbound: 1,
+    // Accepted for acceptance testing on 2026-12-25: Tacloban City Convention
+    // Center (km 3) to Savemore (km 7) on the way in, and Sagkahan National
+    // High School (km 11) back to the terminal (km 15).
+    shortStretches: [
+      { fromKm: 3, toKm: 7, roadKm: 3.38 },
+      { fromKm: 11, toKm: 15, roadKm: 2.46 },
+    ],
+    // OpenStreetMap has one Don Julio Street, which the LPTRP calls "V&G Don
+    // Julio Street" on the way back, as on route 12.
+    sameRoads: [["Don Julio Street", "V&G Don Julio Street"]],
+  },
 };

@@ -366,6 +366,75 @@ export const airconGuide12: FareGuide = {
   ],
 };
 
+export const guide13: FareGuide = {
+  plate: "HVD939",
+  lptrp_no: 13,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Sto Niño St Junction", "12.00", "9.50"],
+        [2, "Redemptorist Church", "12.00", "9.50"],
+        [3, "Kalipayan Road Junction", "12.00", "9.50"],
+        [4, "Sagkahan National High School", "12.00", "9.50"],
+        [5, "Puregold/Talipapa", "13.75", "11.00"],
+        [6, "Los Angeles St.", "15.50", "12.50"],
+        [7, "Sun Alley St.", "17.50", "14.00"],
+        [8, "Corner HWY 301 and Japan St.", "19.25", "15.25"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Corner HWY 301 and Japan St.", "0.00", "0.00"],
+        [1, "Belazel Forwarder Cargo FedEx (5-8)", "12.00", "9.50"],
+        [2, "Joel Electrical Shop (Calanipawan)", "12.00", "9.50"],
+        [3, "Tacloban City Convention Center", "12.00", "9.50"],
+        [4, "Leyeco Main 2 Office Sagkahan", "12.00", "9.50"],
+        [5, "Imperial Appliance Plaza (Real St.)", "13.75", "11.00"],
+        [6, "Eastwest Bank (Justice Rom. St.)", "15.50", "12.50"],
+        [7, "Savemore", "17.50", "14.00"],
+      ]),
+    },
+  ],
+};
+
+/** Prints ₱16.20 at km 5 one way, and ₱16.25 the other way. */
+export const airconGuide13: FareGuide = {
+  plate: "HAC1927",
+  lptrp_no: 13,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Sto Niño St Junction", "14.00", "11.25"],
+        [2, "Redemptorist Church", "14.00", "11.25"],
+        [3, "Kalipayan Road Junction", "14.00", "11.25"],
+        [4, "Sagkahan National High School", "14.00", "11.25"],
+        [5, "Puregold/Talipapa", "16.20", "13.00"],
+        [6, "Los Angeles St.", "18.50", "14.75"],
+        [7, "Sun Alley St.", "20.50", "16.50"],
+        [8, "Corner HWY 301 and Japan St.", "22.75", "18.25"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Corner HWY 301 and Japan St.", "0.00", "0.00"],
+        [1, "Belazel Forwarder Cargo FedEx (5-8)", "14.00", "11.25"],
+        [2, "Joel Electrical Shop (Calanipawan)", "14.00", "11.25"],
+        [3, "Tacloban City Convention Center", "14.00", "11.25"],
+        [4, "Leyeco Main 2 Office Sagkahan", "14.00", "11.25"],
+        [5, "Imperial Appliance Plaza (Real St.)", "16.25", "13.00"],
+        [6, "Eastwest Bank (Justice Rom. St.)", "18.50", "14.75"],
+        [7, "Savemore", "20.50", "16.50"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -392,4 +461,6 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...guide10, file: "traditional", page: 22 },
   { ...guide12, file: "traditional", page: 14 },
   { ...airconGuide12, file: "modern", page: 5 },
+  { ...guide13, file: "traditional", page: 12 },
+  { ...airconGuide13, file: "modern", page: 7 },
 ];
