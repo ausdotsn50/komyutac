@@ -57,11 +57,90 @@ describe("checkGuide", () => {
     .filter(([, stops]) => stops.length > 0)
     .map(([lptrpNo, stops]) => [lptrpNo, stops[0]!.matrix_plate] as const);
 
+  /**
+   * What makes a route fail its guide check. A print error that
+   * KNOWN_PRINT_ERRORS lists for the guide doesn't, as in
+   * scripts/fare-check.mts: checkGuide sets it apart in printErrors, and any
+   * other wrong fare is one of the problems.
+   */
+  const whatIsWrong = (input: Parameters<typeof checkGuide>[0]) =>
+    checkGuide(input).problems;
+
   it.each(built)("finds nothing wrong with route %i", (lptrpNo, plate) => {
     const guide = GUIDES.find((each) => each.plate === plate)!;
-    const result = checkGuide({ ...dataOf(lptrpNo), guide });
-    expect(result.problems).toEqual([]);
-    expect(result.printErrors).toEqual([]);
+    expect(whatIsWrong({ ...dataOf(lptrpNo), guide })).toEqual([]);
+  });
+
+  // As on route 3's guide, AXA9498: the discounted fare at km 10.2 is printed
+  // ₱20.75, and the printed rate gives ₱18.50. KNOWN_PRINT_ERRORS lists it.
+  const route3Like = (plate: string, discountedAt10_2: string) => {
+    const row = (
+      km: number,
+      landmark: string,
+      regular: string,
+      discounted: string,
+    ) => ({
+      km,
+      landmark,
+      regular_printed: regular,
+      discounted_printed: discounted,
+    });
+    const guide = {
+      ...guide8,
+      plate,
+      directions: [
+        {
+          rows: [
+            row(0, "Terminal", "0.00", "0.00"),
+            row(10, "Church", "22.75", "18.25"),
+            row(10.2, "Junction", "23.25", discountedAt10_2),
+          ],
+        },
+        {
+          rows: [
+            row(0, "Junction", "0.00", "0.00"),
+            row(1, "Hotel", "12.00", "9.50"),
+            row(2, "Terminal", "12.00", "9.50"),
+          ],
+        },
+      ],
+    };
+    const stop = (
+      place_id: string,
+      chainage_km: number,
+      printed_direction: "inbound" | "outbound",
+      printed_km: number,
+    ) => ({
+      lptrp_no: 3,
+      place_id,
+      chainage_km: km(chainage_km),
+      printed_direction,
+      printed_km,
+      matrix_plate: plate,
+    });
+    return {
+      route: { lptrp_no: 3, circuit_km: km(12.2) },
+      stops: [
+        stop("terminal", 0, "inbound", 0),
+        stop("church", 10, "inbound", 10),
+        stop("junction", 10.2, "outbound", 0),
+        stop("hotel", 11.2, "outbound", 1),
+      ],
+      guide,
+    };
+  };
+
+  it("lets a route pass with a print error that KNOWN_PRINT_ERRORS lists for its guide", () => {
+    expect(whatIsWrong(route3Like("AXA9498", "20.75"))).toEqual([]);
+  });
+
+  it.each([
+    ["another wrong fare on that row", "AXA9498", "20.50"],
+    ["the same wrong fare on a guide it isn't listed for", "HVU899", "20.75"],
+  ])("fails a route with %s", (_, plate, printed) => {
+    expect(whatIsWrong(route3Like(plate, printed))).toEqual([
+      `Terminal to Junction, discounted: the guide prints ₱${printed}, and the printed rate gives ₱18.50 for 10.2 km`,
+    ]);
   });
 
   it("finds a wrong km below 4 km, where every fare is the same", () => {
