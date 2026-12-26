@@ -1,7 +1,8 @@
 // What each LPTRP route still needs before it shows in production (ADR
 // 0018): one row per route, with its missing parts, the limits it is over and
-// by how many km (ADR 0021, ADR 0022), its short stretches (ADR 0026), and a
-// warning when its length in the route plan is too short to be the whole loop. Reads data/ through
+// by how many km (ADR 0021, ADR 0022), its flags (short stretches, same roads
+// and crossed streets, ADR 0026 and ADR 0027), and a warning when its length
+// in the route plan is too short to be the whole loop. Reads data/ through
 // lib/data.ts, as the app does.
 //
 //   pnpm data:status
@@ -12,8 +13,8 @@ register("./lib-imports.mts", import.meta.url);
 const { routeRepository } = await import("../lib/data");
 const { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } =
   await import("../lib/completeness");
-const { lineProblems, shortStretchFlags, standInPins, toMetre } =
-  await import("../lib/route-line");
+const { lineProblems, standInPins } = await import("../lib/route-line");
+const { routeFlags } = await import("../lib/route-flags");
 const { shortestLoopKm } = await import("../lib/plan-length");
 
 const WORDS = {
@@ -41,28 +42,23 @@ for (const route of routes) {
     );
   }
   const difference = lengthDifference(route);
-  if (difference && difference.km > 0) {
+  if (difference?.overKm !== undefined) {
     const { km, overKm } = difference;
     console.log(
-      `     ${overKm === undefined ? "flag" : "stop"}: the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km are ${km} km apart (${overKm === undefined ? "within" : `${overKm} km over`} the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit)`,
+      `     stop: the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km are ${km} km apart (${overKm} km over the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit)`,
     );
   }
-  // A short stretch (ADR 0026), so the final check and acceptance testing see
-  // it: T11's measure when it passes on the line, the tables' words before
-  // there is a line. One that fails is a T11 problem, printed below.
+  // The flags, so the final check and acceptance testing see them. A short
+  // stretch that fails T11 is a T11 problem, printed below.
   const line = routeRepository.routeLine(route);
-  const flags = line
-    ? shortStretchFlags(
-        route,
-        line,
-        routeRepository.routeStops(route),
-        routeRepository.places(),
-      )
-    : route.short_stretches.map(
-        (stretch) =>
-          `km ${stretch.from_km} to km ${stretch.to_km} is a short stretch: ${toMetre(stretch.to_km - stretch.from_km)} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (ADR 0026)`,
-      );
-  for (const flag of flags) console.log(`     flag: ${flag}`);
+  for (const flag of routeFlags(
+    route,
+    line,
+    routeRepository.routeStops(route),
+    routeRepository.places(),
+  )) {
+    console.log(`     flag: ${flag}`);
+  }
   // Where each landmark with no pin is judged from, for a check by eye.
   if (line && route.circuit_km !== undefined) {
     const places = routeRepository.places();
