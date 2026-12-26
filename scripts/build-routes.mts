@@ -444,19 +444,22 @@ const isNotFound = (id: string) =>
 
 // Only the pins files of the routes in GUIDE_ROUTES. The pins of another
 // route wait until that route is built, so they never count as accepted for
-// a route that shares their places (#77).
+// a route that shares their places (#77). The accepted pins of all these
+// routes are read before any draft, so a draft never wins over an accepted
+// pin of a route with a higher number.
 const coords = new Map<
   string,
   { lat: number; lng: number; source: PinSource }
 >();
-for (const lptrpNo of guideRoutes.keys()) {
-  const placesOfRoute = new Set(
-    guideRoutes.get(lptrpNo)?.stops.map((stop) => stop.place_id),
-  );
-  for (const [file, source] of [
-    [`route-${lptrpNo}-pins.geojson`, "manual"],
-    [`route-${lptrpNo}-pins.draft.geojson`, "draft"],
-  ] as const) {
+for (const source of ["manual", "draft"] as const) {
+  for (const lptrpNo of guideRoutes.keys()) {
+    const placesOfRoute = new Set(
+      guideRoutes.get(lptrpNo)?.stops.map((stop) => stop.place_id),
+    );
+    const file =
+      source === "manual"
+        ? `route-${lptrpNo}-pins.geojson`
+        : `route-${lptrpNo}-pins.draft.geojson`;
     if (!existsSync(path.join(folder, file))) continue;
     const features = (readJson(file) as Pins).features;
     const seen = new Set<string>();

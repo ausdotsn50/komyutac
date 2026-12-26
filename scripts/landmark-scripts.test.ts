@@ -296,6 +296,47 @@ describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     );
   });
 
+  it("takes route 7's accepted pin over route 1's draft for the same place", () => {
+    // Route 1's guides name Redemptorist Church, a place of route 7, where
+    // they print Cosmic Marketing, and route 1's drafts pin it elsewhere.
+    type Guides = { guides: PlacedGuide[] };
+    const sources = read<Guides>("sources", "fare-matrices", "guides.json");
+    for (const guide of sources.guides.filter(
+      ({ lptrp_no }) => lptrp_no === 1,
+    )) {
+      for (const { rows } of guide.directions) {
+        for (const row of rows) {
+          if (row.landmark === "Cosmic Marketing") {
+            row.landmark = "Redemptorist Church";
+          }
+        }
+      }
+    }
+    write(sources, "sources", "fare-matrices", "guides.json");
+    write(
+      pinFile([
+        ...pinned(1, "draft"),
+        {
+          id: "redemptorist-church",
+          name: "Redemptorist Church",
+          names_seen: [],
+          coords: { lat: 11.2201, lng: 125.0153, source: "draft" },
+        },
+      ]),
+      "sources",
+      "route-1-pins.draft.geojson",
+    );
+
+    const { status, stderr } = build();
+    expect(stderr).toBe("");
+    expect(status).toBe(0);
+    expect(
+      read<Place[]>("data", "places.json").find(
+        ({ id }) => id === "redemptorist-church",
+      )?.coords,
+    ).toEqual({ lat: 11.232804, lng: 125.002112, source: "manual" });
+  });
+
   it("leaves out the old draft pin of a not found landmark, and keeps its name and km", () => {
     write(TEA_CUP_NOT_FOUND, "sources", "route-10-landmarks.json");
     const { status, stdout } = build();
