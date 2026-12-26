@@ -59,7 +59,7 @@ const streetNames =
 const circuitKm =
   route.circuit_km ??
   stop(
-    `Route ${lptrpNo} has no fare guide total in data/routes.json: add it to GUIDE_ROUTES in scripts/build-routes.mts and run pnpm data:routes first`,
+    `Route ${lptrpNo} has no fare guide total in data/routes.json: add it to GUIDE_ROUTES in scripts/guide-routes.mts and run pnpm data:routes first`,
   );
 
 // Names of one road as that road, and no listing the line only crosses

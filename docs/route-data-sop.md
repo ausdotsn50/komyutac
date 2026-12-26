@@ -41,7 +41,7 @@ If a route has several guides for one vehicle type, use the one whose landmarks 
 
 ### 2. Draw the road (agent)
 
-1. The agent adds the fare guide of the route to `GUIDE_ROUTES` in `scripts/build-routes.mts` and runs `pnpm data:routes`. The line is compared with the total of this guide. The agent also writes the five trips of the route now (see step 6), because `pnpm check` fails without them.
+1. The agent adds the fare guide of the route to `GUIDE_ROUTES` in `scripts/guide-routes.mts` and runs `pnpm data:routes`. The line is compared with the total of this guide. The agent also writes the five trips of the route now (see step 6), because `pnpm check` fails without them.
 2. The agent draws the line along the streets of the route plan, in order (`pnpm data:draw-road`). It uses no landmarks.
 
 The landmarks can go on the road before a person looks at it. The person checks the road in the final check. A wrong road moves every landmark after it, but the script places them again in seconds. A search in OpenStreetMap goes by name, so its result stays when the road changes.

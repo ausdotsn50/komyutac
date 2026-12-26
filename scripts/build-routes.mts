@@ -9,12 +9,12 @@
 //   pnpm data:routes <folder holding the source files>
 //
 // Every route is listed and has a page with its LPTRP facts.
-// Routes in GUIDE_ROUTES take their landmarks and km from their LTFRB fare
-// guide. Their pins come from route-<n>-pins.geojson (placed or accepted by
-// eye) and, for the rest, route-<n>-pins.draft.geojson (placed by a script,
-// ADR 0018), which keep the route out of production until accepted. The pins
-// files of routes outside GUIDE_ROUTES are not read. The
-// landmark lists, route-<n>-landmarks.json, must give each accepted pin a
+// Routes in GUIDE_ROUTES (scripts/guide-routes.mts) take their landmarks and
+// km from their LTFRB fare guide. Their pins come from route-<n>-pins.geojson
+// (placed or accepted by eye) and, for the rest, route-<n>-pins.draft.geojson
+// (placed by a script, ADR 0018), which keep the route out of production
+// until accepted. The pins files of routes outside GUIDE_ROUTES are not read.
+// The landmark lists, route-<n>-landmarks.json, must give each accepted pin a
 // source, and a landmark that is "not found" there gets no pin and doesn't
 // hold its route back. No source goes into data/. Each route's line comes from
 // pnpm data:trace, not from here. It rewrites these files whole.
@@ -24,6 +24,7 @@ import path from "node:path";
 
 import { outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
+import { GUIDE_ROUTES } from "./guide-routes.mts";
 import {
   landmarkResults,
   listProblems,
@@ -42,110 +43,7 @@ const NAMES_SEEN: Record<string, string[]> = {
   "robinsons-south": ["Robinsons South", "Robinsons Tacloban"],
 };
 
-// ADR 0017: the LTFRB fare guides each route takes (their file and page in
-// guides.json), one for each vehicle type, and which of the first guide's two
-// printed directions runs from the terminal to downtown. The first guide
-// gives the stops and km. Every other guide must list the same landmarks at
-// the same km, or the script stops: a person decides what the route takes.
-// Route 7 has two traditional guides with the same landmarks and km
-// (HVU429 and HVU766); it takes the first, and the fare check compares the
-// other.
-//
-// A short stretch (ADR 0026) is where the guide gives more km than the LPTRP's
-// streets hold, from one landmark to a later one, and no pin can fix it. It
-// names the chainage of both ends (`toKm` can be the circuit, where the loop
-// closes) and `roadKm`, the km of the LPTRP's streets between them. T11 then
-// compares that stretch with `roadKm`, and the route gets a flag. Name one
-// only when the sources disagree, never to pass a check.
-//
-// A same road (ADR 0027) is a list of LPTRP street names that are one road
-// on the map, first name first: route 1's "Luzon Avenue Extension", "Entrance
-// Road" and "Kassel City Entrance Road" are one Luzon Avenue. A crossed street
-// is a listing that the line only crosses at a junction: `nth` counts the
-// street's listings between the terminals, from 1. The line checks take both
-// as written, and the route gets a flag for each. Name one only where the map
-// shows it, never to pass a check.
 const GUIDES_FILE = "fare-matrices/guides.json";
-type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
-type CrossedStreet = { street: string; nth: number };
-const GUIDE_ROUTES: Record<
-  number,
-  {
-    guides: { file: string; page: number }[];
-    inbound: 0 | 1;
-    shortStretches?: ShortStretch[];
-    sameRoads?: string[][];
-    crossedStreets?: CrossedStreet[];
-  }
-> = {
-  // Both guides print the same landmarks and km ("Abucay to Kassel").
-  1: {
-    guides: [
-      { file: "traditional", page: 24 },
-      { file: "modern", page: 8 },
-    ],
-    inbound: 1,
-    // The way back from JE Mondejar College to Kassel City: 3 km in the
-    // guide, against about 1.73 km on the LPTRP's streets. Accepted for
-    // acceptance testing on 2026-12-25 (#81).
-    shortStretches: [{ fromKm: 9, toKm: 12, roadKm: 1.73 }],
-    // OpenStreetMap names this whole road Luzon Avenue.
-    sameRoads: [
-      ["Luzon Avenue Extension", "Entrance Road", "Kassel City Entrance Road"],
-    ],
-    // On the way out, the line only crosses Montilla Street from Luzon
-    // Avenue Extension to Entrance Road, which are one road. On the way in,
-    // it only passes the Naga-Naga Rotonda (the LPTRP's Naga-naga Highway) at
-    // one node, where Maharlika Highway meets the ring and Anibong Road
-    // leaves it.
-    crossedStreets: [
-      { street: "Montilla Street", nth: 1 },
-      { street: "Naga-naga Highway", nth: 1 },
-    ],
-  },
-  7: {
-    guides: [
-      { file: "traditional", page: 1 },
-      { file: "modern", page: 18 },
-    ],
-    inbound: 1,
-  },
-  8: {
-    guides: [
-      { file: "traditional", page: 3 },
-      { file: "modern", page: 9 },
-    ],
-    inbound: 1,
-  },
-  9: { guides: [{ file: "traditional", page: 26 }], inbound: 1 },
-  10: { guides: [{ file: "traditional", page: 22 }], inbound: 1 },
-  // LTFRB has two pairs of guides for route 12. They differ only at km 6 of
-  // the way out. The "V&G (Phase 3 & 6)" pair puts it at the corner of Doña
-  // Gorgonia Avenue and Caimito Street, both on the LPTRP's streets. The
-  // "V&G (Phase 2 & 3)" pair (traditional p. 13, modern p. 6) puts it at the
-  // corner of Santan and Palmera Streets, which are not (ADR 0021).
-  12: {
-    guides: [
-      { file: "traditional", page: 14 },
-      { file: "modern", page: 5 },
-    ],
-    inbound: 1,
-    // Accepted for acceptance testing on 2026-12-25 (#81): Hotel Estrella
-    // (km 5) to Savemore (km 7) on the way in, and the corner of Doña
-    // Gorgonia Avenue and Caimito Street (km 13) back to Melon St. (km 14).
-    shortStretches: [
-      { fromKm: 5, toKm: 7, roadKm: 1.57 },
-      { fromKm: 13, toKm: 14, roadKm: 0.69 },
-    ],
-    // OpenStreetMap has one Doña Gorgonia Avenue from Caimito Street to
-    // Calanipawan Road, and one Don Julio Street, which the LPTRP calls
-    // "V&G Don Julio Street" on the way back.
-    sameRoads: [
-      ["Doña Gorgonia Avenue Extension", "Doña Gorgonia Avenue"],
-      ["Don Julio Street", "V&G Don Julio Street"],
-    ],
-  },
-};
 
 const VEHICLE_CLASSES = new Set([
   "traditional_puj",
@@ -251,6 +149,10 @@ const names = new Map<string, string>();
 // first seen.
 const guideNames = new Map<string, Set<string>>();
 
+/** A route's guide landmark as its place ID, with the route's own spellings. */
+const placeIdOn = (lptrpNo: number, landmark: string) =>
+  guidePlaceId(landmark.normalize("NFC"), GUIDE_ROUTES[lptrpNo]?.placeIds);
+
 /**
  * A guide's two directions as one loop from km 0, the start of `inbound`.
  * Undefined when the guide has no such direction, or when outbound doesn't
@@ -267,7 +169,11 @@ function guideLoop(
   // Inbound starts at the LPTRP terminal end, which is km 0 of the loop.
   // Outbound starts where inbound ends, or before it where the two overlap
   // downtown (ADR 0028).
-  const outStart = outboundStartKm(inRows, outRows);
+  const outStart = outboundStartKm(
+    inRows,
+    outRows,
+    GUIDE_ROUTES[lptrpNo]?.placeIds,
+  );
   if (outStart === undefined) return undefined;
   const circuitKm = Number((outStart + outRows.at(-1)!.km).toFixed(3));
   const stops: GuideStop[] = [];
@@ -282,7 +188,7 @@ function guideLoop(
     for (const row of rows.slice(0, -1)) {
       stops.push({
         lptrp_no: lptrpNo,
-        place_id: guidePlaceId(row.landmark.normalize("NFC")),
+        place_id: placeIdOn(lptrpNo, row.landmark),
         chainage_km: Number(((start + row.km) % circuitKm).toFixed(3)),
         printed_direction: direction,
         printed_km: row.km,
@@ -342,7 +248,8 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
   // The two directions make one loop: outbound passes where inbound ends,
   // usually at its start (ADR 0028), and ends where inbound starts.
   const passesEnd =
-    inRows.length === 0 || outboundStartKm(inRows, outRows) !== undefined;
+    inRows.length === 0 ||
+    outboundStartKm(inRows, outRows, config.placeIds) !== undefined;
   if (!passesEnd) {
     problems.push(`route ${lptrpNo}: outbound doesn't pass where inbound ends`);
   }
@@ -364,7 +271,7 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
   // As the stops: a direction's last row is a row of the other direction.
   for (const row of [...inRows.slice(0, -1), ...outRows.slice(0, -1)]) {
     const landmark = row.landmark.normalize("NFC");
-    const placeId = guidePlaceId(landmark);
+    const placeId = placeIdOn(lptrpNo, landmark);
     if (lptrpNo === LPTRP_NO) {
       names.set(placeId, landmark);
       // A route numbered below 7 is built first and may have listed it.
@@ -378,11 +285,10 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
 
   // The other guides, such as the one for another vehicle type, share the
   // first guide's stops: each must give every landmark the same km.
-  const startId = guidePlaceId((inRows[0]?.landmark ?? "").normalize("NFC"));
+  const startId = placeIdOn(lptrpNo, inRows[0]?.landmark ?? "");
   for (const other of others) {
     const otherInbound = other.directions.findIndex(
-      ({ rows }) =>
-        rows[0] && guidePlaceId(rows[0].landmark.normalize("NFC")) === startId,
+      ({ rows }) => rows[0] && placeIdOn(lptrpNo, rows[0].landmark) === startId,
     );
     const otherLoop =
       otherInbound === -1 ? undefined : guideLoop(other, otherInbound, lptrpNo);

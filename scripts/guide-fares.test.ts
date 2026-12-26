@@ -143,6 +143,42 @@ describe("checkGuide", () => {
     ]);
   });
 
+  // The route-3-like fixture, where the guide prints "Sto Niño St Junction" for
+  // the hotel and the route has its own place for that spelling.
+  const OWN_PLACE = { "Sto Niño St Junction": "own-corner" };
+  const withOwnPlace = () => {
+    const { route, stops, guide } = route3Like("AXA9498", "20.75");
+    return {
+      route,
+      stops: stops.map((stop) =>
+        stop.place_id === "hotel" ? { ...stop, place_id: "own-corner" } : stop,
+      ),
+      guide: {
+        ...guide,
+        directions: guide.directions.map(({ rows }) => ({
+          rows: rows.map((row) =>
+            row.landmark === "Hotel"
+              ? { ...row, landmark: "Sto Niño St Junction" }
+              : row,
+          ),
+        })),
+      },
+    };
+  };
+
+  it("finds a route's own place for a guide spelling", () => {
+    expect(
+      whatIsWrong({ ...withOwnPlace(), routePlaceIds: OWN_PLACE }),
+    ).toEqual([]);
+  });
+
+  it("misses that place without the route's own spellings", () => {
+    expect(whatIsWrong(withOwnPlace())).toEqual([
+      "Sto Niño St Junction (outbound) is in the guide and not in the data",
+      "own-corner (outbound) is in the data and not in the guide",
+    ]);
+  });
+
   it("finds a wrong km below 4 km, where every fare is the same", () => {
     const { route, stops } = dataOf(9);
     const moved = stops.map((stop) =>
@@ -398,6 +434,73 @@ describe("checkPairs", () => {
     );
   });
 
+  it("compares the fares to a route's own place for a guide spelling", () => {
+    // The fixture of checkGuide, with the route's own place 0.5 km too far.
+    const plate = "AXA9498";
+    const row = (km: number, landmark: string) => ({
+      km,
+      landmark,
+      regular_printed: "0.00",
+      discounted_printed: "0.00",
+    });
+    const stop = (
+      place_id: string,
+      chainage_km: number,
+      printed_direction: "inbound" | "outbound",
+      printed_km: number,
+    ) => ({
+      lptrp_no: 3,
+      place_id,
+      chainage_km: km(chainage_km),
+      printed_direction,
+      printed_km,
+      matrix_plate: plate,
+    });
+    const input = {
+      route: { lptrp_no: 3, circuit_km: km(12.2) },
+      stops: [
+        stop("terminal", 0, "inbound", 0),
+        stop("church", 10, "inbound", 10),
+        stop("junction", 10.2, "outbound", 0),
+        stop("own-corner", 11.7, "outbound", 1),
+      ],
+      guide: {
+        ...guide8,
+        plate,
+        directions: [
+          {
+            rows: [
+              row(0, "Terminal"),
+              row(10, "Church"),
+              row(10.2, "Junction"),
+            ],
+          },
+          {
+            rows: [
+              row(0, "Junction"),
+              row(1, "Sto Niño St Junction"),
+              row(2, "Terminal"),
+            ],
+          },
+        ],
+      },
+      places: [],
+      periods,
+      tripDate,
+      vehicleClass,
+    };
+    expect(
+      checkPairs({
+        ...input,
+        routePlaceIds: { "Sto Niño St Junction": "own-corner" },
+      }).problems,
+    ).toContain(
+      "terminal to own-corner: ₱29.50 and ₱23.50 for 11.7 km, and the guide's 11.2 km gives ₱28.50 and ₱22.75",
+    );
+    // Without the route's own spellings, the guide has no km for that place.
+    expect(checkPairs(input).problems).toEqual([]);
+  });
+
   it("finds a route whose vehicle type has no current rate", () => {
     const { problems } = checkPairs({
       ...dataOf(9),
@@ -434,6 +537,27 @@ describe("sameLandmarks", () => {
       ],
     };
     expect(sameLandmarks(guide9, respelled)).toBe(true);
+  });
+
+  it("keeps a route's own spelling apart from the shared place", () => {
+    // Route 7's guide prints "Corner Sto Niño St"; this one prints the
+    // spelling that the route takes as its own place.
+    const respelled = {
+      ...guide7,
+      directions: guide7.directions.map(({ rows }) => ({
+        rows: rows.map((row) =>
+          row.landmark === "Corner Sto Niño St"
+            ? { ...row, landmark: "Sto Niño St Junction" }
+            : row,
+        ),
+      })),
+    };
+    expect(sameLandmarks(guide7, respelled)).toBe(true);
+    expect(
+      sameLandmarks(guide7, respelled, {
+        "Sto Niño St Junction": "own-corner",
+      }),
+    ).toBe(false);
   });
 
   it("doesn't match a guide that ends somewhere else", () => {

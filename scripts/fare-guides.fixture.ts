@@ -322,7 +322,7 @@ export const airconGuide12: FareGuide = {
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
-// Every guide of the route table (GUIDE_ROUTES in scripts/build-routes.mts),
+// Every guide of the route table (GUIDE_ROUTES in scripts/guide-routes.mts),
 // at its file and page. The tests write these into their copy of guides.json,
 // so the route builder and the fare check run on every route. A route build
 // adds its guides' printed rows here (docs/route-data-sop.md, step 6).

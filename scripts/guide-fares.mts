@@ -14,7 +14,7 @@ import type {
 } from "../lib/schema";
 import { centavos, type Centavos, type Km } from "../lib/types";
 import { outboundStartKm } from "./guide-loop.mts";
-import { guidePlaceId } from "./guide-places.mts";
+import { guidePlaceId, type RoutePlaceIds } from "./guide-places.mts";
 
 export type GuideRow = {
   km: number;
@@ -152,19 +152,30 @@ type GuideStop = Pick<
 > & { landmark: string };
 
 /**
+ * A guide to check against a route, with the route's own spellings
+ * (`placeIds` in `GUIDE_ROUTES`). Without them, every landmark takes its
+ * shared place ID.
+ */
+type GuideOfRoute = { guide: FareGuide; routePlaceIds?: RoutePlaceIds };
+
+/**
  * The guide's two directions as one loop from km 0, starting at the place
  * where the route starts. Undefined when no direction starts there.
  */
-function guideLoop(guide: FareGuide, startPlaceId: string | undefined) {
+function guideLoop(
+  { guide, routePlaceIds }: GuideOfRoute,
+  startPlaceId: string | undefined,
+) {
+  const placeOf = (landmark: string) => guidePlaceId(landmark, routePlaceIds);
   const inbound = guide.directions.find(
-    ({ rows }) => rows[0] && guidePlaceId(rows[0].landmark) === startPlaceId,
+    ({ rows }) => rows[0] && placeOf(rows[0].landmark) === startPlaceId,
   )?.rows;
   const outbound = guide.directions.find(({ rows }) => rows !== inbound)?.rows;
   if (!inbound || !outbound) return undefined;
 
   // Outbound starts where inbound ends, or before it where the two overlap
   // downtown (ADR 0028).
-  const outboundKm = outboundStartKm(inbound, outbound);
+  const outboundKm = outboundStartKm(inbound, outbound, routePlaceIds);
   if (outboundKm === undefined) return undefined;
   // A direction's last row is a row of the other direction, so it is left
   // out. Whole metres, so 3.9 + 1 is 4.9.
@@ -174,7 +185,7 @@ function guideLoop(guide: FareGuide, startPlaceId: string | undefined) {
     startKm: number,
   ): GuideStop[] =>
     rows.slice(0, -1).map((row) => ({
-      place_id: guidePlaceId(row.landmark),
+      place_id: placeOf(row.landmark),
       chainage_km: toMetre(startKm + row.km),
       printed_direction,
       printed_km: row.km,
@@ -194,12 +205,17 @@ function guideLoop(guide: FareGuide, startPlaceId: string | undefined) {
 /**
  * Whether two guides of a route list the same landmarks, so that their km can
  * be compared. Two guides of one route can take different streets.
+ * `routePlaceIds` are the route's own spellings.
  */
-export function sameLandmarks(a: FareGuide, b: FareGuide): boolean {
+export function sameLandmarks(
+  a: FareGuide,
+  b: FareGuide,
+  routePlaceIds?: RoutePlaceIds,
+): boolean {
   const landmarks = (guide: FareGuide) =>
     new Set(
       guide.directions.flatMap(({ rows }) =>
-        rows.map((row) => guidePlaceId(row.landmark)),
+        rows.map((row) => guidePlaceId(row.landmark, routePlaceIds)),
       ),
     );
   const ofB = landmarks(b);
@@ -216,7 +232,8 @@ export function checkGuide({
   route,
   stops,
   guide,
-}: RouteData & { guide: FareGuide }): {
+  routePlaceIds,
+}: RouteData & GuideOfRoute): {
   problems: string[];
   /** The known print errors on this guide, which are not problems. */
   printErrors: string[];
@@ -227,7 +244,7 @@ export function checkGuide({
   const printErrors: string[] = [];
   const fares: RideFare[] = [];
 
-  const loop = guideLoop(guide, stops[0]?.place_id);
+  const loop = guideLoop({ guide, routePlaceIds }, stops[0]?.place_id);
   if (!loop) {
     problems.push(
       `No direction of the guide starts at ${stops[0]?.place_id}, the start of the route, or its outbound doesn't pass where its inbound ends`,
@@ -276,7 +293,7 @@ export function checkGuide({
   const kmInData = (landmark: string, direction: string) =>
     stops.find(
       (stop) =>
-        stop.place_id === guidePlaceId(landmark) &&
+        stop.place_id === guidePlaceId(landmark, routePlaceIds) &&
         stop.printed_direction === direction,
     )?.chainage_km;
   for (const [direction, rows, next] of [
@@ -359,7 +376,8 @@ export function checkPairs({
   periods,
   tripDate,
   vehicleClass,
-}: RouteData & AppData & { guide: FareGuide }): {
+  routePlaceIds,
+}: RouteData & AppData & GuideOfRoute): {
   problems: string[];
   rides: RideFare[];
   wrongWay: number;
@@ -368,7 +386,7 @@ export function checkPairs({
   const rides: RideFare[] = [];
   let wrongWay = 0;
 
-  const loop = guideLoop(guide, stops[0]?.place_id);
+  const loop = guideLoop({ guide, routePlaceIds }, stops[0]?.place_id);
   // checkGuide says what is wrong with a route like this.
   if (!loop || !route.circuit_km) return { problems, rides, wrongWay };
   const guideStops = loop.stops.map((stop) => ({

@@ -49,6 +49,22 @@ describe("outboundStartKm", () => {
     expect(outboundStartKm(inbound, outbound)).toBe(5.9);
   });
 
+  it("keeps a route's own spelling apart from the shared place", () => {
+    // The route's own place for "Sto Niño St Junction" is another corner, so
+    // outbound never passes where inbound ends.
+    const inbound = rows([
+      [0, "NIA"],
+      [6.3, "Corner Sto Niño St"],
+    ]);
+    const outbound = rows([
+      [0, "Savemore"],
+      [0.4, "Sto Niño St Junction"],
+      [7, "NIA"],
+    ]);
+    const own = { "Sto Niño St Junction": "own-corner" };
+    expect(outboundStartKm(inbound, outbound, own)).toBeUndefined();
+  });
+
   it("gives nothing when outbound never passes where inbound ends", () => {
     const inbound = rows([
       [0, "NIA"],

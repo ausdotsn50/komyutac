@@ -13,7 +13,7 @@
 // 1. The landmarks and km come from the route's fare guide (guides.json).
 // 2. Anchors are the landmarks that already have a pin (the accepted pins in
 //    data/places.json, and the hand pins of the routes in GUIDE_ROUTES of
-//    scripts/build-routes.mts) and the terminal, each at its nearest point of
+//    scripts/guide-routes.mts) and the terminal, each at its nearest point of
 //    the road, in chainage order.
 // 3. Each landmark without a pin is put at its km between the anchors before
 //    and after it, along the road.
@@ -32,6 +32,7 @@ import { join } from "node:path";
 
 import { outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
+import { GUIDE_ROUTES } from "./guide-routes.mts";
 import {
   landmarkListFile,
   landmarkResults,
@@ -180,12 +181,20 @@ const guide = guides.find(
 if (!guide) throw new Error(`No guide ${config.file} p. ${config.page}`);
 const inbound = guide.directions[config.inbound]!;
 const outbound = guide.directions[1 - config.inbound]!;
-const outboundKm = outboundStartKm(inbound.rows, outbound.rows);
+const outboundKm = outboundStartKm(
+  inbound.rows,
+  outbound.rows,
+  GUIDE_ROUTES[lptrpNo]?.placeIds,
+);
 if (outboundKm === undefined)
   throw new Error(
     `Guide ${config.file} p. ${config.page}: its outbound doesn't pass where its inbound ends`,
   );
 const circuitKm = Number((outboundKm + outbound.rows.at(-1)!.km).toFixed(3));
+
+// A landmark's place ID, with the route's own spellings in GUIDE_ROUTES.
+const placeIdOf = (landmark: string) =>
+  guidePlaceId(landmark.normalize("NFC"), GUIDE_ROUTES[lptrpNo]?.placeIds);
 
 // Each landmark at its chainage: inbound rows from km 0 at the terminal,
 // outbound rows from where outbound starts (ADR 0017, ADR 0028). A
@@ -201,7 +210,7 @@ const stops = [
   })),
 ].map((stop) => ({
   ...stop,
-  id: guidePlaceId(stop.landmark.normalize("NFC")),
+  id: placeIdOf(stop.landmark),
 }));
 
 // What happened to each landmark (ADR 0018).
@@ -213,7 +222,7 @@ problems.push(
     {
       lptrp_no: lptrpNo,
       terminal: stops[0]!.id,
-      downtownEnd: guidePlaceId(outbound.rows[0]!.landmark.normalize("NFC")),
+      downtownEnd: placeIdOf(outbound.rows[0]!.landmark),
       landmarks: stops.map((stop) => stop.id),
     },
     lists,
@@ -226,7 +235,7 @@ if (problems.length > 0) {
 const isNotFound = (id: string) => results.get(id)?.state === "not found";
 
 // Pins that exist: the accepted pins in data/places.json, and the accepted
-// pins files of the routes in GUIDE_ROUTES of scripts/build-routes.mts, which
+// pins files of the routes in GUIDE_ROUTES of scripts/guide-routes.mts, which
 // are the routes with a fare guide in data/routes.json. The pins of another
 // route wait until that route is built, so a landmark they pin is drafted
 // here like any other (#77).

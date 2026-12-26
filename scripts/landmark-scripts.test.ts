@@ -204,6 +204,24 @@ describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(dataFiles(folder)).toEqual(dataFiles("."));
   });
 
+  it("keeps route 7's corner for the guides that print Sto Niño St Junction", () => {
+    const { status, stderr } = build();
+    expect(stderr).toBe("");
+    expect(status).toBe(0);
+    const atCorner = read<{ lptrp_no: number; place_id: string }[]>(
+      "data",
+      "route-stops.json",
+    )
+      .filter(({ place_id }) => place_id === "corner-sto-nino-st")
+      .map(({ lptrp_no }) => lptrp_no);
+    // Routes 10 and 12 print "Sto Niño St Junction", route 7 and 9 "Corner
+    // Sto Niño St".
+    expect(atCorner).toEqual([7, 9, 10, 12]);
+    expect(
+      read<Place[]>("data", "places.json").map(({ id }) => id),
+    ).not.toContain("sto-nino-st-junction");
+  });
+
   it("reads no pins file of a route outside its route table (#77)", () => {
     // Only route 11's files pin Tea Cup Café: route 10 has no draft of it.
     write(
@@ -433,6 +451,13 @@ describe("pnpm data:draft-pins", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(new Set(list().landmarks.map(({ state }) => state))).toEqual(
       new Set(["draft"]),
     );
+  });
+
+  it("takes route 7's corner for Sto Niño St Junction, and drafts no pin for it", () => {
+    expect(draftPins().status).toBe(0);
+    const ids = [...drafted(), ...list().landmarks.map(({ id }) => id)];
+    expect(ids).not.toContain("corner-sto-nino-st");
+    expect(ids).not.toContain("sto-nino-st-junction");
   });
 
   it("drafts a landmark that only a pins file of a route outside the route table pins (#77)", () => {

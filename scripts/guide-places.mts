@@ -45,9 +45,20 @@ export const slugOf = (landmark: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+/** A route's own guide spellings and their place IDs: `placeIds` in `GUIDE_ROUTES`. */
+export type RoutePlaceIds = Readonly<Record<string, string>>;
+
 /**
- * A fare guide landmark's place ID (ADR 0017): a known guide spelling, then
- * route 7's spelling, else its slug.
+ * A fare guide landmark's place ID (ADR 0017): the route's own spelling, then
+ * a known guide spelling, then route 7's spelling, else its slug.
+ * `routePlaceIds` is the `placeIds` of the route's entry in `GUIDE_ROUTES`,
+ * for a spelling that names another place on that route than on the others.
  */
-export const guidePlaceId = (landmark: string) =>
-  GUIDE_PLACE_IDS[landmark] ?? PLACE_IDS[landmark] ?? slugOf(landmark);
+export const guidePlaceId = (
+  landmark: string,
+  routePlaceIds: RoutePlaceIds = {},
+) =>
+  routePlaceIds[landmark] ??
+  GUIDE_PLACE_IDS[landmark] ??
+  PLACE_IDS[landmark] ??
+  slugOf(landmark);

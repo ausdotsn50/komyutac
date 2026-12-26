@@ -15,6 +15,7 @@ import { register } from "node:module";
 import path from "node:path";
 
 import type { FareGuide } from "./guide-fares.mts";
+import { GUIDE_ROUTES } from "./guide-routes.mts";
 
 register("./lib-imports.mts", import.meta.url);
 
@@ -72,6 +73,9 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   };
 
   console.log(`${String(route.lptrp_no).padStart(2)} ${route.name}`);
+  // The route's own guide spellings, where one names another place than on
+  // the other routes.
+  const routePlaceIds = GUIDE_ROUTES[route.lptrp_no]?.placeIds;
   const plates = new Set(stops.map((stop) => stop.matrix_plate));
   const ofRoute = guides.filter((guide) => guide.lptrp_no === route.lptrp_no);
   const own = ofRoute.find((guide) => plates.has(guide.plate));
@@ -88,7 +92,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   // such as the one for another vehicle type.
   for (const guide of [own, ...ofRoute.filter((other) => other !== own)]) {
     const check = `guide ${guide.plate}, ${guide.vehicle_class}`;
-    if (!sameLandmarks(own, guide)) {
+    if (!sameLandmarks(own, guide, routePlaceIds)) {
       console.log(`     ${check}: not compared, it lists other landmarks`);
       continue;
     }
@@ -96,6 +100,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
       route,
       stops,
       guide,
+      routePlaceIds,
     });
     report(
       check,
@@ -134,6 +139,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
       tripDate,
       vehicleClass,
       guide: own,
+      routePlaceIds,
     });
     report(
       `current rate, ${words}`,

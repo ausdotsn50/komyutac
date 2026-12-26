@@ -129,7 +129,7 @@ describe("pnpm data:draw-road", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(status).toBe(1);
     expect(stdout).toBe("");
     expect(stderr).toContain(
-      "Route 8 has no fare guide total in data/routes.json: add it to GUIDE_ROUTES in scripts/build-routes.mts and run pnpm data:routes first",
+      "Route 8 has no fare guide total in data/routes.json: add it to GUIDE_ROUTES in scripts/guide-routes.mts and run pnpm data:routes first",
     );
     expect(existsSync(path.join(folder, "drafts"))).toBe(false);
   });
