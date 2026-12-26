@@ -69,6 +69,25 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       { street: "Naga-naga Highway", nth: 1 },
     ],
   },
+  // Traditional pages 23 (AXA9498) and 29 (900807) print the same landmarks,
+  // km and fares: the route takes p. 23, and the fare check compares p. 29.
+  // Its way out starts at Gomez St Junction, 1 km before Savemore, where the
+  // way in ends (ADR 0028), so the loop is 19.9 km.
+  3: {
+    guides: [{ file: "traditional", page: 23 }],
+    inbound: 1,
+    // The way in from the Leyte Sports Development Center (km 8) to Gomez St
+    // Junction, the corner of Real Street and P. Gomez Street (km 9.7): 1.7
+    // km in the guide, against about 0.78 km on the LPTRP's streets.
+    // Accepted for acceptance testing on 2026-12-25.
+    shortStretches: [{ fromKm: 8, toKm: 9.7, roadKm: 0.78 }],
+    // Route 3 never passes route 7's corner of Avenida Veteranos and Santo
+    // Niño Street. On its own streets, Santo Niño Street meets it only where
+    // it crosses Justice Romualdez Street (route 1's corner), after Gomez St
+    // Junction and Paterno St Junction, while the guide puts the landmark
+    // before both. So it is a place of route 3 alone, drafted by its km.
+    placeIds: { "Sto Niño St Junction": "sto-nino-st-junction-3" },
+  },
   7: {
     guides: [
       { file: "traditional", page: 1 },

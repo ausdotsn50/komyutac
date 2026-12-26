@@ -96,6 +96,53 @@ export const airconGuide1: FareGuide = {
   ],
 };
 
+/**
+ * Prints ₱20.75 discounted at km 10.2, where its rate gives ₱18.50
+ * (KNOWN_PRINT_ERRORS). Its way out starts at Gomez St Junction, 1 km before
+ * Savemore, where its way in ends (ADR 0028). Page 29 (900807) prints the
+ * same rows.
+ */
+export const guide3: FareGuide = {
+  plate: "AXA9498",
+  lptrp_no: 3,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Gomez St Junction", "0.00", "0.00"],
+        [1, "Savemore", "12.00", "9.50"],
+        [2, "EVSU", "12.00", "9.50"],
+        [3, "Mother of Mercy Hospital", "12.00", "9.50"],
+        [4, "Nitrofuel Gasoline Station", "12.00", "9.50"],
+        [5, "Angelicum Learning Center", "13.75", "11.00"],
+        [6, "Calanipawan Road Junction", "15.50", "12.50"],
+        [7, "Janrey Subdivision Junction", "17.50", "14.00"],
+        [8, "Cogon Road Junction", "19.25", "15.25"],
+        [9, "Villa Rita", "21.00", "16.75"],
+        [10, "St Roch Parish Church", "22.75", "18.25"],
+        [10.2, "Rainbow Village Junction", "23.25", "20.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Rainbow Village Junction", "0.00", "0.00"],
+        [1, "Red Doorz Hotel", "12.00", "9.50"],
+        [2, "Police Station", "12.00", "9.50"],
+        [3, "Shell Gasoline Station Burayan", "12.00", "9.50"],
+        [4, "Ford Tacloban", "12.00", "9.50"],
+        [5, "Picas Road Junction", "13.75", "11.00"],
+        [6, "Rodlor General Services", "15.50", "12.50"],
+        [7, "Utap", "17.50", "14.00"],
+        [8, "Leyte Sports Development Center/Grandstand", "19.25", "15.25"],
+        [9, "Sto Niño St Junction", "21.00", "16.75"],
+        [10, "Paterno St Junction", "22.75", "18.25"],
+        [10.7, "Savemore", "24.00", "19.25"],
+      ]),
+    },
+  ],
+};
+
 const route7Rows = {
   outbound: rows([
     [0, "Savemore", "0.00", "0.00"],
@@ -329,6 +376,7 @@ export type PlacedGuide = FareGuide & { file: string; page: number };
 export const GUIDES: readonly PlacedGuide[] = [
   { ...guide1, file: "traditional", page: 24 },
   { ...airconGuide1, file: "modern", page: 8 },
+  { ...guide3, file: "traditional", page: 23 },
   { ...guide7, file: "traditional", page: 1 },
   { ...airconGuide7, file: "modern", page: 18 },
   { ...guide8, file: "traditional", page: 3 },

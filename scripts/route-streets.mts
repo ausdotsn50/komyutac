@@ -31,6 +31,32 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Justice Romualdez Street": [],
     "Quezon Boulevard": [],
   },
+  3: {
+    // OpenStreetMap names the LPTRP's one road by its stretches: San Jose
+    // Road from the Coca-Cola Rotonda, then Manlurip Road to the terminal by
+    // Rainbow Village. The LPTRP names no other street there. To check by eye.
+    "Picas-San Jose-DZR Airport Road": ["San Jose Road", "Manlurip Road"],
+    // The map's Governor Benjamin Romualdez Avenue ends at Maharlika Highway
+    // by the Picas Triangle; Ninoy Aquino Avenue starts 530 m north on the
+    // highway, at Crossing Apitong. The LPTRP names nothing in between, and
+    // OpenStreetMap's route 3 relations take the highway. To check by eye.
+    "Gov. Benjamin Romualdez Avenue": [
+      "Governor Benjamin Romualdez Avenue",
+      "Maharlika Highway",
+    ],
+    "Ninoy Aquino Avenue": [],
+    "Paterno Street": [],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Rizal Avenue": [],
+    // No street on the map is named Salazar Extension; Salazar Street runs
+    // from Avenida Veteranos to Athletic Road. To check by eye.
+    "Salazar Extension": ["Salazar Street"],
+    // Executive Order 2025-10-56 puts Msgr. Lino Gonzaga Avenue from Salazar
+    // Street to Paterno Street, which the map calls Athletic Road.
+    "Msgr. Gonzaga Avenue": ["Athletic Road"],
+  },
   7: {
     // OpenStreetMap names the whole road from Marasbaras to Real Street
     // "Tacloban-Baybay South Road"; the LPTRP calls this stretch Tabuan
@@ -147,4 +173,9 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   // OpenStreetMap node/1146585086, where Diamond Street (way/440700521)
   // meets Pearl Street (way/245616740).
   "Cor. Diamond Street and Pearl Street": [124.994702, 11.198253],
+  // Where Manlurip Road meets the road into OpenStreetMap's Rainbow Village
+  // (node/2908532855), a shared point of the two roads on the map: the
+  // guide's Rainbow Village Junction. OpenStreetMap's route 3 relations
+  // start and end at the stops "Manlurip Road/Rainbow Village", 35 m away.
+  Manlurip: [125.013178, 11.19139],
 };

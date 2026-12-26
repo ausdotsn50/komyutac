@@ -130,10 +130,26 @@
       "Picas-San Jose-DZR Airport Road",
       "Manlurip"
     ],
-    "fare_guides": [],
+    "circuit_km": 19.9,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "AXA9498",
+        "case_no": "VIII-2019-0203"
+      }
+    ],
     "flags": [
       "LPTRP transcription: Title says 'via Apitong' but Apitong is not named in the street sequence.",
-      "LPTRP transcription: Return leg uses Salazar Extension and Msgr. Gonzaga Avenue instead of Paterno Street."
+      "LPTRP transcription: Return leg uses Salazar Extension and Msgr. Gonzaga Avenue instead of Paterno Street.",
+      "The LTFRB fare guide (plate AXA9498) gives a 19.9 km circuit; the LPTRP gives 19.2 km.",
+      "The LTFRB fare guide (plate AXA9498) gives 1.7 km from km 8 to km 9.7; the LPTRP's streets give 0.78 km. The guide's km and fares are kept as printed (ADR 0026)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 8,
+        "to_km": 9.7,
+        "road_km": 0.78
+      }
     ]
   },
   {

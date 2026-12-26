@@ -96,6 +96,182 @@
     "matrix_plate": "HVU734"
   },
   {
+    "lptrp_no": 3,
+    "place_id": "rainbow-village-junction",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "red-doorz-hotel",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "police-station",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "shell-gasoline-station-burayan",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "ford-tacloban",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "picas-road-junction",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "rodlor-general-services",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "utap",
+    "chainage_km": 7,
+    "printed_direction": "inbound",
+    "printed_km": 7,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "leyte-sports-development-center-grandstand",
+    "chainage_km": 8,
+    "printed_direction": "inbound",
+    "printed_km": 8,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "sto-nino-st-junction-3",
+    "chainage_km": 9,
+    "printed_direction": "inbound",
+    "printed_km": 9,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "gomez-st-junction",
+    "chainage_km": 9.7,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "paterno-st-junction",
+    "chainage_km": 10,
+    "printed_direction": "inbound",
+    "printed_km": 10,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "savemore",
+    "chainage_km": 10.7,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "evsu",
+    "chainage_km": 11.7,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "mother-of-mercy-hospital",
+    "chainage_km": 12.7,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "nitrofuel-gasoline-station",
+    "chainage_km": 13.7,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "angelicum-learning-center",
+    "chainage_km": 14.7,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "calanipawan-road-junction",
+    "chainage_km": 15.7,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "janrey-subdivision-junction",
+    "chainage_km": 16.7,
+    "printed_direction": "outbound",
+    "printed_km": 7,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "cogon-road-junction",
+    "chainage_km": 17.7,
+    "printed_direction": "outbound",
+    "printed_km": 8,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "villa-rita",
+    "chainage_km": 18.7,
+    "printed_direction": "outbound",
+    "printed_km": 9,
+    "matrix_plate": "AXA9498"
+  },
+  {
+    "lptrp_no": 3,
+    "place_id": "st-roch-parish-church",
+    "chainage_km": 19.7,
+    "printed_direction": "outbound",
+    "printed_km": 10,
+    "matrix_plate": "AXA9498"
+  },
+  {
     "lptrp_no": 7,
     "place_id": "nia",
     "chainage_km": 0,

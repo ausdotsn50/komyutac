@@ -108,6 +108,71 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  3: {
+    file: "traditional",
+    page: 23,
+    inbound: 1,
+    terminal: PLACES["Manlurip"]!,
+    // OpenStreetMap places and street corners that are probably the guide's
+    // landmark, but whose names don't match by the script's rule. Drafts like
+    // the rest.
+    hints: {
+      "Shell Gasoline Station Burayan": {
+        position: [125.013294, 11.210747],
+        note: "OpenStreetMap Shell (way/1070834679) in Burayan, as route 10's Shell Gas Station (Burayan)",
+      },
+      "Ford Tacloban": {
+        position: [125.00467, 11.21332],
+        note: "OpenStreetMap Ford (node/4617473776), the only Ford near the road",
+      },
+      "Picas Road Junction": {
+        position: [124.995224, 11.216577],
+        note: "Where Picas Road meets Governor Benjamin Romualdez Avenue on public/map/tacloban.pmtiles",
+      },
+      // The nearest point of the road to OpenStreetMap's place is on Athletic
+      // Road, on the way out (84 m). The landmark is on the way in, km 8, so
+      // the hint is the point of that pass nearest to the place (ADR 0024).
+      "Leyte Sports Development Center/Grandstand": {
+        position: [125.001161, 11.237882],
+        note: "OpenStreetMap Leyte Sports Development Center (way/1083969104), the nearest point of Ninoy Aquino Avenue on the way in, 201 m from it",
+      },
+      "Gomez St Junction": {
+        position: [125.005606, 11.240755],
+        note: "Where P. Gomez Street ends at Real Street on public/map/tacloban.pmtiles",
+      },
+      "Paterno St Junction": {
+        position: [125.005536, 11.243258],
+        note: "Where Paterno Street meets Justice Romualdez Street on public/map/tacloban.pmtiles",
+      },
+      EVSU: {
+        position: [124.9972, 11.239147],
+        note: "OpenStreetMap Eastern Visayas State University (relation/16270076) on Athletic Road",
+      },
+      // OpenStreetMap's hospital (way/245326036) meets the road 0.28 km past
+      // its km. The bus stop named for it on the way out is 0.1 km before
+      // that, where commuters get off for the hospital. For the final check.
+      "Mother of Mercy Hospital": {
+        position: [124.999561, 11.231147],
+        note: "OpenStreetMap bus stop Ninoy Aquino Avenue/Mother of Mercy Hospital on the way out, 0.1 km before the point of the road nearest to the hospital (way/245326036)",
+      },
+      "Nitrofuel Gasoline Station": {
+        position: [124.994794, 11.225128],
+        note: "OpenStreetMap Nitrofuel Apitong Station (node/12278369463) on Ninoy Aquino Avenue",
+      },
+      "Calanipawan Road Junction": {
+        position: [125.001521, 11.214554],
+        note: "Where Calanipawan Road crosses Governor Benjamin Romualdez Avenue on public/map/tacloban.pmtiles",
+      },
+      "Cogon Road Junction": {
+        position: [125.01949, 11.206377],
+        note: "Where Cogon Road meets San Jose Road on public/map/tacloban.pmtiles",
+      },
+      "St Roch Parish Church": {
+        position: [125.014611, 11.192579],
+        note: "OpenStreetMap St. Roch the Healer Parish (way/993731349) on Manlurip Road",
+      },
+    },
+  },
   8: {
     file: "traditional",
     page: 3,

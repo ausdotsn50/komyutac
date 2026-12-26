@@ -166,6 +166,132 @@
       "city": "Tacloban City"
     },
     {
+      "place_id": "rainbow-village-junction",
+      "street": "Manlurip Road",
+      "barangay": "Barangay 84",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "red-doorz-hotel",
+      "street": "Manlurip Road",
+      "barangay": "Barangay 87",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "police-station",
+      "street": "San Jose Road",
+      "barangay": "Barangay 85",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "shell-gasoline-station-burayan",
+      "street": "San Jose Road",
+      "barangay": "83-A Burayan",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "ford-tacloban",
+      "street": "Governor Benjamin Romualdez Avenue",
+      "barangay": "Barangay 64",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "picas-road-junction",
+      "street": "Governor Benjamin Romualdez Avenue",
+      "barangay": "Barangay 95",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "rodlor-general-services",
+      "street": "Ninoy Aquino Avenue",
+      "barangay": "Apitong",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "utap",
+      "street": "Ninoy Aquino Avenue",
+      "barangay": "Barangay 50-A",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "leyte-sports-development-center-grandstand",
+      "street": "Paterno Street",
+      "barangay": "Barangay 49",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "sto-nino-st-junction-3",
+      "street": "Real Street",
+      "barangay": "Barangay 34",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "paterno-st-junction",
+      "street": "Justice Romualdez Street",
+      "barangay": "Barangay 6",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "gomez-st-junction",
+      "street": "P. Gomez Street",
+      "barangay": "Barangay 27",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "evsu",
+      "street": "Athletic Road",
+      "barangay": "Barangay 44",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "mother-of-mercy-hospital",
+      "street": "Ninoy Aquino Avenue",
+      "barangay": "Barangay 50-A",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "nitrofuel-gasoline-station",
+      "street": "Ninoy Aquino Avenue",
+      "barangay": "Apitong",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "angelicum-learning-center",
+      "street": "Governor Benjamin Romualdez Avenue",
+      "barangay": "Barangay 95",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "calanipawan-road-junction",
+      "street": "Calanipawan Road",
+      "barangay": "Barangay 62-A",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "janrey-subdivision-junction",
+      "street": "San Jose Road",
+      "barangay": "Barangay 77",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "cogon-road-junction",
+      "street": "San Jose Road",
+      "barangay": "Barangay 85",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "villa-rita",
+      "street": "Manlurip Road",
+      "barangay": "Barangay 87",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "st-roch-parish-church",
+      "street": "Manlurip Road",
+      "barangay": "Barangay 87",
+      "city": "Tacloban City"
+    },
+    {
       "place_id": "new-bus-terminal",
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -240,12 +366,6 @@
       "place_id": "shell-gas-station-burayan",
       "street": "Purok 4 Burayan Road",
       "barangay": "83-A Burayan",
-      "city": "Tacloban City"
-    },
-    {
-      "place_id": "police-station",
-      "street": "San Jose Road",
-      "barangay": "Barangay 84",
       "city": "Tacloban City"
     },
     {
@@ -344,6 +464,7 @@
       "lng": 125.001776,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -400,6 +521,7 @@
       "lng": 125.003227,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -436,6 +558,7 @@
       "lng": 125.003117,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -454,6 +577,7 @@
       "lng": 125.005636,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -472,6 +596,7 @@
       "lng": 124.999679,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -523,6 +648,7 @@
       "lng": 125.006044,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -541,6 +667,7 @@
       "lng": 125.003399,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -559,6 +686,7 @@
       "lng": 125.005207,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -590,6 +718,7 @@
       "lng": 125.002541,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -608,6 +737,7 @@
       "lng": 125.004845,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -635,6 +765,7 @@
       "lat": 11.210071,
       "lng": 125.014603,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -682,6 +813,7 @@
       "lng": 124.999722,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -709,7 +841,9 @@
       "kind": "convenience",
       "lat": 11.198291,
       "lng": 125.018073,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -731,6 +865,7 @@
       "lat": 11.234346,
       "lng": 125.002361,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -748,6 +883,7 @@
       "lng": 125.006266,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -777,7 +913,9 @@
       "kind": "convenience",
       "lat": 11.217093,
       "lng": 124.993646,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -790,6 +928,7 @@
       "lng": 124.998064,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -826,6 +965,7 @@
       "lat": 11.206045,
       "lng": 125.025001,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -840,6 +980,7 @@
       "lng": 125.001816,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -868,6 +1009,7 @@
       "lng": 125.003268,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -884,7 +1026,9 @@
       "kind": "chemist",
       "lat": 11.199741,
       "lng": 125.019192,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -897,6 +1041,7 @@
       "lng": 125.00581,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -913,7 +1058,9 @@
       "kind": "driving_school",
       "lat": 11.216898,
       "lng": 124.994368,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -926,6 +1073,7 @@
       "lng": 124.999496,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1015,6 +1163,7 @@
       "lng": 124.999215,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1032,6 +1181,7 @@
       "lat": 11.209784,
       "lng": 125.009016,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -1083,6 +1233,7 @@
       "lng": 125.001822,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1101,6 +1252,7 @@
       "lng": 125.000947,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1153,6 +1305,7 @@
       "lng": 125.001403,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1185,6 +1338,7 @@
       "lng": 125.000478,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1213,6 +1367,7 @@
       "lng": 125.001055,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1254,6 +1409,7 @@
       "lng": 125.00224,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1272,6 +1428,7 @@
       "lng": 125.004249,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1290,6 +1447,7 @@
       "lng": 125.000271,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1336,6 +1494,7 @@
       "lng": 125.004287,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1372,6 +1531,7 @@
       "lat": 11.213517,
       "lng": 125.005346,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -1388,6 +1548,7 @@
       "lng": 125.004059,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1406,6 +1567,7 @@
       "lng": 125.002042,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1443,6 +1605,7 @@
       "lng": 124.999384,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1461,6 +1624,7 @@
       "lng": 125.002559,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1490,7 +1654,9 @@
       "kind": "hotel",
       "lat": 11.188248,
       "lng": 125.012693,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 87",
       "city": "Tacloban City"
@@ -1536,6 +1702,7 @@
       "lng": 125.001972,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1563,6 +1730,7 @@
       "lat": 11.228266,
       "lng": 125.0018,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -1591,6 +1759,7 @@
       "lng": 125.002409,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1618,6 +1787,7 @@
       "lat": 11.209634,
       "lng": 125.01272,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -1633,6 +1803,7 @@
       "lat": 11.210071,
       "lng": 125.01298,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -1649,6 +1820,7 @@
       "lng": 125.006151,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1678,6 +1850,7 @@
       "lng": 125.002457,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1696,6 +1869,7 @@
       "lng": 125.000239,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1714,6 +1888,7 @@
       "lng": 125.001972,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1751,6 +1926,7 @@
       "lng": 125.007693,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1790,6 +1966,7 @@
       "lng": 125.003903,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1818,6 +1995,7 @@
       "lng": 124.997989,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1913,6 +2091,7 @@
       "lng": 125.0019,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -1968,6 +2147,7 @@
       "lat": 11.205751,
       "lng": 125.021155,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Lourdes Street",
@@ -2001,6 +2181,7 @@
       "lng": 125.004139,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2038,6 +2219,7 @@
       "lat": 11.205906,
       "lng": 125.02203,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -2062,6 +2244,7 @@
       "lng": 125.00643,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2080,6 +2263,7 @@
       "lng": 125.006414,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2098,6 +2282,7 @@
       "lng": 125.000821,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2129,6 +2314,7 @@
       "lng": 124.998917,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2146,6 +2332,7 @@
       "lat": 11.205937,
       "lng": 125.022306,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -2169,6 +2356,7 @@
       "lat": 11.210126,
       "lng": 125.012237,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -2184,6 +2372,7 @@
       "lat": 11.20886,
       "lng": 125.01188,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -2198,7 +2387,9 @@
       "kind": "school",
       "lat": 11.217538,
       "lng": 124.994532,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -2263,6 +2454,7 @@
       "lng": 125.00007,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2299,6 +2491,7 @@
       "lng": 124.999912,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2327,6 +2520,7 @@
       "lat": 11.207571,
       "lng": 125.017666,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "3rd Street",
@@ -2370,6 +2564,7 @@
       "lng": 125.005652,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2425,7 +2620,9 @@
       "kind": "hardware",
       "lat": 11.192274,
       "lng": 125.013607,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -2448,6 +2645,7 @@
       "lng": 125.004335,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2541,6 +2739,7 @@
       "lng": 125.005067,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2568,6 +2767,7 @@
       "lng": 125.0025,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2608,6 +2808,7 @@
       "lng": 125.002946,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2626,6 +2827,7 @@
       "lng": 125.002157,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2643,6 +2845,7 @@
       "lat": 11.216793,
       "lng": 125.001508,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -2657,6 +2860,7 @@
       "lng": 125.002836,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2702,6 +2906,7 @@
       "lng": 124.998541,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2720,6 +2925,7 @@
       "lng": 125.000717,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2749,6 +2955,7 @@
       "lng": 124.999199,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2815,6 +3022,7 @@
       "lng": 124.997174,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2846,6 +3054,7 @@
       "lng": 125.003088,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2883,6 +3092,7 @@
       "lng": 125.002927,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2911,6 +3121,7 @@
       "lng": 125.002079,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -2975,6 +3186,7 @@
       "lng": 125.001149,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3070,6 +3282,7 @@
       "lat": 11.205506,
       "lng": 125.020621,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -3083,6 +3296,7 @@
       "lat": 11.204809,
       "lng": 125.021681,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Manlurip Road",
@@ -3214,6 +3428,7 @@
       "lat": 11.20905,
       "lng": 125.014184,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "83-A Burayan",
@@ -3227,6 +3442,7 @@
       "lng": 125.002428,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3273,6 +3489,7 @@
       "lng": 125.004885,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3349,6 +3566,7 @@
       "lat": 11.21166,
       "lng": 125.010847,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -3365,6 +3583,7 @@
       "lng": 125.009131,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3383,6 +3602,7 @@
       "lng": 125.007717,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3400,6 +3620,7 @@
       "lat": 11.203567,
       "lng": 125.022802,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "Barangay 87",
@@ -3467,6 +3688,7 @@
       "lat": 11.210947,
       "lng": 125.01181,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -3504,6 +3726,7 @@
       "lng": 125.004383,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3522,6 +3745,7 @@
       "lng": 125.004424,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3538,7 +3762,9 @@
       "kind": "community_centre",
       "lat": 11.240308,
       "lng": 124.995768,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Barangay 43-B",
       "city": "Tacloban City"
@@ -3551,6 +3777,7 @@
       "lng": 125.000403,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3569,6 +3796,7 @@
       "lng": 125.002356,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3587,6 +3815,7 @@
       "lng": 125.004617,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3605,6 +3834,7 @@
       "lng": 125.003622,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3623,6 +3853,7 @@
       "lng": 125.006194,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3641,6 +3872,7 @@
       "lng": 125.006028,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3673,7 +3905,9 @@
       "kind": "pitch",
       "lat": 11.216088,
       "lng": 124.997447,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -3697,6 +3931,7 @@
       "lat": 11.216222,
       "lng": 125.0036,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -3759,6 +3994,7 @@
       "lat": 11.213417,
       "lng": 125.00625,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -3775,6 +4011,7 @@
       "lng": 125.002669,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3792,6 +4029,7 @@
       "lat": 11.206471,
       "lng": 125.016807,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "3rd Street",
@@ -3805,6 +4043,7 @@
       "lat": 11.210218,
       "lng": 125.015295,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -3818,6 +4057,7 @@
       "lat": 11.207511,
       "lng": 125.021399,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Real Street",
@@ -3831,6 +4071,7 @@
       "lat": 11.207608,
       "lng": 125.023373,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Real Street",
@@ -3868,7 +4109,9 @@
       "kind": "townhall",
       "lat": 11.217993,
       "lng": 124.991251,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Apitong",
       "city": "Tacloban City"
     },
@@ -3982,6 +4225,7 @@
       "lng": 125.006779,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -3999,6 +4243,7 @@
       "lat": 11.208603,
       "lng": 125.017008,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -4023,6 +4268,7 @@
       "lng": 125.001393,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4255,6 +4501,7 @@
       "lng": 125.001382,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4370,6 +4617,7 @@
       "lng": 125.004523,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4388,6 +4636,7 @@
       "lng": 125.005499,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4406,6 +4655,7 @@
       "lng": 125.001041,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4424,6 +4674,7 @@
       "lng": 125.001269,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4461,6 +4712,7 @@
       "lng": 125.001749,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4479,6 +4731,7 @@
       "lng": 124.998627,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4517,6 +4770,7 @@
       "lng": 125.003605,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4544,6 +4798,7 @@
       "lng": 124.998705,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4562,6 +4817,7 @@
       "lng": 125.003015,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4580,6 +4836,7 @@
       "lng": 125.001664,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4598,6 +4855,7 @@
       "lng": 125.004534,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4616,6 +4874,7 @@
       "lng": 125.003251,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4642,6 +4901,7 @@
       "lng": 125.00434,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4671,6 +4931,7 @@
       "lng": 125.007076,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4755,6 +5016,7 @@
       "lng": 125.003364,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4773,6 +5035,7 @@
       "lng": 125.002562,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4791,6 +5054,7 @@
       "lng": 125.000322,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4822,6 +5086,7 @@
       "lng": 125.004936,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4849,6 +5114,7 @@
       "lng": 124.999813,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4867,6 +5133,7 @@
       "lng": 125.004847,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4893,6 +5160,7 @@
       "lat": 11.20615,
       "lng": 125.019913,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -4907,6 +5175,7 @@
       "lng": 125.000239,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4925,6 +5194,7 @@
       "lng": 125.002747,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4943,6 +5213,7 @@
       "lng": 125.002699,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -4961,6 +5232,7 @@
       "lng": 125.004743,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5044,6 +5316,7 @@
       "lng": 125.002782,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5120,6 +5393,7 @@
       "lng": 124.998922,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5183,6 +5457,7 @@
       "lng": 125.006628,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5201,6 +5476,7 @@
       "lng": 125.00661,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5259,6 +5535,7 @@
       "lng": 125.000127,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5286,6 +5563,7 @@
       "lat": 11.232915,
       "lng": 125.002597,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -5319,6 +5597,7 @@
       "lng": 124.999955,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5363,6 +5642,7 @@
       "lng": 125.004137,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5381,6 +5661,7 @@
       "lng": 125.002795,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5445,6 +5726,7 @@
       "lng": 125.000561,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5463,6 +5745,7 @@
       "lng": 125.002744,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5481,6 +5764,7 @@
       "lng": 125.002525,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5499,6 +5783,7 @@
       "lng": 125.002573,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5527,6 +5812,7 @@
       "lng": 125.000695,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5553,6 +5839,7 @@
       "lat": 11.211965,
       "lng": 125.00964,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -5597,6 +5884,7 @@
       "lng": 124.999765,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5615,6 +5903,7 @@
       "lng": 125.002962,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5688,6 +5977,7 @@
       "lng": 125.003302,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5706,6 +5996,7 @@
       "lng": 124.997933,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5724,6 +6015,7 @@
       "lng": 125.00124,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5740,7 +6032,9 @@
       "kind": "bakery",
       "lat": 11.216414,
       "lng": 124.995285,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -5762,6 +6056,7 @@
       "lat": 11.227945,
       "lng": 125.00128,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -5789,6 +6084,7 @@
       "lng": 125.002543,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5806,6 +6102,7 @@
       "lat": 11.209966,
       "lng": 125.014093,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -5901,6 +6198,7 @@
       "lng": 125.002098,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5919,6 +6217,7 @@
       "lng": 125.00338,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5963,6 +6262,7 @@
       "lng": 125.000706,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -5981,6 +6281,7 @@
       "lng": 124.999783,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6245,6 +6546,7 @@
       "lat": 11.209816,
       "lng": 125.015426,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -6258,6 +6560,7 @@
       "lat": 11.210034,
       "lng": 125.01541,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -6271,6 +6574,7 @@
       "lat": 11.20976,
       "lng": 125.01471,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -6294,6 +6598,7 @@
       "lng": 125.003329,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6344,6 +6649,7 @@
       "lat": 11.213125,
       "lng": 125.006497,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -6360,6 +6666,7 @@
       "lng": 124.998984,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6429,6 +6736,7 @@
       "lng": 125.003096,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6446,6 +6754,7 @@
       "lat": 11.206974,
       "lng": 125.019321,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -6460,6 +6769,7 @@
       "lng": 124.999504,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6478,6 +6788,7 @@
       "lng": 125.003125,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6496,6 +6807,7 @@
       "lng": 125.003235,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6656,6 +6968,7 @@
       "lng": 125.002219,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6684,6 +6997,7 @@
       "lng": 125.004469,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6718,6 +7032,7 @@
       "lng": 125.003487,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6734,7 +7049,9 @@
       "kind": "cafe",
       "lat": 11.21664,
       "lng": 124.995682,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -6747,6 +7064,7 @@
       "lng": 125.003166,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6799,6 +7117,7 @@
       "lat": 11.208271,
       "lng": 125.0174,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -6869,6 +7188,7 @@
       "lng": 125.002712,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -6945,6 +7265,7 @@
       "lat": 11.206085,
       "lng": 125.024752,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose-Candahug Road",
@@ -6957,7 +7278,9 @@
       "kind": "fuel",
       "lat": 11.216859,
       "lng": 124.993773,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -6969,6 +7292,7 @@
       "lat": 11.213157,
       "lng": 125.005421,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -6985,6 +7309,7 @@
       "lng": 125.0019,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7449,6 +7774,7 @@
       "lng": 124.999518,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7475,6 +7801,7 @@
       "lat": 11.217124,
       "lng": 125.002482,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -7550,6 +7877,7 @@
       "lng": 125.005236,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7577,6 +7905,7 @@
       "lng": 125.002922,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7595,6 +7924,7 @@
       "lng": 124.999177,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7825,6 +8155,7 @@
       "lng": 125.002718,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7843,6 +8174,7 @@
       "lng": 125.005553,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7859,7 +8191,9 @@
       "kind": "funeral_directors",
       "lat": 11.216756,
       "lng": 124.994537,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -7885,6 +8219,7 @@
       "lng": 125.00076,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7903,6 +8238,7 @@
       "lng": 125.000789,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7931,6 +8267,7 @@
       "lng": 125.000768,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7949,6 +8286,7 @@
       "lng": 125.002479,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7967,6 +8305,7 @@
       "lng": 125.001344,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -7995,6 +8334,7 @@
       "lng": 125.003166,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8037,6 +8377,7 @@
       "lng": 125.001403,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8055,6 +8396,7 @@
       "lng": 125.002028,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8073,6 +8415,7 @@
       "lng": 125.001355,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8102,6 +8445,7 @@
       "lng": 125.006545,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8130,6 +8474,7 @@
       "lng": 125.004869,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8158,6 +8503,7 @@
       "lng": 124.998558,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8211,6 +8557,7 @@
       "lng": 125.00305,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8240,7 +8587,9 @@
       "kind": "residential",
       "lat": 11.216454,
       "lng": 124.997624,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -8262,6 +8611,7 @@
       "lng": 125.007181,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8280,6 +8630,7 @@
       "lng": 125.006746,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8317,6 +8668,7 @@
       "lng": 125.00143,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8361,6 +8713,7 @@
       "lng": 125.004737,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8400,6 +8753,7 @@
       "lng": 125.001841,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8418,6 +8772,7 @@
       "lng": 125.002256,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8436,6 +8791,7 @@
       "lng": 125.001953,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8454,6 +8810,7 @@
       "lng": 125.001065,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8471,6 +8828,7 @@
       "lat": 11.214604,
       "lng": 124.998389,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -8485,6 +8843,7 @@
       "lng": 125.002498,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8526,7 +8885,9 @@
       "kind": "fast_food",
       "lat": 11.216535,
       "lng": 124.995924,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -8562,6 +8923,7 @@
       "lng": 125.003949,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8589,6 +8951,7 @@
       "lat": 11.205716,
       "lng": 125.020731,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -8631,6 +8994,7 @@
       "lat": 11.227767,
       "lng": 125.001441,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -8648,6 +9012,7 @@
       "lng": 124.99988,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8705,6 +9070,7 @@
       "lng": 125.000542,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8746,6 +9112,7 @@
       "lng": 125.00415,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8763,6 +9130,7 @@
       "lat": 11.229016,
       "lng": 124.997935,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -8829,6 +9197,7 @@
       "lat": 11.21095,
       "lng": 125.012934,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -8845,6 +9214,7 @@
       "lng": 125.005196,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8863,6 +9233,7 @@
       "lng": 125.006041,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8889,7 +9260,9 @@
       "kind": "metal_construction",
       "lat": 11.219329,
       "lng": 124.994333,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -8911,6 +9284,7 @@
       "lat": 11.232944,
       "lng": 125.002573,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -8944,6 +9318,7 @@
       "lng": 125.002144,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8972,6 +9347,7 @@
       "lng": 125.001503,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -8990,6 +9366,7 @@
       "lng": 125.003222,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9007,6 +9384,7 @@
       "lat": 11.231913,
       "lng": 125.002052,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -9035,6 +9413,7 @@
       "lng": 125.003246,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9063,6 +9442,7 @@
       "lng": 124.99922,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9107,6 +9487,7 @@
       "lat": 11.212996,
       "lng": 125.011006,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -9122,6 +9503,7 @@
       "lng": 125.007564,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9150,6 +9532,7 @@
       "lng": 125.001988,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9168,6 +9551,7 @@
       "lng": 125.004719,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9186,6 +9570,7 @@
       "lng": 125.00375,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9204,6 +9589,7 @@
       "lng": 125.003737,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9286,6 +9672,7 @@
       "lng": 124.99903,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9363,7 +9750,9 @@
       "kind": "playground",
       "lat": 11.217024,
       "lng": 124.997501,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Molave Alley",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -9391,6 +9780,7 @@
       "lat": 11.210373,
       "lng": 125.012991,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -9489,6 +9879,7 @@
       "lng": 125.00768,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9507,6 +9898,7 @@
       "lng": 124.998724,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9524,6 +9916,7 @@
       "lat": 11.233841,
       "lng": 125.0025,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -9577,6 +9970,7 @@
       "lng": 125.003694,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9595,6 +9989,7 @@
       "lng": 125.003938,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9613,6 +10008,7 @@
       "lng": 125.001621,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9631,6 +10027,7 @@
       "lng": 125.000958,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9649,6 +10046,7 @@
       "lng": 125.004126,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9667,6 +10065,7 @@
       "lng": 125.005271,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9685,6 +10084,7 @@
       "lng": 125.002232,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9702,6 +10102,7 @@
       "lat": 11.205906,
       "lng": 125.022107,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -9748,6 +10149,7 @@
       "lng": 125.001792,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9778,6 +10180,7 @@
       "lat": 11.209884,
       "lng": 125.014468,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -9801,6 +10204,7 @@
       "lng": 125.009203,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9819,6 +10223,7 @@
       "lng": 125.005116,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9847,6 +10252,7 @@
       "lng": 125.001578,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9865,6 +10271,7 @@
       "lng": 125.00223,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9900,6 +10307,7 @@
       "lng": 125.002216,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9918,6 +10326,7 @@
       "lng": 124.998759,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9959,6 +10368,7 @@
       "lng": 125.001057,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9977,6 +10387,7 @@
       "lng": 125.001251,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -9995,6 +10406,7 @@
       "lng": 125.001838,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10104,6 +10516,7 @@
       "lng": 125.004788,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10122,6 +10535,7 @@
       "lng": 125.003115,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10167,6 +10581,7 @@
       "lng": 125.000427,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10185,6 +10600,7 @@
       "lng": 125.000419,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10219,6 +10635,7 @@
       "lng": 125.001875,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10290,6 +10707,7 @@
       "lng": 125.001344,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10372,6 +10790,7 @@
       "lng": 125.003474,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10390,6 +10809,7 @@
       "lng": 125.00165,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10440,6 +10860,7 @@
       "lat": 11.209531,
       "lng": 125.014501,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -10478,6 +10899,7 @@
       "lng": 124.998566,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10526,6 +10948,7 @@
       "lng": 125.000491,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10544,6 +10967,7 @@
       "lng": 125.001006,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10573,6 +10997,7 @@
       "lng": 125.003302,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10590,6 +11015,7 @@
       "lat": 11.205819,
       "lng": 125.021531,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Nueva Street",
@@ -10664,6 +11090,7 @@
       "lng": 125.002189,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10682,6 +11109,7 @@
       "lng": 124.999279,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10699,6 +11127,7 @@
       "lat": 11.214738,
       "lng": 125.008307,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -10729,6 +11158,7 @@
       "lng": 125.001776,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10770,6 +11200,7 @@
       "lng": 125.004936,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10814,6 +11245,7 @@
       "lng": 125.002364,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10852,6 +11284,7 @@
       "lng": 125.001248,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10908,6 +11341,7 @@
       "lng": 125.003345,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10935,6 +11369,7 @@
       "lng": 125.004426,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -10953,6 +11388,7 @@
       "lng": 125.003485,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11081,6 +11517,7 @@
       "lng": 125.004762,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11110,7 +11547,9 @@
       "kind": "school",
       "lat": 11.221,
       "lng": 124.99168,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "South Lane",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -11123,6 +11562,7 @@
       "lng": 125.002533,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11201,6 +11641,7 @@
       "lat": 11.210955,
       "lng": 125.007648,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -11216,6 +11657,7 @@
       "lng": 125.0001,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11244,6 +11686,7 @@
       "lng": 124.999153,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11262,6 +11705,7 @@
       "lng": 125.000682,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11290,6 +11734,7 @@
       "lat": 11.203298,
       "lng": 125.01979,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "Barangay 84",
@@ -11330,6 +11775,7 @@
       "lng": 125.000577,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11362,6 +11808,7 @@
       "lng": 124.998622,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11380,6 +11827,7 @@
       "lng": 125.002908,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11398,6 +11846,7 @@
       "lng": 124.998512,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11443,6 +11892,7 @@
       "lat": 11.232386,
       "lng": 125.001875,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -11474,6 +11924,7 @@
       "lng": 125.003166,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11520,6 +11971,7 @@
       "lng": 125.001272,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11538,6 +11990,7 @@
       "lng": 125.001245,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11556,6 +12009,7 @@
       "lng": 125.001114,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11597,6 +12051,7 @@
       "lng": 125.002095,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11615,6 +12070,7 @@
       "lng": 125.001167,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11633,6 +12089,7 @@
       "lng": 125.003992,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11651,6 +12108,7 @@
       "lng": 125.001798,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11702,6 +12160,7 @@
       "lng": 125.000309,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11788,7 +12247,9 @@
       "kind": "university",
       "lat": 11.239147,
       "lng": 124.9972,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 43-B",
       "city": "Tacloban City"
     },
@@ -11867,6 +12328,7 @@
       "lng": 125.003284,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11924,6 +12386,7 @@
       "lng": 124.999075,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11942,6 +12405,7 @@
       "lng": 125.002492,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -11960,6 +12424,7 @@
       "lng": 125.001961,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12020,6 +12485,7 @@
       "lat": 11.23352,
       "lng": 125.000293,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -12037,6 +12503,7 @@
       "lng": 125.003783,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12055,6 +12522,7 @@
       "lng": 125.002047,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12087,6 +12555,7 @@
       "lng": 124.99925,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12105,6 +12574,7 @@
       "lng": 125.002302,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12123,6 +12593,7 @@
       "lng": 125.00146,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12150,6 +12621,7 @@
       "lat": 11.229813,
       "lng": 125.000534,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -12167,6 +12639,7 @@
       "lng": 125.002291,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12183,7 +12656,9 @@
       "kind": "boutique",
       "lat": 11.215785,
       "lng": 124.996294,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -12207,6 +12682,7 @@
       "lng": 125.001959,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12225,6 +12701,7 @@
       "lng": 124.998145,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12243,6 +12720,7 @@
       "lng": 125.002187,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12261,6 +12739,7 @@
       "lng": 125.000851,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12279,6 +12758,7 @@
       "lng": 125.002125,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12297,6 +12777,7 @@
       "lng": 125.003284,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12313,7 +12794,9 @@
       "kind": "bakery",
       "lat": 11.21874,
       "lng": 124.993464,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -12324,7 +12807,9 @@
       "kind": "bakery",
       "lat": 11.22226,
       "lng": 124.991847,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Apitong Road",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -12335,7 +12820,9 @@
       "kind": "bakery",
       "lat": 11.218619,
       "lng": 124.993604,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -12360,7 +12847,9 @@
       "kind": "bakery",
       "lat": 11.218708,
       "lng": 124.993469,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -12373,6 +12862,7 @@
       "lng": 124.999909,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12421,6 +12911,7 @@
       "lng": 125.00077,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12496,6 +12987,7 @@
       "lng": 125.001344,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12562,6 +13054,7 @@
       "lng": 125.000108,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12590,6 +13083,7 @@
       "lng": 125.003217,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12647,6 +13141,7 @@
       "lng": 124.998767,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12665,6 +13160,7 @@
       "lng": 125.005612,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12703,6 +13199,7 @@
       "lng": 124.999676,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12756,6 +13253,7 @@
       "lng": 125.002975,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12774,6 +13272,7 @@
       "lng": 125.001578,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12792,6 +13291,7 @@
       "lng": 124.999451,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12810,6 +13310,7 @@
       "lng": 124.997667,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12826,7 +13327,9 @@
       "kind": "pitch",
       "lat": 11.238495,
       "lng": 124.997764,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Athletic Road",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -12839,6 +13342,7 @@
       "lng": 125.00139,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12895,6 +13399,7 @@
       "lng": 125.002581,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12913,6 +13418,7 @@
       "lng": 125.003686,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12931,6 +13437,7 @@
       "lng": 125.001068,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12949,6 +13456,7 @@
       "lng": 125.002994,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -12987,6 +13495,7 @@
       "lng": 125.000985,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13046,6 +13555,7 @@
       "lng": 125.000784,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13076,6 +13586,7 @@
       "lng": 124.99985,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13094,6 +13605,7 @@
       "lng": 125.001782,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13145,6 +13657,7 @@
       "lng": 125.001293,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13162,6 +13675,7 @@
       "lat": 11.227511,
       "lng": 125.00147,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -13177,7 +13691,9 @@
       "kind": "retail",
       "lat": 11.216672,
       "lng": 124.995529,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -13227,6 +13743,7 @@
       "lng": 124.998088,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13289,6 +13806,7 @@
       "lng": 125.001811,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13306,6 +13824,7 @@
       "lat": 11.206214,
       "lng": 125.019498,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -13320,6 +13839,7 @@
       "lng": 124.997404,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13360,7 +13880,9 @@
       "kind": "laundry",
       "lat": 11.222118,
       "lng": 124.991788,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Apitong Road",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -13373,6 +13895,7 @@
       "lng": 125.002983,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13402,6 +13925,7 @@
       "lng": 125.004327,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13457,6 +13981,7 @@
       "lng": 125.000325,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13497,6 +14022,7 @@
       "lat": 11.21332,
       "lng": 125.00467,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -13520,6 +14046,7 @@
       "lng": 125.001149,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13537,6 +14064,7 @@
       "lat": 11.211912,
       "lng": 125.011711,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -13553,6 +14081,7 @@
       "lng": 125.000905,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13581,7 +14110,9 @@
       "kind": "car",
       "lat": 11.220632,
       "lng": 124.992734,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -13624,6 +14155,7 @@
       "lng": 125.000918,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13642,6 +14174,7 @@
       "lng": 125.001374,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13660,6 +14193,7 @@
       "lng": 125.004407,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13677,6 +14211,7 @@
       "lat": 11.232852,
       "lng": 125.002543,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -13708,6 +14243,7 @@
       "lng": 124.99694,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13726,6 +14262,7 @@
       "lng": 124.997557,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13744,6 +14281,7 @@
       "lng": 125.001776,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13794,6 +14332,7 @@
       "lng": 125.004214,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13811,6 +14350,7 @@
       "lat": 11.213783,
       "lng": 125.001202,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -13836,6 +14376,7 @@
       "lng": 125.003056,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13871,6 +14412,7 @@
       "lat": 11.235288,
       "lng": 125.002932,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -13887,6 +14429,7 @@
       "lat": 11.235257,
       "lng": 125.003321,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -13904,6 +14447,7 @@
       "lng": 125.000829,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13922,6 +14466,7 @@
       "lng": 125.002685,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13940,6 +14485,7 @@
       "lng": 124.998469,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13958,6 +14504,7 @@
       "lng": 124.99889,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -13976,6 +14523,7 @@
       "lng": 125.002675,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14061,6 +14609,7 @@
       "lng": 125.007007,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14125,6 +14674,7 @@
       "lng": 125.003986,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14142,6 +14692,7 @@
       "lat": 11.232368,
       "lng": 125.001916,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -14159,6 +14710,7 @@
       "lng": 125.002353,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14177,6 +14729,7 @@
       "lng": 125.000819,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14205,6 +14758,7 @@
       "lng": 125.004622,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14223,6 +14777,7 @@
       "lng": 125.001111,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14241,6 +14796,7 @@
       "lng": 125.001693,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14259,6 +14815,7 @@
       "lng": 125.003313,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14291,6 +14848,7 @@
       "lng": 124.999665,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14322,6 +14880,7 @@
       "lng": 125.004456,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14395,6 +14954,7 @@
       "lng": 125.000727,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14473,6 +15033,7 @@
       "lng": 125.001183,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14501,6 +15062,7 @@
       "lng": 125.001717,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14519,6 +15081,7 @@
       "lng": 125.001296,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14537,6 +15100,7 @@
       "lng": 125.000776,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14589,6 +15153,7 @@
       "lng": 124.999156,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14631,6 +15196,7 @@
       "lng": 124.999478,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14649,6 +15215,7 @@
       "lng": 125.00172,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14719,6 +15286,7 @@
       "lng": 125.000414,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14751,6 +15319,7 @@
       "lng": 125.001039,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14783,6 +15352,7 @@
       "lng": 125.003428,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14815,6 +15385,7 @@
       "lng": 125.000934,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14849,6 +15420,7 @@
       "lng": 125.000212,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14867,6 +15439,7 @@
       "lng": 125.00441,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14892,7 +15465,9 @@
       "kind": "place_of_worship",
       "lat": 11.211302,
       "lng": 125.005124,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
     },
@@ -14904,6 +15479,7 @@
       "lng": 125.002747,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14922,6 +15498,7 @@
       "lng": 125.004947,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -14984,6 +15561,7 @@
       "lng": 125.004552,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15022,6 +15600,7 @@
       "lng": 125.005239,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15054,6 +15633,7 @@
       "lng": 125.000993,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15105,6 +15685,7 @@
       "lng": 125.006127,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15137,6 +15718,7 @@
       "lng": 125.001224,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15216,6 +15798,7 @@
       "lng": 125.000752,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15247,6 +15830,7 @@
       "lng": 125.001731,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15265,6 +15849,7 @@
       "lng": 125.003447,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15297,6 +15882,7 @@
       "lng": 125.001237,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15325,6 +15911,7 @@
       "lng": 125.004045,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15353,6 +15940,7 @@
       "lng": 125.003509,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15423,6 +16011,7 @@
       "lng": 125.000494,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15441,6 +16030,7 @@
       "lng": 125.0026,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15497,6 +16087,7 @@
       "lng": 125.00228,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15560,6 +16151,7 @@
       "lat": 11.232826,
       "lng": 125.002538,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -15586,6 +16178,7 @@
       "lng": 125.005172,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15604,6 +16197,7 @@
       "lng": 125.005073,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15633,6 +16227,7 @@
       "lng": 125.00209,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15712,6 +16307,7 @@
       "lng": 125.001752,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15730,6 +16326,7 @@
       "lng": 125.000078,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15748,6 +16345,7 @@
       "lng": 124.99992,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15787,6 +16385,7 @@
       "lng": 124.998686,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15866,6 +16465,7 @@
       "lng": 125.001248,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -15926,7 +16526,9 @@
       "kind": "college",
       "lat": 11.23055,
       "lng": 124.997155,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -15937,6 +16539,7 @@
       "lat": 11.209837,
       "lng": 125.013575,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -15950,6 +16553,7 @@
       "lat": 11.21015,
       "lng": 125.014769,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -15984,6 +16588,7 @@
       "lng": 125.0036,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16002,6 +16607,7 @@
       "lng": 124.998896,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16020,6 +16626,7 @@
       "lng": 125.002846,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16050,6 +16657,7 @@
       "lat": 11.235367,
       "lng": 124.999998,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -16065,7 +16673,9 @@
       "kind": "hotel",
       "lat": 11.19941,
       "lng": 125.018857,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -16106,6 +16716,7 @@
       "lng": 125.002922,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16124,6 +16735,7 @@
       "lng": 125.001039,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16142,6 +16754,7 @@
       "lng": 125.001827,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16160,6 +16773,7 @@
       "lng": 125.00275,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16190,6 +16804,7 @@
       "lng": 125.001782,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16289,7 +16904,9 @@
       "kind": "hardware",
       "lat": 11.216732,
       "lng": 124.995328,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Picas Road",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -16328,6 +16945,7 @@
       "lng": 125.003882,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16379,6 +16997,7 @@
       "lng": 125.001205,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16424,6 +17043,7 @@
       "lng": 125.001637,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16442,6 +17062,7 @@
       "lng": 125.001114,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16527,6 +17148,7 @@
       "lng": 125.000092,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16545,6 +17167,7 @@
       "lng": 125.004837,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16572,6 +17195,7 @@
       "lng": 125.003766,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16590,6 +17214,7 @@
       "lng": 124.999429,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16608,6 +17233,7 @@
       "lng": 125.000615,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16634,6 +17260,7 @@
       "lng": 125.006379,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16652,6 +17279,7 @@
       "lng": 125.004391,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16680,6 +17308,7 @@
       "lng": 125.001516,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16698,6 +17327,7 @@
       "lng": 125.000953,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16716,6 +17346,7 @@
       "lng": 124.998539,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16734,6 +17365,7 @@
       "lng": 124.997037,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16752,6 +17384,7 @@
       "lng": 125.004027,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16768,7 +17401,9 @@
       "kind": "car_repair",
       "lat": 11.217317,
       "lng": 124.993864,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -16791,6 +17426,7 @@
       "lng": 125.004161,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16830,6 +17466,7 @@
       "lng": 125.001301,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16847,6 +17484,7 @@
       "lat": 11.209997,
       "lng": 125.009088,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -16863,6 +17501,7 @@
       "lng": 125.002307,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16902,6 +17541,7 @@
       "lng": 125.001122,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16920,6 +17560,7 @@
       "lng": 125.003715,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16973,6 +17614,7 @@
       "lng": 125.002361,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -16991,6 +17633,7 @@
       "lng": 125.001535,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17009,6 +17652,7 @@
       "lng": 125.007849,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17027,6 +17671,7 @@
       "lng": 125.001044,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17045,6 +17690,7 @@
       "lng": 125.007878,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17086,6 +17732,7 @@
       "lng": 124.999065,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17103,6 +17750,7 @@
       "lat": 11.234551,
       "lng": 125.002535,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -17139,6 +17787,7 @@
       "lng": 125.002372,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17157,6 +17806,7 @@
       "lng": 125.002393,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17185,6 +17835,7 @@
       "lng": 125.002452,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17203,6 +17854,7 @@
       "lng": 125.000671,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17234,6 +17886,7 @@
       "lng": 125.004319,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17289,6 +17942,7 @@
       "lng": 125.003638,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17318,6 +17972,7 @@
       "lng": 125.005212,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17336,6 +17991,7 @@
       "lng": 125.002696,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17374,6 +18030,7 @@
       "lng": 125.002168,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17404,6 +18061,7 @@
       "lng": 125.006186,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17432,6 +18090,7 @@
       "lng": 125.005824,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17450,6 +18109,7 @@
       "lng": 125.004772,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17468,6 +18128,7 @@
       "lng": 125.002136,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17527,6 +18188,7 @@
       "lng": 125.002339,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17544,6 +18206,7 @@
       "lat": 11.205948,
       "lng": 125.019836,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -17558,6 +18221,7 @@
       "lng": 125.00499,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17574,7 +18238,9 @@
       "kind": "bar",
       "lat": 11.222481,
       "lng": 124.99201,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -17596,6 +18262,7 @@
       "lng": 125.001334,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17614,6 +18281,7 @@
       "lng": 125.001704,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17631,6 +18299,7 @@
       "lat": 11.212604,
       "lng": 125.000481,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -17655,6 +18324,7 @@
       "lng": 125.001669,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17673,6 +18343,7 @@
       "lng": 125.004877,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17691,6 +18362,7 @@
       "lng": 125.000207,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17709,6 +18381,7 @@
       "lng": 125.000851,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17741,6 +18414,7 @@
       "lng": 125.000508,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17758,6 +18432,7 @@
       "lat": 11.211847,
       "lng": 125.009034,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -17798,6 +18473,7 @@
       "lat": 11.232326,
       "lng": 125.002213,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -17815,6 +18491,7 @@
       "lng": 125.002592,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17833,6 +18510,7 @@
       "lng": 125.000145,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17870,6 +18548,7 @@
       "lng": 125.005333,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17888,6 +18567,7 @@
       "lng": 125.006148,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17916,6 +18596,7 @@
       "lng": 125.003482,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17934,6 +18615,7 @@
       "lng": 125.006328,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -17965,6 +18647,7 @@
       "lng": 125.000626,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18001,6 +18684,7 @@
       "lng": 125.001251,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18032,6 +18716,7 @@
       "lng": 125.000585,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18048,7 +18733,9 @@
       "kind": "bakery",
       "lat": 11.199678,
       "lng": 125.019144,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -18083,6 +18770,7 @@
       "lng": 124.998665,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18100,6 +18788,7 @@
       "lat": 11.210144,
       "lng": 125.014455,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -18130,6 +18819,7 @@
       "lat": 11.207713,
       "lng": 125.017652,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "3rd Street",
@@ -18144,6 +18834,7 @@
       "lng": 125.004214,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18162,6 +18853,7 @@
       "lng": 125.004745,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18179,6 +18871,7 @@
       "lat": 11.211189,
       "lng": 125.012221,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -18195,6 +18888,7 @@
       "lng": 124.998533,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18213,6 +18907,7 @@
       "lng": 125.002256,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18230,6 +18925,7 @@
       "lat": 11.216333,
       "lng": 125.000376,
       "lptrp_nos": [
+        3,
         12
       ],
       "barangay": "Barangay 62-A",
@@ -18242,6 +18938,7 @@
       "lat": 11.214904,
       "lng": 125.002219,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -18266,6 +18963,7 @@
       "lng": 125.002726,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18284,6 +18982,7 @@
       "lng": 125.001701,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18311,6 +19010,7 @@
       "lng": 125.002707,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18329,6 +19029,7 @@
       "lng": 125.001717,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18357,6 +19058,7 @@
       "lng": 124.999051,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18405,6 +19107,7 @@
       "lng": 125.006226,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18423,6 +19126,7 @@
       "lng": 125.004327,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18441,6 +19145,7 @@
       "lng": 125.000746,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18458,6 +19163,7 @@
       "lat": 11.232557,
       "lng": 125.001916,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -18501,7 +19207,9 @@
       "kind": "restaurant",
       "lat": 11.216875,
       "lng": 124.994424,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -18524,6 +19232,7 @@
       "lng": 124.998625,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18579,6 +19288,7 @@
       "lng": 125.002259,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18620,6 +19330,7 @@
       "lat": 11.232952,
       "lng": 125.00261,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -18661,6 +19372,7 @@
       "lng": 125.006438,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18693,6 +19405,7 @@
       "lng": 124.998641,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18798,6 +19511,7 @@
       "lng": 125.001535,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18816,6 +19530,7 @@
       "lng": 125.002892,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18834,6 +19549,7 @@
       "lng": 125.001009,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18852,6 +19568,7 @@
       "lng": 125.002267,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18880,6 +19597,7 @@
       "lng": 125.003219,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18921,6 +19639,7 @@
       "lng": 125.002838,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18939,6 +19658,7 @@
       "lng": 125.002825,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -18969,6 +19689,7 @@
       "lat": 11.208908,
       "lng": 125.009262,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -18999,6 +19720,7 @@
       "lng": 125.003997,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19017,6 +19739,7 @@
       "lng": 125.000435,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19053,6 +19776,7 @@
       "lat": 11.233441,
       "lng": 125.000411,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -19070,6 +19794,7 @@
       "lng": 125.001028,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19088,6 +19813,7 @@
       "lng": 125.007409,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19106,6 +19832,7 @@
       "lng": 125.007377,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19144,6 +19871,7 @@
       "lng": 125.000813,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19162,6 +19890,7 @@
       "lng": 125.00194,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19209,6 +19938,7 @@
       "lng": 125.004295,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19260,6 +19990,7 @@
       "lng": 125.000486,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19317,6 +20048,7 @@
       "lng": 124.999386,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19335,6 +20067,7 @@
       "lng": 125.003238,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19353,6 +20086,7 @@
       "lng": 124.998582,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19370,6 +20104,7 @@
       "lat": 11.205953,
       "lng": 125.022378,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -19430,6 +20165,7 @@
       "lng": 125.004668,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19457,6 +20193,7 @@
       "lng": 125.00478,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19525,6 +20262,7 @@
       "lng": 125.002503,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19542,6 +20280,7 @@
       "lat": 11.210029,
       "lng": 125.014817,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -19556,6 +20295,7 @@
       "lng": 125.002514,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19574,6 +20314,7 @@
       "lng": 125.003981,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19619,6 +20360,7 @@
       "lng": 124.998987,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19637,6 +20379,7 @@
       "lng": 125.000827,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19664,6 +20407,7 @@
       "lng": 125.002052,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19731,6 +20475,7 @@
       "lng": 125.001932,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19774,6 +20519,7 @@
       "lng": 125.003211,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19831,6 +20577,7 @@
       "lng": 125.000647,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19849,6 +20596,7 @@
       "lng": 125.0025,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19921,6 +20669,7 @@
       "lng": 125.002149,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19938,6 +20687,7 @@
       "lat": 11.237069,
       "lng": 124.999628,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -19955,6 +20705,7 @@
       "lng": 125.001784,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19973,6 +20724,7 @@
       "lng": 125.001674,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -19990,6 +20742,7 @@
       "lat": 11.235575,
       "lng": 125.00014,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -20005,7 +20758,9 @@
       "kind": "car_repair",
       "lat": 11.225249,
       "lng": 124.991289,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -20018,6 +20773,7 @@
       "lng": 125.002321,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20036,6 +20792,7 @@
       "lng": 125.002165,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20140,6 +20897,7 @@
       "lng": 124.999579,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20158,6 +20916,7 @@
       "lng": 124.998987,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20176,6 +20935,7 @@
       "lng": 125.005521,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20212,6 +20972,7 @@
       "lng": 125.003423,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20230,6 +20991,7 @@
       "lng": 125.001658,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20248,6 +21010,7 @@
       "lng": 125.000373,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20266,6 +21029,7 @@
       "lng": 125.001776,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20283,6 +21047,7 @@
       "lat": 11.225822,
       "lng": 124.998898,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -20300,6 +21065,7 @@
       "lng": 124.99977,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20374,6 +21140,7 @@
       "lng": 125.000837,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20392,6 +21159,7 @@
       "lng": 125.001374,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20410,6 +21178,7 @@
       "lng": 125.000711,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20435,6 +21204,7 @@
       "lat": 11.205201,
       "lng": 125.021257,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Manlurip Road",
@@ -20468,7 +21238,9 @@
       "kind": "residential",
       "lat": 11.218064,
       "lng": 124.99083,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Apitong",
       "city": "Tacloban City"
     },
@@ -20498,6 +21270,7 @@
       "lng": 124.998692,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20516,6 +21289,7 @@
       "lng": 125.000113,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20543,6 +21317,7 @@
       "lat": 11.233512,
       "lng": 125.000558,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -20584,6 +21359,7 @@
       "lng": 125.007902,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20635,6 +21411,7 @@
       "lng": 125.006945,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20663,6 +21440,7 @@
       "lng": 125.006701,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20722,6 +21500,7 @@
       "lng": 124.998716,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20739,6 +21518,7 @@
       "lat": 11.212915,
       "lng": 125.002428,
       "lptrp_nos": [
+        3,
         12
       ],
       "barangay": "96 Calanipawan",
@@ -20771,6 +21551,7 @@
       "lng": 125.000545,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20802,6 +21583,7 @@
       "lng": 125.001975,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20820,6 +21602,7 @@
       "lng": 125.001347,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20868,6 +21651,7 @@
       "lng": 124.999378,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20886,6 +21670,7 @@
       "lng": 124.999976,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20914,6 +21699,7 @@
       "lng": 124.998834,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20942,6 +21728,7 @@
       "lng": 125.003493,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -20989,7 +21776,9 @@
       "kind": "hotel",
       "lat": 11.191064,
       "lng": 125.01449,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 87",
       "city": "Tacloban City"
     },
@@ -21033,7 +21822,9 @@
       "kind": "library",
       "lat": 11.238621,
       "lng": 124.997045,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -21130,6 +21921,7 @@
       "lng": 125.006754,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21158,6 +21950,7 @@
       "lng": 125.00039,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21176,6 +21969,7 @@
       "lng": 125.00548,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21194,6 +21988,7 @@
       "lng": 125.002315,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21212,6 +22007,7 @@
       "lng": 125.006137,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21263,6 +22059,7 @@
       "lng": 125.001342,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21332,6 +22129,7 @@
       "lng": 125.000977,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21364,6 +22162,7 @@
       "lng": 125.002696,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21405,6 +22204,7 @@
       "lng": 125.002283,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21422,6 +22222,7 @@
       "lat": 11.205901,
       "lng": 125.022067,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -21448,6 +22249,7 @@
       "lat": 11.204814,
       "lng": 125.021764,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Manlurip Road",
@@ -21460,7 +22262,9 @@
       "kind": "school",
       "lat": 11.19691,
       "lng": 125.01607,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -21482,6 +22286,7 @@
       "lng": 125.000301,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21589,6 +22394,7 @@
       "lng": 124.999909,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21606,6 +22412,7 @@
       "lat": 11.205595,
       "lng": 125.014798,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "83-B Cogon",
@@ -21618,6 +22425,7 @@
       "lat": 11.213338,
       "lng": 125.009243,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -21657,6 +22465,7 @@
       "lng": 125.002846,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21701,6 +22510,7 @@
       "lng": 125.001875,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21728,6 +22538,7 @@
       "lng": 125.003367,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21745,6 +22556,7 @@
       "lat": 11.232902,
       "lng": 125.002557,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -21790,6 +22602,7 @@
       "lng": 125.004252,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21808,6 +22621,7 @@
       "lng": 125.002994,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21826,6 +22640,7 @@
       "lng": 125.003045,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21844,6 +22659,7 @@
       "lng": 125.000744,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21876,6 +22692,7 @@
       "lng": 125.00286,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21903,6 +22720,7 @@
       "lng": 125.002428,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -21929,7 +22747,9 @@
       "kind": "fast_food",
       "lat": 11.215862,
       "lng": 124.996246,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -21955,6 +22775,7 @@
       "lat": 11.211268,
       "lng": 125.009321,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -21982,6 +22803,7 @@
       "lng": 125.002114,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22014,6 +22836,7 @@
       "lng": 125.000255,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22042,6 +22865,7 @@
       "lng": 125.00393,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22060,6 +22884,7 @@
       "lng": 125.00526,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22078,6 +22903,7 @@
       "lng": 124.998155,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22106,6 +22932,7 @@
       "lng": 125.003037,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22134,6 +22961,7 @@
       "lng": 124.998944,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22165,6 +22993,7 @@
       "lat": 11.211002,
       "lng": 125.01265,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -22204,6 +23033,7 @@
       "lng": 125.000985,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22273,6 +23103,7 @@
       "lng": 124.997957,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22291,6 +23122,7 @@
       "lng": 125.000746,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22367,6 +23199,7 @@
       "lng": 124.999687,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22385,6 +23218,7 @@
       "lng": 125.004271,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22431,6 +23265,7 @@
       "lng": 125.002643,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22449,6 +23284,7 @@
       "lng": 125.000644,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22466,6 +23302,7 @@
       "lat": 11.232494,
       "lng": 125.003031,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -22497,6 +23334,7 @@
       "lng": 125.001387,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22515,6 +23353,7 @@
       "lng": 124.999325,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22533,6 +23372,7 @@
       "lng": 125.00146,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22561,6 +23401,7 @@
       "lng": 125.001162,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22607,6 +23448,7 @@
       "lng": 125.003294,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22639,6 +23481,7 @@
       "lng": 125.00253,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22698,6 +23541,7 @@
       "lng": 125.003471,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22716,6 +23560,7 @@
       "lng": 125.001564,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22734,6 +23579,7 @@
       "lng": 125.001626,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22762,6 +23608,7 @@
       "lng": 125.002476,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22801,7 +23648,9 @@
       "kind": "residential",
       "lat": 11.229887,
       "lng": 124.995419,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -22813,6 +23662,7 @@
       "lng": 125.005386,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22861,6 +23711,7 @@
       "lng": 125.006234,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22879,6 +23730,7 @@
       "lng": 125.001446,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22897,6 +23749,7 @@
       "lng": 125.001438,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22925,6 +23778,7 @@
       "lng": 125.001251,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22972,6 +23826,7 @@
       "lng": 125.001157,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -22990,6 +23845,7 @@
       "lng": 125.003109,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23007,6 +23863,7 @@
       "lat": 11.214212,
       "lng": 125.002141,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -23021,6 +23878,7 @@
       "lng": 125.001436,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23038,6 +23896,7 @@
       "lat": 11.209939,
       "lng": 125.0139,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -23060,6 +23919,7 @@
       "lng": 125.004284,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23141,6 +24001,7 @@
       "lng": 124.999622,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23222,6 +24083,7 @@
       "lng": 125.000199,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23259,6 +24121,7 @@
       "lng": 125.000827,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23306,6 +24169,7 @@
       "lng": 125.00437,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23357,6 +24221,7 @@
       "lng": 125.001076,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23430,6 +24295,7 @@
       "lng": 125.004094,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23456,7 +24322,9 @@
       "kind": "bakery",
       "lat": 11.224965,
       "lng": 124.994682,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -23482,6 +24350,7 @@
       "lng": 125.002152,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23498,7 +24367,9 @@
       "kind": "doityourself",
       "lat": 11.215798,
       "lng": 124.996428,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -23511,6 +24382,7 @@
       "lng": 125.001191,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23547,7 +24419,9 @@
       "kind": "community_centre",
       "lat": 11.229795,
       "lng": 124.996954,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -23577,6 +24451,7 @@
       "lat": 11.208953,
       "lng": 125.009227,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -23593,6 +24468,7 @@
       "lng": 124.997967,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23637,6 +24513,7 @@
       "lng": 125.002956,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23711,6 +24588,7 @@
       "lng": 125.002189,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23729,6 +24607,7 @@
       "lng": 125.006089,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23757,6 +24636,7 @@
       "lng": 125.001473,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23799,6 +24679,7 @@
       "lat": 11.213223,
       "lng": 125.009439,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -23851,6 +24732,7 @@
       "lat": 11.216922,
       "lng": 125.002522,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -23917,7 +24799,9 @@
       "kind": "variety_store",
       "lat": 11.197884,
       "lng": 125.013468,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 84",
       "city": "Tacloban City"
     },
@@ -23938,6 +24822,7 @@
       "lng": 125.008216,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -23956,6 +24841,7 @@
       "lng": 125.00227,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24011,7 +24897,9 @@
       "kind": "place_of_worship",
       "lat": 11.201583,
       "lng": 125.024631,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "San Jose-Candahug Road",
       "barangay": "Barangay 89",
       "city": "Tacloban City"
@@ -24024,6 +24912,7 @@
       "lng": 125.002052,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24061,6 +24950,7 @@
       "lng": 125.003158,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24099,6 +24989,7 @@
       "lng": 125.004351,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24116,6 +25007,7 @@
       "lat": 11.205532,
       "lng": 125.021032,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -24128,7 +25020,9 @@
       "kind": "car_repair",
       "lat": 11.218106,
       "lng": 124.994293,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -24155,6 +25049,7 @@
       "lng": 125.00423,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24235,7 +25130,9 @@
       "kind": "fuel",
       "lat": 11.225128,
       "lng": 124.994794,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -24248,6 +25145,7 @@
       "lng": 125.000829,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24266,6 +25164,7 @@
       "lng": 125.000631,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24284,6 +25183,7 @@
       "lng": 125.000365,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24302,6 +25202,7 @@
       "lng": 124.998016,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24319,6 +25220,7 @@
       "lat": 11.206514,
       "lng": 125.01548,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "83-B Cogon",
@@ -24354,6 +25256,7 @@
       "lng": 125.00349,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24411,6 +25314,7 @@
       "lng": 125.003737,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24429,6 +25333,7 @@
       "lng": 125.00017,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24465,6 +25370,7 @@
       "lat": 11.209984,
       "lng": 125.01493,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -24489,6 +25395,7 @@
       "lng": 125.002122,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24507,6 +25414,7 @@
       "lng": 125.003085,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24535,6 +25443,7 @@
       "lng": 125.003954,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24553,6 +25462,7 @@
       "lng": 125.004633,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24599,6 +25509,7 @@
       "lng": 125.002514,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24617,6 +25528,7 @@
       "lng": 125.003399,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24635,6 +25547,7 @@
       "lng": 124.99977,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24653,6 +25566,7 @@
       "lng": 125.002474,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24765,6 +25679,7 @@
       "lng": 124.999987,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24783,6 +25698,7 @@
       "lng": 125.000097,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24855,6 +25771,7 @@
       "lng": 125.000585,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24887,6 +25804,7 @@
       "lng": 125.001355,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -24993,6 +25911,7 @@
       "lat": 11.209342,
       "lng": 125.009952,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -25131,6 +26050,7 @@
       "lat": 11.214899,
       "lng": 125.008219,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -25147,6 +26067,7 @@
       "lng": 125.001159,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25201,6 +26122,7 @@
       "lng": 125.001765,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25260,7 +26182,9 @@
       "kind": "doityourself",
       "lat": 11.224894,
       "lng": 124.990996,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -25273,6 +26197,7 @@
       "lng": 125.002935,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25352,6 +26277,7 @@
       "lng": 125.003994,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25370,6 +26296,7 @@
       "lng": 125.003133,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25388,6 +26315,7 @@
       "lng": 125.000618,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25406,6 +26334,7 @@
       "lng": 125.002216,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25424,6 +26353,7 @@
       "lng": 124.998651,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25452,6 +26382,7 @@
       "lng": 125.002546,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25490,6 +26421,7 @@
       "lng": 124.999979,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25508,6 +26440,7 @@
       "lng": 124.998917,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25525,6 +26458,7 @@
       "lat": 11.206053,
       "lng": 125.022593,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Pedro Street",
@@ -25538,6 +26472,7 @@
       "lat": 11.205787,
       "lng": 125.0213,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -25570,7 +26505,9 @@
       "kind": "hotel",
       "lat": 11.215004,
       "lng": 124.993507,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -25782,6 +26719,7 @@
       "lng": 125.004697,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25799,6 +26737,7 @@
       "lat": 11.213673,
       "lng": 125.001127,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -25813,6 +26752,7 @@
       "lng": 125.003117,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25844,6 +26784,7 @@
       "lng": 125.004684,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25872,6 +26813,7 @@
       "lng": 125.000816,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25888,7 +26830,9 @@
       "kind": "art",
       "lat": 11.215827,
       "lng": 124.996326,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -25915,6 +26859,7 @@
       "lng": 125.001208,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25933,6 +26878,7 @@
       "lng": 124.999636,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25950,6 +26896,7 @@
       "lat": 11.21016,
       "lng": 125.016759,
       "lptrp_nos": [
+        3,
         10
       ],
       "barangay": "83 Paraiso",
@@ -25963,6 +26910,7 @@
       "lng": 125.000239,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -25981,6 +26929,7 @@
       "lng": 125.003705,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26020,6 +26969,7 @@
       "lng": 125.000757,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26185,6 +27135,7 @@
       "lng": 125.001961,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26202,6 +27153,7 @@
       "lat": 11.213609,
       "lng": 125.001084,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -26215,6 +27167,7 @@
       "lat": 11.213815,
       "lng": 125.001224,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -26346,6 +27299,7 @@
       "lng": 124.999502,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26374,6 +27328,7 @@
       "lng": 125.002195,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26392,6 +27347,7 @@
       "lng": 125.001363,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26408,7 +27364,9 @@
       "kind": "lottery",
       "lat": 11.216501,
       "lng": 124.995996,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -26430,6 +27388,7 @@
       "lng": 125.006365,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26458,6 +27417,7 @@
       "lng": 125.008774,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26475,6 +27435,7 @@
       "lat": 11.211123,
       "lng": 125.012044,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -26529,6 +27490,7 @@
       "lng": 125.002903,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26547,6 +27509,7 @@
       "lng": 125.002417,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26575,6 +27538,7 @@
       "lng": 125.002707,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26616,6 +27580,7 @@
       "lng": 125.001741,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26634,6 +27599,7 @@
       "lng": 125.005081,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26652,6 +27618,7 @@
       "lng": 125.001296,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26669,6 +27636,7 @@
       "lat": 11.208416,
       "lng": 125.016724,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -26682,6 +27650,7 @@
       "lat": 11.211668,
       "lng": 125.010005,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -26697,6 +27666,7 @@
       "lat": 11.214757,
       "lng": 125.00062,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -26719,7 +27689,9 @@
       "kind": "fuel",
       "lat": 11.219487,
       "lng": 124.993595,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -26752,6 +27724,7 @@
       "lng": 124.998313,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26770,6 +27743,7 @@
       "lng": 124.99613,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26817,6 +27791,7 @@
       "lat": 11.234854,
       "lng": 125.002361,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -26857,6 +27832,7 @@
       "lng": 125.005314,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -26983,6 +27959,7 @@
       "lat": 11.232442,
       "lng": 125.001916,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -26999,6 +27976,7 @@
       "lat": 11.232228,
       "lng": 125.001803,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -27028,6 +28006,7 @@
       "lng": 125.003804,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27046,6 +28025,7 @@
       "lng": 124.999338,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27091,6 +28071,7 @@
       "lng": 125.004501,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27118,6 +28099,7 @@
       "lng": 125.00319,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27157,6 +28139,7 @@
       "lng": 125.00371,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27173,7 +28156,9 @@
       "kind": "fuel",
       "lat": 11.214028,
       "lng": 124.99366,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -27186,6 +28171,7 @@
       "lng": 125.001436,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27204,6 +28190,7 @@
       "lng": 125.003219,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27245,6 +28232,7 @@
       "lng": 125.006626,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27273,6 +28261,7 @@
       "lng": 125.00477,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27291,6 +28280,7 @@
       "lng": 125.000918,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27332,6 +28322,7 @@
       "lng": 125.005108,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27350,6 +28341,7 @@
       "lng": 125.003895,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27408,6 +28400,7 @@
       "lat": 11.232836,
       "lng": 125.002594,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -27507,6 +28500,7 @@
       "lng": 125.003056,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27525,6 +28519,7 @@
       "lng": 125.000837,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27543,6 +28538,7 @@
       "lng": 124.998649,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27558,7 +28554,9 @@
       "kind": "resort",
       "lat": 11.196255,
       "lng": 125.017612,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 87",
       "city": "Tacloban City"
@@ -27571,6 +28569,7 @@
       "lng": 124.999805,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27614,7 +28613,9 @@
       "kind": "parking",
       "lat": 11.224596,
       "lng": 124.991718,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -27627,6 +28628,7 @@
       "lng": 125.005333,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27645,6 +28647,7 @@
       "lng": 125.004021,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27663,6 +28666,7 @@
       "lng": 125.004155,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27679,7 +28683,9 @@
       "kind": "mall",
       "lat": 11.215598,
       "lng": 124.99631,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -27692,6 +28698,7 @@
       "lng": 125.000816,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27720,6 +28727,7 @@
       "lng": 125.002457,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27738,6 +28746,7 @@
       "lng": 125.003646,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27755,6 +28764,7 @@
       "lat": 11.228319,
       "lng": 125.001374,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -27787,6 +28797,7 @@
       "lng": 125.006025,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27816,6 +28827,7 @@
       "lng": 125.002243,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27871,6 +28883,7 @@
       "lng": 125.003871,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27889,6 +28902,7 @@
       "lng": 124.997522,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -27954,6 +28968,7 @@
       "lng": 125.004694,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28019,6 +29034,7 @@
       "lng": 125.001253,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28037,6 +29053,7 @@
       "lng": 125.0064,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28055,6 +29072,7 @@
       "lng": 125.001256,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28072,6 +29090,7 @@
       "lat": 11.231997,
       "lng": 125.001816,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -28089,6 +29108,7 @@
       "lng": 125.002643,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28115,7 +29135,9 @@
       "kind": "bakery",
       "lat": 11.215775,
       "lng": 124.996516,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -28147,6 +29169,7 @@
       "lng": 125.000596,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28164,6 +29187,7 @@
       "lat": 11.205803,
       "lng": 125.021442,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -28188,6 +29212,7 @@
       "lng": 125.003568,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28206,6 +29231,7 @@
       "lng": 125.002299,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28224,6 +29250,7 @@
       "lng": 125.002168,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28242,6 +29269,7 @@
       "lng": 125.004676,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28260,6 +29288,7 @@
       "lng": 125.003962,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28278,6 +29307,7 @@
       "lng": 125.00647,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28306,6 +29336,7 @@
       "lng": 125.001347,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28324,6 +29355,7 @@
       "lng": 125.003179,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28342,6 +29374,7 @@
       "lng": 125.00139,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28380,6 +29413,7 @@
       "lng": 125.001457,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28407,6 +29441,7 @@
       "lat": 11.2317,
       "lng": 125.002272,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -28423,6 +29458,7 @@
       "lat": 11.231547,
       "lng": 125.002189,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -28440,6 +29476,7 @@
       "lng": 124.999132,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28458,6 +29495,7 @@
       "lng": 125.004528,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28476,6 +29514,7 @@
       "lng": 125.004421,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28494,6 +29533,7 @@
       "lng": 125.005043,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28512,6 +29552,7 @@
       "lng": 125.004901,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28530,6 +29571,7 @@
       "lng": 125.004823,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28548,6 +29590,7 @@
       "lng": 125.00455,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28589,6 +29632,7 @@
       "lng": 124.999813,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28617,6 +29661,7 @@
       "lng": 125.002251,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28635,6 +29680,7 @@
       "lng": 125.004386,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28653,6 +29699,7 @@
       "lng": 125.004212,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28671,6 +29718,7 @@
       "lng": 125.003992,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28699,6 +29747,7 @@
       "lng": 125.00238,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28717,6 +29766,7 @@
       "lng": 125.001741,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28735,6 +29785,7 @@
       "lng": 125.000111,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28763,6 +29814,7 @@
       "lng": 124.999427,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28781,6 +29833,7 @@
       "lng": 125.000167,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28832,6 +29885,7 @@
       "lng": 125.001181,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28864,6 +29918,7 @@
       "lng": 125.000998,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28910,6 +29965,7 @@
       "lng": 124.999362,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28928,6 +29984,7 @@
       "lng": 125.003439,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -28945,6 +30002,7 @@
       "lat": 11.213512,
       "lng": 125.005327,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -28971,6 +30029,7 @@
       "lng": 125.007074,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29018,6 +30077,7 @@
       "lng": 125.006781,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29134,6 +30194,7 @@
       "lng": 124.998525,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29163,6 +30224,7 @@
       "lng": 125.000701,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29204,6 +30266,7 @@
       "lng": 125.001151,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29242,6 +30305,7 @@
       "lng": 125.007749,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29260,6 +30324,7 @@
       "lng": 125.001245,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29278,6 +30343,7 @@
       "lng": 124.997697,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29306,6 +30372,7 @@
       "lng": 125.004499,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29334,6 +30401,7 @@
       "lng": 125.000513,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29352,6 +30420,7 @@
       "lng": 124.998668,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29370,6 +30439,7 @@
       "lng": 125.006481,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29388,6 +30458,7 @@
       "lng": 125.00212,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29406,6 +30477,7 @@
       "lng": 125.005789,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29452,6 +30524,7 @@
       "lat": 11.205943,
       "lng": 125.019093,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Cogon Road",
@@ -29495,6 +30568,7 @@
       "lng": 125.004306,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29513,6 +30587,7 @@
       "lng": 124.998751,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29531,6 +30606,7 @@
       "lng": 125.004719,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29549,6 +30625,7 @@
       "lng": 125.005558,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29566,6 +30643,7 @@
       "lat": 11.211139,
       "lng": 125.012124,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -29595,6 +30673,7 @@
       "lat": 11.208392,
       "lng": 125.008077,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -29810,6 +30889,7 @@
       "lng": 125.004609,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29844,6 +30924,7 @@
       "lng": 125.005797,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29862,6 +30943,7 @@
       "lng": 124.997761,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29880,6 +30962,7 @@
       "lng": 125.006304,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29898,6 +30981,7 @@
       "lng": 125.000966,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29916,6 +31000,7 @@
       "lng": 125.000411,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29954,6 +31039,7 @@
       "lng": 125.000749,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29972,6 +31058,7 @@
       "lng": 125.00235,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -29990,6 +31077,7 @@
       "lng": 125.002943,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30027,6 +31115,7 @@
       "lng": 124.999647,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30055,6 +31144,7 @@
       "lng": 125.004708,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30073,6 +31163,7 @@
       "lng": 125.004509,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30090,6 +31181,7 @@
       "lat": 11.205798,
       "lng": 125.021359,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -30103,6 +31195,7 @@
       "lat": 11.207411,
       "lng": 125.018476,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -30137,6 +31230,7 @@
       "lng": 125.001605,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30155,6 +31249,7 @@
       "lng": 125.001875,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30173,6 +31268,7 @@
       "lng": 125.000934,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30191,6 +31287,7 @@
       "lng": 125.00146,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30218,6 +31315,7 @@
       "lng": 125.005035,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30235,6 +31333,7 @@
       "lat": 11.212252,
       "lng": 124.999333,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -30248,6 +31347,7 @@
       "lat": 11.211891,
       "lng": 124.999467,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -30262,6 +31362,7 @@
       "lng": 125.005301,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30280,6 +31381,7 @@
       "lng": 125.002763,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30298,6 +31400,7 @@
       "lng": 125.00316,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30316,6 +31419,7 @@
       "lng": 125.003131,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30343,6 +31447,7 @@
       "lng": 124.999161,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30380,6 +31485,7 @@
       "lng": 125.005698,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30417,6 +31523,7 @@
       "lng": 125.003906,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30445,6 +31552,7 @@
       "lng": 125.003681,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30463,6 +31571,7 @@
       "lng": 125.003844,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30499,6 +31608,7 @@
       "lng": 125.003066,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30548,6 +31658,7 @@
       "lat": 11.215912,
       "lng": 125.002535,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -30579,7 +31690,9 @@
       "kind": "place_of_worship",
       "lat": 11.221331,
       "lng": 124.993003,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -30591,6 +31704,7 @@
       "lat": 11.207134,
       "lng": 125.023065,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Francisco Street",
@@ -30655,7 +31769,9 @@
       "kind": "restaurant",
       "lat": 11.216761,
       "lng": 124.995425,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Picas Road",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -30668,6 +31784,7 @@
       "lng": 125.000081,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30696,6 +31813,7 @@
       "lng": 125.005309,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30851,6 +31969,7 @@
       "lng": 124.99988,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30885,7 +32004,9 @@
       "kind": "sports_hall",
       "lat": 11.224296,
       "lng": 124.998555,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "59-A Sampaguita",
       "city": "Tacloban City"
     },
@@ -30896,6 +32017,7 @@
       "lat": 11.225933,
       "lng": 124.999569,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -30913,6 +32035,7 @@
       "lng": 124.999912,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -30931,6 +32054,7 @@
       "lng": 124.999917,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31032,6 +32156,7 @@
       "lat": 11.234046,
       "lng": 125.00342,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -31225,6 +32350,7 @@
       "lat": 11.207511,
       "lng": 125.023226,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Real Street",
@@ -31238,6 +32364,7 @@
       "lat": 11.204917,
       "lng": 125.022247,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Manlurip Road",
@@ -31260,6 +32387,7 @@
       "lat": 11.207511,
       "lng": 125.022778,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Real Street",
@@ -31272,7 +32400,9 @@
       "kind": "place_of_worship",
       "lat": 11.220208,
       "lng": 124.990452,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Apitong Road",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -31283,7 +32413,9 @@
       "kind": "school",
       "lat": 11.200191,
       "lng": 125.020544,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Saint Peter Subdivision Road",
       "barangay": "Barangay 87",
       "city": "Tacloban City"
@@ -31302,7 +32434,9 @@
       "kind": "school",
       "lat": 11.20047,
       "lng": 125.021026,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 87",
       "city": "Tacloban City"
@@ -31323,6 +32457,7 @@
       "lat": 11.207763,
       "lng": 125.022614,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Pedro Street",
@@ -31797,6 +32932,7 @@
       "lng": 125.006411,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31814,6 +32950,7 @@
       "lat": 11.235914,
       "lng": 125.001996,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -31831,6 +32968,7 @@
       "lng": 125.006065,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31871,6 +33009,7 @@
       "lng": 125.005738,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31889,6 +33028,7 @@
       "lng": 125.008286,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31918,6 +33058,7 @@
       "lng": 125.004821,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31936,6 +33077,7 @@
       "lng": 125.00433,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -31953,6 +33095,7 @@
       "lat": 11.205798,
       "lng": 125.021241,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -31976,6 +33119,7 @@
       "lat": 11.214357,
       "lng": 125.001701,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -32004,6 +33148,7 @@
       "lng": 124.999537,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32032,6 +33177,7 @@
       "lng": 125.003455,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32050,6 +33196,7 @@
       "lng": 125.003093,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32086,7 +33233,9 @@
       "kind": "fuel",
       "lat": 11.215591,
       "lng": 124.997343,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -32097,7 +33246,9 @@
       "kind": "fast_food",
       "lat": 11.217324,
       "lng": 124.998131,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Molave Alley",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -32120,6 +33271,7 @@
       "lng": 125.003546,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32193,6 +33345,7 @@
       "lng": 125.003919,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32211,6 +33364,7 @@
       "lng": 124.998702,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32229,6 +33383,7 @@
       "lng": 125.003238,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32247,6 +33402,7 @@
       "lng": 125.00625,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32273,6 +33429,7 @@
       "lat": 11.206553,
       "lng": 125.019441,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -32295,6 +33452,7 @@
       "lat": 11.208347,
       "lng": 125.013889,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Purok 2",
@@ -32308,6 +33466,7 @@
       "lat": 11.209692,
       "lng": 125.015005,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -32332,6 +33491,7 @@
       "lng": 125.00121,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32365,6 +33525,7 @@
       "lat": 11.23442,
       "lng": 125.002798,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -32419,6 +33580,7 @@
       "lat": 11.205966,
       "lng": 125.022486,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -32453,6 +33615,7 @@
       "lng": 125.004338,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32471,6 +33634,7 @@
       "lng": 125.003058,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32498,6 +33662,7 @@
       "lat": 11.232884,
       "lng": 125.002549,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -32515,6 +33680,7 @@
       "lng": 125.002865,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32532,6 +33698,7 @@
       "lat": 11.213531,
       "lng": 125.005352,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -32547,6 +33714,7 @@
       "lat": 11.210747,
       "lng": 125.013294,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -32574,6 +33742,7 @@
       "lng": 125.00408,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32613,6 +33782,7 @@
       "lat": 11.234946,
       "lng": 125.002769,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -32669,7 +33839,9 @@
       "kind": "fuel",
       "lat": 11.222071,
       "lng": 124.992547,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -32693,7 +33865,9 @@
       "kind": "convenience",
       "lat": 11.222165,
       "lng": 124.992477,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -32741,6 +33915,7 @@
       "lat": 11.216046,
       "lng": 125.007114,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -32756,6 +33931,7 @@
       "lat": 11.235596,
       "lng": 125.002173,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -32859,6 +34035,7 @@
       "lng": 125.001063,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32895,6 +34072,7 @@
       "lng": 125.006323,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -32925,6 +34103,7 @@
       "lat": 11.227974,
       "lng": 125.001291,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -33101,6 +34280,7 @@
       "lat": 11.232886,
       "lng": 125.002597,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -33132,6 +34312,7 @@
       "lng": 125.001213,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33184,6 +34365,7 @@
       "lng": 125.002176,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33202,6 +34384,7 @@
       "lng": 125.000907,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33218,7 +34401,9 @@
       "kind": "furniture",
       "lat": 11.216225,
       "lng": 124.993545,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -33231,6 +34416,7 @@
       "lng": 125.003281,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33249,6 +34435,7 @@
       "lng": 125.003278,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33267,6 +34454,7 @@
       "lng": 125.003351,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33285,6 +34473,7 @@
       "lng": 125.001141,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33301,7 +34490,9 @@
       "kind": "supermarket",
       "lat": 11.215543,
       "lng": 124.996229,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -33314,6 +34505,7 @@
       "lng": 125.001792,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33332,6 +34524,7 @@
       "lng": 125.002924,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33350,6 +34543,7 @@
       "lng": 125.004947,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33368,6 +34562,7 @@
       "lng": 125.002959,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33386,6 +34581,7 @@
       "lng": 125.004306,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33404,6 +34600,7 @@
       "lng": 125.001519,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33431,6 +34628,7 @@
       "lng": 125.006816,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33462,6 +34660,7 @@
       "lng": 125.00595,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33480,6 +34679,7 @@
       "lng": 125.003943,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33498,6 +34698,7 @@
       "lng": 125.000958,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33535,6 +34736,7 @@
       "lat": 11.20468,
       "lng": 125.021418,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Manlurip Road",
@@ -33569,6 +34771,7 @@
       "lng": 124.999054,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33621,6 +34824,7 @@
       "lng": 125.002551,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33651,7 +34855,9 @@
       "kind": "massage",
       "lat": 11.216775,
       "lng": 124.99539,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Picas Road",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -33664,6 +34870,7 @@
       "lng": 125.005354,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33682,6 +34889,7 @@
       "lng": 125.002895,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33710,6 +34918,7 @@
       "lng": 125.00477,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33797,6 +35006,7 @@
       "lng": 125.000103,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33868,6 +35078,7 @@
       "lng": 124.998614,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33886,6 +35097,7 @@
       "lng": 124.999435,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -33903,6 +35115,7 @@
       "lat": 11.208416,
       "lng": 125.017156,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -33926,6 +35139,7 @@
       "lat": 11.212878,
       "lng": 125.007508,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -33941,6 +35155,7 @@
       "lat": 11.229695,
       "lng": 125.001803,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -33966,7 +35181,9 @@
       "kind": "place_of_worship",
       "lat": 11.192579,
       "lng": 125.014611,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 87",
       "city": "Tacloban City"
@@ -33997,6 +35214,7 @@
       "lng": 125.001224,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34081,6 +35299,7 @@
       "lat": 11.211678,
       "lng": 125.009345,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -34095,7 +35314,9 @@
       "kind": "fuel",
       "lat": 11.221358,
       "lng": 124.992439,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -34108,6 +35329,7 @@
       "lng": 124.999955,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34136,6 +35358,7 @@
       "lng": 125.006213,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34154,6 +35377,7 @@
       "lng": 125.00128,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34181,6 +35405,7 @@
       "lat": 11.235959,
       "lng": 125.001768,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -34198,6 +35423,7 @@
       "lng": 125.007937,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34226,6 +35452,7 @@
       "lng": 125.002128,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34244,6 +35471,7 @@
       "lng": 125.004088,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34262,6 +35490,7 @@
       "lng": 125.000945,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34280,6 +35509,7 @@
       "lng": 125.002103,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34307,6 +35537,7 @@
       "lng": 124.999789,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34325,6 +35556,7 @@
       "lng": 124.999936,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34342,6 +35574,7 @@
       "lat": 11.208937,
       "lng": 125.007312,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -34435,6 +35668,7 @@
       "lng": 125.001398,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34466,6 +35700,7 @@
       "lng": 124.999504,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34495,7 +35730,9 @@
       "kind": "water",
       "lat": 11.199994,
       "lng": 125.01743,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 84",
       "city": "Tacloban City"
     },
@@ -34527,6 +35764,7 @@
       "lng": 125.001851,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34585,6 +35823,7 @@
       "lat": 11.230211,
       "lng": 124.999303,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -34602,6 +35841,7 @@
       "lng": 125.001323,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34630,7 +35870,9 @@
       "kind": "school",
       "lat": 11.217848,
       "lng": 124.99458,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -34643,6 +35885,7 @@
       "lng": 125.001757,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34686,6 +35929,7 @@
       "lng": 124.998477,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34720,6 +35964,7 @@
       "lng": 125.0071,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34737,6 +35982,7 @@
       "lat": 11.233999,
       "lng": 125.002804,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -34754,6 +36000,7 @@
       "lng": 124.997174,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34772,6 +36019,7 @@
       "lng": 125.007948,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34789,6 +36037,7 @@
       "lng": 125.008281,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34845,6 +36094,7 @@
       "lng": 125.000542,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34863,6 +36113,7 @@
       "lng": 125.007457,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34880,6 +36131,7 @@
       "lat": 11.205551,
       "lng": 125.020536,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -34913,6 +36165,7 @@
       "lat": 11.213452,
       "lng": 125.005926,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -34929,6 +36182,7 @@
       "lng": 124.999971,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34947,6 +36201,7 @@
       "lng": 125.002082,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34964,6 +36219,7 @@
       "lat": 11.215328,
       "lng": 124.999569,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Governor Benjamin Romualdez Avenue",
@@ -34978,6 +36234,7 @@
       "lng": 125.002015,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -34996,6 +36253,7 @@
       "lng": 124.999845,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35033,6 +36291,7 @@
       "lng": 125.000231,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35051,6 +36310,7 @@
       "lng": 125.003815,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35080,6 +36340,7 @@
       "lng": 125.00065,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35098,6 +36359,7 @@
       "lng": 124.99999,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35137,6 +36399,7 @@
       "lng": 124.999231,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35155,6 +36418,7 @@
       "lng": 124.997981,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35172,6 +36436,7 @@
       "lat": 11.20971,
       "lng": 125.006374,
       "lptrp_nos": [
+        3,
         7,
         9
       ],
@@ -35184,7 +36449,9 @@
       "kind": "restaurant",
       "lat": 11.21914,
       "lng": 124.992995,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -35255,6 +36522,7 @@
       "lng": 125.004901,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35282,6 +36550,7 @@
       "lat": 11.205745,
       "lng": 125.02101,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "Lourdes Street",
@@ -35528,7 +36797,9 @@
       "kind": "place_of_worship",
       "lat": 11.228403,
       "lng": 124.994105,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -35597,7 +36868,9 @@
       "kind": "money_lender",
       "lat": 11.225194,
       "lng": 124.994473,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -35621,6 +36894,7 @@
       "lng": 125.003667,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35639,6 +36913,7 @@
       "lng": 125.003026,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35657,6 +36932,7 @@
       "lng": 125.003115,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35702,6 +36978,7 @@
       "lng": 125.003158,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35720,6 +36997,7 @@
       "lng": 125.004845,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35785,6 +37063,7 @@
       "lng": 125.003265,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35812,6 +37091,7 @@
       "lng": 125.006465,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35828,7 +37108,9 @@
       "kind": "apartment",
       "lat": 11.217924,
       "lng": 124.998346,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -35841,6 +37123,7 @@
       "lng": 124.998466,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35898,6 +37181,7 @@
       "lng": 125.00393,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35916,6 +37200,7 @@
       "lng": 125.005523,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35948,6 +37233,7 @@
       "lng": 124.999743,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -35965,6 +37251,7 @@
       "lat": 11.212373,
       "lng": 125.007631,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -35991,6 +37278,7 @@
       "lng": 125.002404,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36039,6 +37327,7 @@
       "lng": 125.006784,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36057,6 +37346,7 @@
       "lng": 124.999075,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36075,6 +37365,7 @@
       "lng": 124.998807,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36136,6 +37427,7 @@
       "lng": 125.003895,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36154,6 +37446,7 @@
       "lng": 125.009335,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36181,6 +37474,7 @@
       "lng": 125.000395,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36222,6 +37516,7 @@
       "lng": 125.001892,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36240,6 +37535,7 @@
       "lng": 125.003375,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36346,6 +37642,7 @@
       "lng": 124.999091,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36374,6 +37671,7 @@
       "lng": 125.001141,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36400,7 +37698,9 @@
       "kind": "fast_food",
       "lat": 11.22221,
       "lng": 124.991814,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Apitong Road",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -36426,6 +37726,7 @@
       "lng": 125.000196,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36540,6 +37841,7 @@
       "lng": 125.002962,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36558,6 +37860,7 @@
       "lng": 125.000593,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36589,6 +37892,7 @@
       "lng": 125.000247,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36616,7 +37920,9 @@
       "kind": "fuel",
       "lat": 11.219411,
       "lng": 124.99322,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -36679,6 +37985,7 @@
       "lng": 125.005081,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36697,6 +38004,7 @@
       "lng": 124.998775,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36715,6 +38023,7 @@
       "lng": 125.001218,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36733,6 +38042,7 @@
       "lng": 125.004421,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36771,6 +38081,7 @@
       "lng": 125.005362,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36789,6 +38100,7 @@
       "lng": 124.99915,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36807,6 +38119,7 @@
       "lng": 125.002165,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36936,6 +38249,7 @@
       "lng": 125.005083,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36967,6 +38281,7 @@
       "lng": 125.002522,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -36984,6 +38299,7 @@
       "lat": 11.23356,
       "lng": 125.002455,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -37001,6 +38317,7 @@
       "lng": 125.00526,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37019,6 +38336,7 @@
       "lng": 125.005201,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37048,6 +38366,7 @@
       "lng": 125.004375,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37078,6 +38397,7 @@
       "lat": 11.205716,
       "lng": 125.020769,
       "lptrp_nos": [
+        3,
         10
       ],
       "street": "San Jose Road",
@@ -37112,6 +38432,7 @@
       "lng": 125.002055,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37141,6 +38462,7 @@
       "lng": 125.002543,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37173,6 +38495,7 @@
       "lng": 125.0036,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37191,6 +38514,7 @@
       "lng": 125.003742,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37221,7 +38545,9 @@
       "kind": "pharmacy",
       "lat": 11.216548,
       "lng": 124.995897,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -37232,7 +38558,9 @@
       "kind": "place_of_worship",
       "lat": 11.218137,
       "lng": 124.998244,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -37245,6 +38573,7 @@
       "lng": 125.001331,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37305,6 +38634,7 @@
       "lng": 125.007479,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37365,6 +38695,7 @@
       "lng": 125.002224,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37416,6 +38747,7 @@
       "lng": 125.004247,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37553,6 +38885,7 @@
       "lng": 124.99985,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37571,6 +38904,7 @@
       "lng": 124.999872,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37589,6 +38923,7 @@
       "lng": 125.001132,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37617,6 +38952,7 @@
       "lng": 125.003246,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37635,6 +38971,7 @@
       "lng": 125.000674,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37676,6 +39013,7 @@
       "lng": 125.001025,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37725,6 +39063,7 @@
       "lng": 125.004477,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37804,6 +39143,7 @@
       "lng": 125.000336,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37820,7 +39160,9 @@
       "kind": "hotel",
       "lat": 11.218498,
       "lng": 124.997262,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Kalipayan Road",
       "barangay": "59 Picas",
       "city": "Tacloban City"
@@ -37852,6 +39194,7 @@
       "lng": 125.006304,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37868,7 +39211,9 @@
       "kind": "residential",
       "lat": 11.222384,
       "lng": 124.989835,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "West Lane",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -37881,6 +39226,7 @@
       "lng": 125.003844,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37917,7 +39263,9 @@
       "kind": "community_centre",
       "lat": 11.200378,
       "lng": 125.01821,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "barangay": "Barangay 84",
       "city": "Tacloban City"
     },
@@ -37945,6 +39293,7 @@
       "lng": 125.003753,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -37971,6 +39320,7 @@
       "lng": 125.002085,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38021,6 +39371,7 @@
       "lng": 125.005352,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38062,6 +39413,7 @@
       "lng": 124.998692,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38080,6 +39432,7 @@
       "lng": 125.001065,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38168,6 +39521,7 @@
       "lng": 124.998719,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38186,6 +39540,7 @@
       "lng": 125.000896,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38204,6 +39559,7 @@
       "lng": 125.000094,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38222,6 +39578,7 @@
       "lng": 125.000352,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38240,6 +39597,7 @@
       "lng": 125.004748,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38258,6 +39616,7 @@
       "lng": 125.005987,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38276,6 +39635,7 @@
       "lng": 124.999107,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38303,7 +39663,9 @@
       "kind": "water_point",
       "lat": 11.197941,
       "lng": 125.017692,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Manlurip Road",
       "barangay": "Barangay 84",
       "city": "Tacloban City"
@@ -38338,7 +39700,9 @@
       "kind": "water",
       "lat": 11.217532,
       "lng": 124.998257,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
       "city": "Tacloban City"
@@ -38361,6 +39725,7 @@
       "lng": 124.999376,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38392,6 +39757,7 @@
       "lng": 125.001178,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38408,7 +39774,9 @@
       "kind": "pharmacy",
       "lat": 11.21562,
       "lng": 124.996275,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        3
+      ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
       "city": "Tacloban City"
@@ -38421,6 +39789,7 @@
       "lng": 125.004534,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38439,6 +39808,7 @@
       "lng": 125.002361,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38467,6 +39837,7 @@
       "lng": 125.005295,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38485,6 +39856,7 @@
       "lng": 125.000604,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38530,6 +39902,7 @@
       "lng": 125.000631,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38597,6 +39970,7 @@
       "lng": 124.999185,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38634,6 +40008,7 @@
       "lng": 125.004633,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38686,6 +40061,7 @@
       "lng": 124.999566,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38704,6 +40080,7 @@
       "lng": 125.002264,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38722,6 +40099,7 @@
       "lng": 124.999424,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38750,6 +40128,7 @@
       "lng": 125.000926,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38817,6 +40196,7 @@
       "lng": 125.001859,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38858,6 +40238,7 @@
       "lng": 125.005494,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38876,6 +40257,7 @@
       "lng": 125.000626,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -38904,6 +40286,7 @@
       "lng": 125.000706,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39031,6 +40414,7 @@
       "lng": 124.999681,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39049,6 +40433,7 @@
       "lng": 125.000926,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39067,6 +40452,7 @@
       "lng": 125.006475,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39085,6 +40471,7 @@
       "lng": 125.003619,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39113,6 +40500,7 @@
       "lng": 125.001645,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39131,6 +40519,7 @@
       "lng": 125.006934,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39159,6 +40548,7 @@
       "lng": 125.00029,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39177,6 +40567,7 @@
       "lng": 125.002433,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39194,6 +40585,7 @@
       "lat": 11.21266,
       "lng": 125.00051,
       "lptrp_nos": [
+        3,
         12
       ],
       "street": "Calanipawan Road",
@@ -39207,6 +40599,7 @@
       "lat": 11.211749,
       "lng": 125.012333,
       "lptrp_nos": [
+        3,
         7,
         9,
         10
@@ -39222,6 +40615,7 @@
       "lat": 11.232918,
       "lng": 125.002559,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,
@@ -39239,6 +40633,7 @@
       "lng": 125.000805,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39257,6 +40652,7 @@
       "lng": 124.998936,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39275,6 +40671,7 @@
       "lng": 125.000899,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39311,6 +40708,7 @@
       "lng": 125.003136,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39329,6 +40727,7 @@
       "lng": 125.002677,
       "lptrp_nos": [
         1,
+        3,
         7,
         8,
         9,
@@ -39355,6 +40754,7 @@
       "lat": 11.231373,
       "lng": 125.002959,
       "lptrp_nos": [
+        3,
         7,
         9,
         10,

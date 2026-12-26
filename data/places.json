@@ -183,6 +183,216 @@
     }
   },
   {
+    "id": "rainbow-village-junction",
+    "name": "Rainbow Village Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.19139,
+      "lng": 125.013178,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "red-doorz-hotel",
+    "name": "Red Doorz Hotel",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.198493,
+      "lng": 125.018516,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "police-station",
+    "name": "Police Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.205646,
+      "lng": 125.020563,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "shell-gasoline-station-burayan",
+    "name": "Shell Gasoline Station Burayan",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.210559,
+      "lng": 125.013206,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "ford-tacloban",
+    "name": "Ford Tacloban",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.213545,
+      "lng": 125.004742,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "picas-road-junction",
+    "name": "Picas Road Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.216577,
+      "lng": 124.995224,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "rodlor-general-services",
+    "name": "Rodlor General Services",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.22377,
+      "lng": 124.993445,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "utap",
+    "name": "Utap",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.230005,
+      "lng": 124.998836,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "leyte-sports-development-center-grandstand",
+    "name": "Leyte Sports Development Center/Grandstand",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.237882,
+      "lng": 125.001161,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sto-nino-st-junction-3",
+    "name": "Sto Niño St Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.239334,
+      "lng": 125.004665,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "paterno-st-junction",
+    "name": "Paterno St Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.243258,
+      "lng": 125.005536,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "gomez-st-junction",
+    "name": "Gomez St Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.240755,
+      "lng": 125.005606,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "evsu",
+    "name": "EVSU",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.239566,
+      "lng": 124.998117,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mother-of-mercy-hospital",
+    "name": "Mother of Mercy Hospital",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.231114,
+      "lng": 124.999623,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "nitrofuel-gasoline-station",
+    "name": "Nitrofuel Gasoline Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.225178,
+      "lng": 124.994743,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "angelicum-learning-center",
+    "name": "Angelicum Learning Center",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.217619,
+      "lng": 124.99417,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "calanipawan-road-junction",
+    "name": "Calanipawan Road Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.214554,
+      "lng": 125.001521,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "janrey-subdivision-junction",
+    "name": "Janrey Subdivision Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.211504,
+      "lng": 125.010938,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cogon-road-junction",
+    "name": "Cogon Road Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.206377,
+      "lng": 125.01949,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "villa-rita",
+    "name": "Villa Rita",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.199768,
+      "lng": 125.019315,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "st-roch-parish-church",
+    "name": "St Roch Parish Church",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.192912,
+      "lng": 125.014098,
+      "source": "draft"
+    }
+  },
+  {
     "id": "new-bus-terminal",
     "name": "New Bus Terminal",
     "names_seen": [],
@@ -317,16 +527,6 @@
     "coords": {
       "lat": 11.21075,
       "lng": 125.01329,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "police-station",
-    "name": "Police Station",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.205551,
-      "lng": 125.020536,
       "source": "draft"
     }
   },

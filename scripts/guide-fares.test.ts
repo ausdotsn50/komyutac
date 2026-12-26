@@ -11,6 +11,7 @@ import {
   GUIDES,
 } from "./fare-guides.fixture";
 import { checkGuide, checkPairs, sameLandmarks } from "./guide-fares.mts";
+import { GUIDE_ROUTES } from "./guide-routes.mts";
 
 /** A route of data/ and its stops, as the app reads them. */
 const dataOf = (lptrpNo: number) => {
@@ -68,7 +69,10 @@ describe("checkGuide", () => {
 
   it.each(built)("finds nothing wrong with route %i", (lptrpNo, plate) => {
     const guide = GUIDES.find((each) => each.plate === plate)!;
-    expect(whatIsWrong({ ...dataOf(lptrpNo), guide })).toEqual([]);
+    const routePlaceIds = GUIDE_ROUTES[lptrpNo]?.placeIds;
+    expect(whatIsWrong({ ...dataOf(lptrpNo), guide, routePlaceIds })).toEqual(
+      [],
+    );
   });
 
   // As on route 3's guide, AXA9498: the discounted fare at km 10.2 is printed
