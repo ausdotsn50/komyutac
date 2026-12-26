@@ -264,6 +264,38 @@ describe("pnpm data:routes", { timeout: SCRIPT_TEST_TIMEOUT }, () => {
     expect(readFileSync(at("data", "routes.json"), "utf8")).toBe("untouched");
   });
 
+  it("lists a place once when a route numbered below 7 shares it with route 7 (#83)", () => {
+    // Route 1 is built before route 7. Both of its guides name Redemptorist
+    // Church, a place of route 7, where they print Cosmic Marketing.
+    type Guides = { guides: PlacedGuide[] };
+    const sources = read<Guides>("sources", "fare-matrices", "guides.json");
+    for (const guide of sources.guides.filter(
+      ({ lptrp_no }) => lptrp_no === 1,
+    )) {
+      for (const { rows } of guide.directions) {
+        for (const row of rows) {
+          if (row.landmark === "Cosmic Marketing") {
+            row.landmark = "Redemptorist Church";
+          }
+        }
+      }
+    }
+    write(sources, "sources", "fare-matrices", "guides.json");
+
+    const { status, stderr } = build();
+    expect(stderr).toBe("");
+    expect(status).toBe(0);
+    expect(
+      read<Place[]>("data", "places.json").filter(
+        ({ id }) => id === "redemptorist-church",
+      ),
+    ).toEqual(
+      (JSON.parse(readFileSync("data/places.json", "utf8")) as Place[]).filter(
+        ({ id }) => id === "redemptorist-church",
+      ),
+    );
+  });
+
   it("leaves out the old draft pin of a not found landmark, and keeps its name and km", () => {
     write(TEA_CUP_NOT_FOUND, "sources", "route-10-landmarks.json");
     const { status, stdout } = build();

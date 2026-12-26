@@ -367,6 +367,8 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
     const placeId = guidePlaceId(landmark);
     if (lptrpNo === LPTRP_NO) {
       names.set(placeId, landmark);
+      // A route numbered below 7 is built first and may have listed it.
+      guideNames.delete(placeId);
     } else if (!names.has(placeId)) {
       const seen = guideNames.get(placeId) ?? new Set<string>();
       seen.add(landmark);
