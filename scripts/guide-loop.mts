@@ -20,8 +20,7 @@ export function outboundStartKm(
   outbound: readonly Row[],
   routePlaceIds?: RoutePlaceIds,
 ): number | undefined {
-  const placeOf = (row: Row) =>
-    guidePlaceId(row.landmark.normalize("NFC"), routePlaceIds);
+  const placeOf = (row: Row) => guidePlaceId(row.landmark, routePlaceIds);
   const end = inbound.at(-1);
   if (!end) return undefined;
   const shared = outbound.find((row) => placeOf(row) === placeOf(end));
@@ -79,7 +78,7 @@ export function guideLoop(
     for (const row of rows.slice(0, -1)) {
       stops.push({
         lptrp_no: lptrpNo,
-        place_id: guidePlaceId(row.landmark.normalize("NFC"), routePlaceIds),
+        place_id: guidePlaceId(row.landmark, routePlaceIds),
         chainage_km: Number(((start + row.km) % circuitKm).toFixed(3)),
         printed_direction: direction,
         printed_km: row.km,

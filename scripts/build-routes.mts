@@ -143,7 +143,7 @@ const guideNames = new Map<string, Set<string>>();
 
 /** A route's guide landmark as its place ID, with the route's own spellings. */
 const placeIdOn = (lptrpNo: number, landmark: string) =>
-  guidePlaceId(landmark.normalize("NFC"), GUIDE_ROUTES[lptrpNo]?.placeIds);
+  guidePlaceId(landmark, GUIDE_ROUTES[lptrpNo]?.placeIds);
 
 /** "Savemore at km 7 (outbound)", to name a stop in a problem. */
 const stopWords = (stop: GuideStop) =>

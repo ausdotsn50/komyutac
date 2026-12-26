@@ -53,12 +53,16 @@ export type RoutePlaceIds = Readonly<Record<string, string>>;
  * a known guide spelling, then route 7's spelling, else its slug.
  * `routePlaceIds` is the `placeIds` of the route's entry in `GUIDE_ROUTES`,
  * for a spelling that names another place on that route than on the others.
+ * The landmark and the route's spellings are compared in NFC, so a guide
+ * that stores "ñ" as "n" and a combining tilde finds the same place.
  */
 export const guidePlaceId = (
   landmark: string,
   routePlaceIds: RoutePlaceIds = {},
-) =>
-  routePlaceIds[landmark] ??
-  GUIDE_PLACE_IDS[landmark] ??
-  PLACE_IDS[landmark] ??
-  slugOf(landmark);
+) => {
+  const name = landmark.normalize("NFC");
+  const own = Object.entries(routePlaceIds).find(
+    ([spelling]) => spelling.normalize("NFC") === name,
+  )?.[1];
+  return own ?? GUIDE_PLACE_IDS[name] ?? PLACE_IDS[name] ?? slugOf(name);
+};

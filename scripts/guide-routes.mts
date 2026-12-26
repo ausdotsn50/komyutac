@@ -2,6 +2,8 @@
 // (scripts/build-routes.mts), the pin drafts (scripts/draft-pins.mts) and the
 // fare check (scripts/fare-check.mts).
 
+import type { RoutePlaceIds } from "./guide-places.mts";
+
 // ADR 0017: the LTFRB fare guides each route takes (their file and page in
 // guides.json), one for each vehicle type, and which of the first guide's two
 // printed directions runs from the terminal to downtown. The first guide
@@ -41,7 +43,7 @@ export type GuideRoute = {
   shortStretches?: ShortStretch[];
   sameRoads?: string[][];
   crossedStreets?: CrossedStreet[];
-  placeIds?: Record<string, string>;
+  placeIds?: RoutePlaceIds;
 };
 export const GUIDE_ROUTES: Record<number, GuideRoute> = {
   // Both guides print the same landmarks and km ("Abucay to Kassel").

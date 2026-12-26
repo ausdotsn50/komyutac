@@ -315,6 +315,54 @@ describe("checkGuide", () => {
     ]);
   });
 
+  it("finds a route's own place for a guide spelling stored decomposed", () => {
+    const row = (km: number, landmark: string) => ({
+      km,
+      landmark,
+      regular_printed: km === 0 ? "0.00" : "12.00",
+      discounted_printed: km === 0 ? "0.00" : "9.50",
+    });
+    const guide = {
+      ...guide8,
+      directions: [
+        {
+          rows: [
+            row(0, "Terminal"),
+            // "ñ" as "n" and a combining tilde.
+            row(1, "Sto Nin\u0303o St Junction"),
+            row(2, "Market"),
+          ],
+        },
+        { rows: [row(0, "Market"), row(2, "Terminal")] },
+      ],
+    };
+    const { route } = dataOf(8);
+    const stop = (
+      place_id: string,
+      chainage_km: number,
+      printed_direction: "inbound" | "outbound",
+      printed_km: number,
+    ) => ({
+      lptrp_no: 8,
+      place_id,
+      chainage_km: km(chainage_km),
+      printed_direction,
+      printed_km,
+      matrix_plate: guide8.plate,
+    });
+    const { problems } = checkGuide({
+      route: { ...route, circuit_km: km(4) },
+      stops: [
+        stop("terminal", 0, "inbound", 0),
+        stop("own-corner", 1, "inbound", 1),
+        stop("market", 2, "outbound", 0),
+      ],
+      guide,
+      routePlaceIds: { "Sto Niño St Junction": "own-corner" },
+    });
+    expect(problems).toEqual([]);
+  });
+
   it("sets a known print error apart from the problems", () => {
     const result = checkGuide({ ...dataOf(7), guide: airconGuide7 });
     expect(result.problems).toEqual([]);

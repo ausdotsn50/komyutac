@@ -27,4 +27,20 @@ describe("guidePlaceId", () => {
     expect(guidePlaceId("Savemore", OWN_PLACE)).toBe("savemore");
     expect(guidePlaceId("Tea Cup Café", OWN_PLACE)).toBe("tea-cup-cafe");
   });
+
+  // "ñ" as "n" and a combining tilde, as a guide can store it.
+  const DECOMPOSED = "Sto Nin\u0303o St Junction";
+
+  it("gives a decomposed spelling the same place as the composed one", () => {
+    expect(guidePlaceId(DECOMPOSED, OWN_PLACE)).toBe(
+      "cor-justice-romualdez-st-sto-nino-st",
+    );
+    expect(guidePlaceId(DECOMPOSED)).toBe("corner-sto-nino-st");
+  });
+
+  it("finds a route's own spelling written decomposed", () => {
+    expect(
+      guidePlaceId("Sto Niño St Junction", { [DECOMPOSED]: "own-corner" }),
+    ).toBe("own-corner");
+  });
 });

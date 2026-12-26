@@ -294,7 +294,7 @@ const circuitKm = Number((outboundKm + outbound.rows.at(-1)!.km).toFixed(3));
 
 // A landmark's place ID, with the route's own spellings in GUIDE_ROUTES.
 const placeIdOf = (landmark: string) =>
-  guidePlaceId(landmark.normalize("NFC"), GUIDE_ROUTES[lptrpNo]?.placeIds);
+  guidePlaceId(landmark, GUIDE_ROUTES[lptrpNo]?.placeIds);
 
 // Each landmark at its chainage: inbound rows from km 0 at the terminal,
 // outbound rows from where outbound starts (ADR 0017, ADR 0028). A
