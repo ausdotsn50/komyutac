@@ -4,11 +4,11 @@ import { atkinson, notoSansPeso } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Pira Plete",
+  title: "KomyuTac",
   description:
-    "A fare reference for jeepney and multicab commuters in Tacloban City.",
+    "A commute guide for jeepney and multicab commuters in Tacloban City: which ride to take, where to get on and off, and the fare.",
   // Added to an iPhone's home screen, it opens full screen under this name.
-  appleWebApp: { capable: true, title: "Pira Plete" },
+  appleWebApp: { capable: true, title: "KomyuTac" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

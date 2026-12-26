@@ -170,7 +170,7 @@ if (existsSync(cacheFile) && !refresh) {
   const radiuses = waypoints.map(() => "60").join(";");
   const url = `${OSRM}/${coordinates}?overview=full&geometries=geojson&steps=true&bearings=${bearings}&radiuses=${radiuses}`;
   const response = await fetch(url, {
-    headers: { "User-Agent": "pira-plete trace-route (one-off)" },
+    headers: { "User-Agent": "komyutac trace-route (one-off)" },
   });
   osrm = (await response.json()) as OsrmRoute;
   if (osrm.code !== "Ok") {

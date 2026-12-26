@@ -33,7 +33,7 @@ describe("pickedRoute", () => {
 });
 
 describe("addressFor", () => {
-  const trip = "https://pira-plete.vercel.app/trip/robinsons-south/savemore";
+  const trip = "https://komyutac.vercel.app/trip/robinsons-south/savemore";
 
   it("puts a picked option in the address", () => {
     expect(addressFor(trip, "7-aircon-modern", served)).toBe(

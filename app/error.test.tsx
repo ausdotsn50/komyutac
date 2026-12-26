@@ -18,7 +18,7 @@ describe("the load error page (H17, board 6E)", () => {
 
   it("has no header, and Try again full width in the sheet", () => {
     expect(html).not.toContain("<header");
-    expect(html).not.toContain("Pira Plete");
+    expect(html).not.toContain("KomyuTac");
     expect(html).toMatch(
       /rounded-t-sheet[^"]*"><button type="button"[^>]*w-full[^>]*bg-action[^>]*>Try again<\/button>/,
     );

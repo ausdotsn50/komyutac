@@ -7,7 +7,7 @@ import { TripSearch } from "@/components/TripSearch";
 import { routeRepository } from "@/lib/data";
 import { searchLandmarks } from "@/lib/search";
 
-export const metadata: Metadata = { title: "Search – Pira Plete" };
+export const metadata: Metadata = { title: "Search – KomyuTac" };
 
 // Local development and Vercel previews also list routes that aren't complete
 // yet, so screens can be built before every part of a route is in.

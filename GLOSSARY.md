@@ -1,6 +1,6 @@
-# Pira Plete
+# KomyuTac
 
-A fare reference for jeepney commuters in Tacloban City. These are the words for its routes and fares.
+A commute guide for jeepney and multicab commuters in Tacloban City: which ride to take, where to get on and off, and the fare. These are the words for its routes and fares.
 
 ## Language
 

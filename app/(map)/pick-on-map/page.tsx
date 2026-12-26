@@ -6,7 +6,7 @@ import { PickOnMap } from "@/components/PickOnMap";
 import { routeRepository } from "@/lib/data";
 import { searchLandmarks } from "@/lib/search";
 
-export const metadata: Metadata = { title: "Pick on map – Pira Plete" };
+export const metadata: Metadata = { title: "Pick on map – KomyuTac" };
 
 // Local development and Vercel previews also show routes that aren't complete
 // yet, so screens can be built before every part of a route is in.

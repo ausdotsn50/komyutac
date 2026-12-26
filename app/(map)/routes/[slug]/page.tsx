@@ -30,7 +30,7 @@ export async function generateMetadata({
 }: PageProps<"/routes/[slug]">): Promise<Metadata> {
   const route = routeFor((await params).slug);
   return {
-    title: route ? `${routeTitle(route.name).title} – Pira Plete` : "Route",
+    title: route ? `${routeTitle(route.name).title} – KomyuTac` : "Route",
   };
 }
 

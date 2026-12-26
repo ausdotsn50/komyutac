@@ -3,17 +3,17 @@ import type { MetadataRoute } from "next";
 import { ICON_SIZES } from "./app-icon";
 
 /**
- * What a phone needs to add Pira Plete to its home screen: Android Chrome
+ * What a phone needs to add KomyuTac to its home screen: Android Chrome
  * offers Install app, and iPhone has Share, then Add to Home Screen. It opens
  * full screen on the home map. No service worker and no offline copy, so every
  * launch loads the live site and commuters always see the latest version.
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Pira Plete",
-    short_name: "Pira Plete",
+    name: "KomyuTac",
+    short_name: "KomyuTac",
     description:
-      "A fare reference for jeepney and multicab commuters in Tacloban City.",
+      "A commute guide for jeepney and multicab commuters in Tacloban City: which ride to take, where to get on and off, and the fare.",
     start_url: "/",
     display: "standalone",
     // --concrete, the map's ground: what shows while the app starts.

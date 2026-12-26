@@ -166,7 +166,7 @@ describe("the home", () => {
   });
 
   it("has no logo on the map, and ends with the map credit", () => {
-    expect(html).not.toContain("Pira Plete");
+    expect(html).not.toContain("KomyuTac");
     expect(html).toContain("openstreetmap.org/copyright");
   });
 });

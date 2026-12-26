@@ -29,7 +29,7 @@ const noRoutes: RouteMapData = {
   bounds: undefined,
 };
 const style = mapStyle({
-  origin: "https://pira-plete.vercel.app",
+  origin: "https://komyutac.vercel.app",
   colours,
   data: noRoutes,
 });
@@ -101,7 +101,7 @@ describe("mapStyle", () => {
     });
 
     it("loads our sprite from this site", () => {
-      expect(style.sprite).toBe("https://pira-plete.vercel.app/map/places");
+      expect(style.sprite).toBe("https://komyutac.vercel.app/map/places");
     });
 
     it("gives every kind one icon", () => {
@@ -130,10 +130,10 @@ describe("mapStyle", () => {
   it("loads the street map and its fonts from the site itself", () => {
     expect(style.sources.protomaps).toMatchObject({
       type: "vector",
-      url: "pmtiles://https://pira-plete.vercel.app/map/tacloban.pmtiles",
+      url: "pmtiles://https://komyutac.vercel.app/map/tacloban.pmtiles",
     });
     expect(style.glyphs).toBe(
-      "https://pira-plete.vercel.app/map/fonts/{fontstack}/{range}.pbf",
+      "https://komyutac.vercel.app/map/fonts/{fontstack}/{range}.pbf",
     );
   });
 

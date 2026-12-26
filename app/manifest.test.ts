@@ -5,10 +5,10 @@ import manifest from "./manifest";
 describe("the web app manifest", () => {
   const app = manifest();
 
-  it("opens full screen on the home map, as Pira Plete", () => {
+  it("opens full screen on the home map, as KomyuTac", () => {
     expect(app).toMatchObject({
-      name: "Pira Plete",
-      short_name: "Pira Plete",
+      name: "KomyuTac",
+      short_name: "KomyuTac",
       start_url: "/",
       display: "standalone",
     });

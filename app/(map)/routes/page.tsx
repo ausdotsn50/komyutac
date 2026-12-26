@@ -8,7 +8,7 @@ import { routeRepository } from "@/lib/data";
 import { routeHref } from "@/lib/route-map";
 import { vehicleText } from "@/lib/route-words";
 
-export const metadata: Metadata = { title: "Routes – Pira Plete" };
+export const metadata: Metadata = { title: "Routes – KomyuTac" };
 
 /**
  * Browse routes: every route in the LTFRB route plan, in a sheet over the

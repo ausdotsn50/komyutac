@@ -231,7 +231,7 @@ export function SavePlaceForm({
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4">
         {blocked && (
           <p role="status" className="small pt-3 text-muted">
-            This phone isn’t letting Pira Plete save places.
+            This phone isn’t letting KomyuTac save places.
           </p>
         )}
         <p role="status" className="sr-only">

@@ -25,7 +25,7 @@ const response = await fetch("https://overpass-api.de/api/interpreter", {
   method: "POST",
   headers: {
     "content-type": "application/x-www-form-urlencoded",
-    "user-agent": "pira-plete-data-script/1.0",
+    "user-agent": "komyutac-data-script/1.0",
   },
   body: `data=${encodeURIComponent(query)}`,
   signal: AbortSignal.timeout(170_000),

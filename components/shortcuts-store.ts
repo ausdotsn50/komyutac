@@ -7,7 +7,7 @@ import { useSyncExternalStore } from "react";
 
 import { NO_SHORTCUTS, parseShortcuts, type Shortcuts } from "@/lib/shortcuts";
 
-const KEY = "pira-plete:shortcuts:v1";
+const KEY = "komyutac:shortcuts:v1";
 const listeners = new Set<() => void>();
 let cachedRaw: string | null | undefined;
 let cached: Shortcuts = NO_SHORTCUTS;

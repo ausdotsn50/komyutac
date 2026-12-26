@@ -1,6 +1,6 @@
 # Issue tracker: GitHub
 
-Issues and specs for this repo live as GitHub issues in `ausdotsn50/pira-plete`. Use the `gh` CLI for all operations.
+Issues and specs for this repo live as GitHub issues in `ausdotsn50/komyutac`. Use the `gh` CLI for all operations.
 
 ## This repo
 
@@ -21,7 +21,7 @@ Issues and specs for this repo live as GitHub issues in `ausdotsn50/pira-plete`.
 
 Inside the clone, `gh` finds the repo from `git remote -v`.
 
-File issues only in this repo. Never file issues in `mattpocock/skills`, the source of the skills. Before the first `gh issue create` of a session, run `gh repo view --json nameWithOwner` and make sure that it prints `ausdotsn50/pira-plete`.
+File issues only in this repo. Never file issues in `mattpocock/skills`, the source of the skills. Before the first `gh issue create` of a session, run `gh repo view --json nameWithOwner` and make sure that it prints `ausdotsn50/komyutac`.
 
 ## Pull requests as a triage surface
 

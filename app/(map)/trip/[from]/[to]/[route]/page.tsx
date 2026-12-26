@@ -17,7 +17,7 @@ import { findOption, optionKey } from "@/lib/trip-options";
 
 import { optionsHref, tripOptions } from "../../../trip-data";
 
-export const metadata: Metadata = { title: "Trip details – Pira Plete" };
+export const metadata: Metadata = { title: "Trip details – KomyuTac" };
 
 // Like the route pages: every listed page is prerendered, and the page reads
 // its address outside a Suspense boundary on purpose, so a route that
