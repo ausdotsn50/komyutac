@@ -36,8 +36,11 @@ Each route goes through every step with its own documents. No route takes its st
 2. Add the last km of its two directions together, and compare the total with the length in the route plan.
 3. If they differ by 2 km or less, write the difference as a flag on the route and continue.
 4. If they differ by more than 2 km, park the route.
+5. Write the route's proposed `STREETS`, `PLACES` and `GUIDE_ROUTES` entries in `exclude/drafts/route-<n>-preflight.json`, and run `pnpm data:preflight <n> exclude/drafts/route-<n>-preflight.json`. The command draws the road in memory and runs T8, T10 and T11 on it. T11 compares only the landmarks that already have a pin, such as a place that another route shares. It writes nothing.
 
 If a route has several guides for one vehicle type, use the one whose landmarks are on the streets of the route plan. If two guides for one vehicle type list the same landmarks and km, use either one. The fare check compares the other. If a route has no guide, it stays in the list with no fare, and these steps end here.
+
+Step 1 ends on the preflight result. If a check fails, the result names the street, the length or the stretch, and the route is blocked on that check. If fewer than two landmarks have a pin, T11 is "not checked". This result is not a pass: the build checks T11 again in step 5. If no check fails, the route goes on.
 
 ### 2. Draw the road (agent)
 

@@ -22,7 +22,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-import { outboundStartKm } from "./guide-loop.mts";
+import { type GuideStop, guideLoop, outboundStartKm } from "./guide-loop.mts";
 import { guidePlaceId } from "./guide-places.mts";
 import { GUIDE_ROUTES } from "./guide-routes.mts";
 import {
@@ -120,14 +120,6 @@ type Guide = {
   lptrp_no: number | null;
   directions: { printed_name: string; rows: GuideRow[] }[];
 };
-type GuideStop = {
-  lptrp_no: number;
-  place_id: string;
-  chainage_km: number;
-  printed_direction: Direction;
-  printed_km: number;
-  matrix_plate: string;
-};
 type PinSource = "manual" | "draft";
 
 const guides = (readJson(GUIDES_FILE) as { guides: Guide[] }).guides;
@@ -152,53 +144,6 @@ const guideNames = new Map<string, Set<string>>();
 /** A route's guide landmark as its place ID, with the route's own spellings. */
 const placeIdOn = (lptrpNo: number, landmark: string) =>
   guidePlaceId(landmark.normalize("NFC"), GUIDE_ROUTES[lptrpNo]?.placeIds);
-
-/**
- * A guide's two directions as one loop from km 0, the start of `inbound`.
- * Undefined when the guide has no such direction, or when outbound doesn't
- * pass where inbound ends.
- */
-function guideLoop(
-  guide: Guide,
-  inbound: number,
-  lptrpNo: number,
-): { circuitKm: number; stops: GuideStop[] } | undefined {
-  const inRows = guide.directions[inbound]?.rows ?? [];
-  const outRows = guide.directions[1 - inbound]?.rows ?? [];
-  if (inRows.length === 0 || outRows.length === 0) return undefined;
-  // Inbound starts at the LPTRP terminal end, which is km 0 of the loop.
-  // Outbound starts where inbound ends, or before it where the two overlap
-  // downtown (ADR 0028).
-  const outStart = outboundStartKm(
-    inRows,
-    outRows,
-    GUIDE_ROUTES[lptrpNo]?.placeIds,
-  );
-  if (outStart === undefined) return undefined;
-  const circuitKm = Number((outStart + outRows.at(-1)!.km).toFixed(3));
-  const stops: GuideStop[] = [];
-  for (const [direction, rows] of [
-    ["inbound", inRows],
-    ["outbound", outRows],
-  ] as const) {
-    const start = direction === "inbound" ? 0 : outStart;
-    // A direction's last row is a row of the other direction: a terminal is
-    // printed twice, and the stop keeps the other direction's row. Where the
-    // two overlap downtown, that row is not km 0 (route 3's Savemore).
-    for (const row of rows.slice(0, -1)) {
-      stops.push({
-        lptrp_no: lptrpNo,
-        place_id: placeIdOn(lptrpNo, row.landmark),
-        chainage_km: Number(((start + row.km) % circuitKm).toFixed(3)),
-        printed_direction: direction,
-        printed_km: row.km,
-        matrix_plate: guide.plate ?? "",
-      });
-    }
-  }
-  stops.sort((a, b) => a.chainage_km - b.chainage_km);
-  return { circuitKm, stops };
-}
 
 /** "Savemore at km 7 (outbound)", to name a stop in a problem. */
 const stopWords = (stop: GuideStop) =>
@@ -258,7 +203,7 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
       `route ${lptrpNo}: outbound doesn't end where inbound starts`,
     );
   }
-  const loop = guideLoop(guide, config.inbound, lptrpNo);
+  const loop = guideLoop(guide, config.inbound, lptrpNo, config.placeIds);
   if (!loop) {
     // Already a problem above when outbound misses where inbound ends.
     if (passesEnd) {
@@ -291,7 +236,9 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
       ({ rows }) => rows[0] && placeIdOn(lptrpNo, rows[0].landmark) === startId,
     );
     const otherLoop =
-      otherInbound === -1 ? undefined : guideLoop(other, otherInbound, lptrpNo);
+      otherInbound === -1
+        ? undefined
+        : guideLoop(other, otherInbound, lptrpNo, config.placeIds);
     const name = `route ${lptrpNo}: guide ${other.plate} (${other.vehicle_class})`;
     if (!otherLoop) {
       problems.push(`${name} has no direction that starts at ${startId}`);

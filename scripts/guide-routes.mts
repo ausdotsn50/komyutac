@@ -34,17 +34,16 @@
 // drafted like any other landmark's.
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
 type CrossedStreet = { street: string; nth: number };
-export const GUIDE_ROUTES: Record<
-  number,
-  {
-    guides: { file: string; page: number }[];
-    inbound: 0 | 1;
-    shortStretches?: ShortStretch[];
-    sameRoads?: string[][];
-    crossedStreets?: CrossedStreet[];
-    placeIds?: Record<string, string>;
-  }
-> = {
+/** One route's entry: its guides and what the line checks take as written. */
+export type GuideRoute = {
+  guides: { file: string; page: number }[];
+  inbound: 0 | 1;
+  shortStretches?: ShortStretch[];
+  sameRoads?: string[][];
+  crossedStreets?: CrossedStreet[];
+  placeIds?: Record<string, string>;
+};
+export const GUIDE_ROUTES: Record<number, GuideRoute> = {
   // Both guides print the same landmarks and km ("Abucay to Kassel").
   1: {
     guides: [

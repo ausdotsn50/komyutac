@@ -10,6 +10,7 @@ The source files are local only. Most scripts take their folder as an argument, 
 
 A route goes through two stages (ADR 0025). In research, one agent for each route writes only `exclude/drafts/route-<n>-*` files and runs none of the commands below that write `data/` or `scripts/`. Several routes can be in research at the same time. In the build, one route at a time, an agent adds the route to the tables and runs the commands. The build ends with `exclude/drafts/route-<n>-final-check.md`, for the one final check by a person. After that check, the agent writes the results into the landmark list and the pins file, runs `pnpm data:routes`, and traces again with `--checked-by-eye`.
 
+- `pnpm data:preflight <n> [<draft>]` runs T8, T10 and T11 on the road of the route, drawn in memory from its streets (step 1 of the SOP). It writes nothing, so research can run it. See "The preflight" below.
 - `pnpm data:draw-road <n> <drafts>` draws the road of the route along the streets of the route plan, with no landmarks. For a new route, run `pnpm data:routes` first, to get its fare guide total. See "The road" below.
 - `pnpm data:draft-pins <n> <sources> <drafts>` drafts a pin for each fare-guide landmark that has no pin yet (ADR 0018). The route must be in the script's `ROUTE_GUIDES` table. The pins go on the road in `<drafts>/route-<n>-lptrp.geojson`, and the script stops when that file does not exist. A draft from an OpenStreetMap place, such as a place with the same name, a hint or the terminal, goes on the point of the road nearest to the place (ADR 0024). Open the link in `<drafts>/route-<n>-review-url.txt` to see the drafts. It also adds each draft to the landmark list of the route. A landmark that already has an accepted pin gets no draft: a pin in `data/places.json`, or one in the pins file of a route in `GUIDE_ROUTES`. See "The landmark list" below.
 - Accepted pins go in `<sources>/route-<n>-pins.geojson`. Keep the `id` of each pin. An accepted pin always wins over a draft. Each one also needs its source in the landmark list.
@@ -52,6 +53,26 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026 and ADR 
 - On a rotonda, `pnpm data:trace` names a piece by the rotonda only when `STREETS` lists the rotonda's name. Otherwise the piece keeps the name of its exit road.
 - For each limit that a route is over, `pnpm data:status` prints the difference and how many km are over the limit.
 - A landmark with no pin gets a stand-in pin: the point of the line at its km, between the pinned landmarks either side. The app uses it only to find a wrong-way trip and its walk, and to end the stretch of a ride that the map draws. `pnpm data:status` prints each stand-in pin with its position, for a check by eye. A route with no pinned landmark has no stand-in pins, so it fails T11.
+
+## The preflight
+
+`pnpm data:preflight 7` runs the line checks T8, T10 and T11 on the road of route 7 before the route is built. It draws the road as `pnpm data:draw-road` does, but keeps it in memory. It compares the road with the route plan and with the first fare guide of the route.
+
+- Without a draft, it reads the route's entries in `STREETS` and `PLACES` in `scripts/route-streets.mts`, and in `GUIDE_ROUTES` in `scripts/guide-routes.mts`.
+- In research, write the proposed entries in a draft file, such as `exclude/drafts/route-4-preflight.json`, and give its path: `pnpm data:preflight 4 exclude/drafts/route-4-preflight.json`. Each part has the shape of the route's entry in its table. A part that is left out comes from the table. The draft's `PLACES` are added to the table's.
+
+```json
+{
+  "STREETS": { "Real Street": [], "Sabang Road": ["Mendiola Boulevard"] },
+  "PLACES": { "Cabalawan": [124.957828, 11.298307] },
+  "GUIDE_ROUTES": { "guides": [{ "file": "modern", "page": 2 }], "inbound": 1 }
+}
+```
+
+- It reads the route plan and the pins from `data/`, the guide from `exclude/docs/data-sources/fare-matrices/guides.json`, and the roads from `public/map/tacloban.pmtiles`.
+- T11 compares only the landmarks that already have a pin in `data/places.json`. A landmark with no pin is left out, because research comes before the pins.
+- If fewer than two landmarks have a pin, T11 is "not checked". This result is not a pass. The build checks T11 again on the final line, where a route with no pinned landmark fails.
+- It prints each check as passed, failed or not checked, with the street, the length or the stretch that fails. If a check fails, or if the road cannot be drawn, it exits with 1. A "not checked" T11 alone exits with 0, and the last line names it. It writes nothing.
 
 ## The road
 
