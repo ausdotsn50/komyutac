@@ -48,8 +48,7 @@
       "The LTFRB fare guide (plate HVU734) gives a 12 km circuit; the LPTRP gives 10.73 km.",
       "The LTFRB fare guide (plate HVU734) gives 3 km from km 9 to km 12; the LPTRP's streets give 1.73 km. The guide's km and fares are kept as printed (ADR 0026).",
       "The LPTRP names one road on the map \"Luzon Avenue Extension\", \"Entrance Road\", and \"Kassel City Entrance Road\". The line checks take them as one street (ADR 0027).",
-      "The line only crosses \"Montilla Street\" where the LPTRP lists it for the first time. T8 leaves that listing out (ADR 0027).",
-      "The line only crosses \"Naga-naga Highway\" where the LPTRP lists it for the first time. T8 leaves that listing out (ADR 0027)."
+      "The line only crosses \"Montilla Street\" where the LPTRP lists it for the first time. T8 leaves that listing out (ADR 0027)."
     ],
     "short_stretches": [
       {
@@ -68,10 +67,6 @@
     "crossed_streets": [
       {
         "street": "Montilla Street",
-        "nth": 1
-      },
-      {
-        "street": "Naga-naga Highway",
         "nth": 1
       }
     ]

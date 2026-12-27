@@ -62,14 +62,8 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       ["Luzon Avenue Extension", "Entrance Road", "Kassel City Entrance Road"],
     ],
     // On the way out, the line only crosses Montilla Street from Luzon
-    // Avenue Extension to Entrance Road, which are one road. On the way in,
-    // it only passes the Naga-Naga Rotonda (the LPTRP's Naga-naga Highway) at
-    // one node, where Maharlika Highway meets the ring and Anibong Road
-    // leaves it.
-    crossedStreets: [
-      { street: "Montilla Street", nth: 1 },
-      { street: "Naga-naga Highway", nth: 1 },
-    ],
+    // Avenue Extension to Entrance Road, which are one road.
+    crossedStreets: [{ street: "Montilla Street", nth: 1 }],
   },
   // Traditional pages 23 (AXA9498) and 29 (900807) print the same landmarks,
   // km and fares: the route takes p. 23, and the fare check compares p. 29.

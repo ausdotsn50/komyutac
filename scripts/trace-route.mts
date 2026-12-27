@@ -17,7 +17,9 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-import { lptrpNameOf, STREETS } from "./route-streets.mts";
+import { namePieces, type RouterStep } from "./line-pieces.mts";
+import { readRoads } from "./map-roads.mts";
+import { STREETS } from "./route-streets.mts";
 
 const OSRM = "https://router.project-osrm.org/route/v1/driving";
 
@@ -42,24 +44,15 @@ const SIMPLIFY_M = 5;
 type Position = [lng: number, lat: number];
 type Via = { after_km: number; lat: number; lng: number; note?: string };
 type Waypoint = { label: string; km?: number; position: Position };
-type OsrmStep = {
-  name: string;
-  ref?: string;
-  /** On the step that takes a rotonda: the rotonda's name, when it has one. */
-  rotary_name?: string;
-  distance: number;
-  geometry: { coordinates: Position[] };
-};
 type OsrmRoute = {
   code: string;
   message?: string;
   routes: {
     distance: number;
-    legs: { distance: number; steps: OsrmStep[] }[];
+    legs: { distance: number; steps: RouterStep[] }[];
   }[];
   waypoints: { name: string; distance: number; location: Position }[];
 };
-type Piece = { osm: string; lptrp: string | null; coordinates: Position[] };
 
 const args = process.argv.slice(2);
 const lptrpNo = Number(args[0]);
@@ -240,30 +233,13 @@ const round = ([lng, lat]: Position): Position => [
 
 // ---------- streets, with their LPTRP names ----------
 
-// One piece per run of steps on the same road, joined end to end.
-const pieces: Piece[] = [];
-for (const step of osrmRoute.legs.flatMap((leg) => leg.steps)) {
-  const coordinates = step.geometry.coordinates;
-  if (step.distance === 0 || coordinates.length < 2) continue;
-  // On a rotonda the step is named by the exit road. Where STREETS lists the
-  // rotonda's own name (route 1's Naga-Naga Rotonda), the piece takes it;
-  // elsewhere it stays the exit road's, so other routes' lines don't change.
-  const rotary =
-    step.rotary_name && lptrpNameOf(streetNames, step.rotary_name) !== null
-      ? step.rotary_name
-      : undefined;
-  const osm = rotary || step.name || step.ref || "";
-  const last = pieces.at(-1);
-  if (last && last.osm === osm) {
-    last.coordinates.push(...coordinates.slice(1));
-  } else {
-    pieces.push({
-      osm,
-      lptrp: lptrpNameOf(streetNames, osm),
-      coordinates: [...coordinates],
-    });
-  }
-}
+// One piece per run on the same road. The roads of our own street map name
+// what the router leaves out (scripts/line-pieces.mts).
+const pieces = namePieces(
+  osrmRoute.legs,
+  streetNames,
+  await readRoads(path.join(process.cwd(), "public/map/tacloban.pmtiles")),
+);
 
 // Each piece simplified on its own, so the street boundaries stay exact.
 const simplified = pieces.map((piece) => ({
