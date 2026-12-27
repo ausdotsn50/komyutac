@@ -31,6 +31,7 @@ import {
   pinProblems,
   readLandmarkLists,
 } from "./landmark-list.mts";
+import { passedPlaces, PLACES } from "./route-streets.mts";
 
 const LPTRP_FILE = "lptrp-2024-035-routes.json";
 
@@ -457,6 +458,7 @@ function guideRouteRecord(
   const shortStretches = GUIDE_ROUTES[entry.lptrp_no]?.shortStretches ?? [];
   const sameRoads = GUIDE_ROUTES[entry.lptrp_no]?.sameRoads ?? [];
   const crossedStreets = GUIDE_ROUTES[entry.lptrp_no]?.crossedStreets ?? [];
+  const placesPassed = passedPlaces(streets, PLACES);
   const quoted = (names: string[]) =>
     names
       .map((name, i) => `${i === names.length - 1 ? "and " : ""}"${name}"`)
@@ -511,6 +513,7 @@ function guideRouteRecord(
         : undefined,
     same_roads: sameRoads.length > 0 ? sameRoads : undefined,
     crossed_streets: crossedStreets.length > 0 ? crossedStreets : undefined,
+    passed_places: placesPassed.length > 0 ? placesPassed : undefined,
   };
 }
 

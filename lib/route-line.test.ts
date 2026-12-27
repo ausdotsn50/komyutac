@@ -329,6 +329,43 @@ describe("lineProblems with same roads, crossed streets and the terminal's stree
   });
 });
 
+// ADR 0029: a place listed between the terminals is a point of the line. The
+// fixture's Real Street now goes in to a terminal and comes out again.
+describe("lineProblems with a place between the terminals", () => {
+  const throughTerminal =
+    (lng: number, named = true) =>
+    (raw: ReturnType<typeof completeDataset>) => {
+      const sequence = [...route7.street_sequence];
+      sequence.splice(3, 0, "Old Terminal", "Real Street");
+      raw.routes = [
+        {
+          ...route7,
+          street_sequence: sequence,
+          ...(named && {
+            passed_places: [{ name: "Old Terminal", lat: 11.2213, lng }],
+          }),
+        },
+      ];
+    };
+
+  it("passes a line that goes through the place, and counts the street either side once", () => {
+    expect(problemsWith(throughTerminal(125.0016))).toEqual([]);
+  });
+
+  it("fails T8 when the line stays away from the place", () => {
+    const problems = problemsWith(throughTerminal(125.0036));
+    expect(problems).toEqual([
+      "T8: the line doesn't pass Old Terminal, which the LPTRP lists on the way: it stays 196 m away (the limit is 50 m)",
+    ]);
+  });
+
+  it("still takes a place with no position as a street", () => {
+    expect(problemsWith(throughTerminal(125.0016, false))[0]).toMatch(
+      /^T8: the line runs .* → Real Street → Old Terminal → Real Street → /,
+    );
+  });
+});
+
 describe("roadSequence", () => {
   it("keeps the terminals, maps each same road, drops a crossed listing and counts a road in a row once", () => {
     expect(

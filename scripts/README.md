@@ -31,7 +31,7 @@ A route needs six parts to show in production:
 - a fare guide whose vehicle type has a fare period
 - no draft pins
 
-The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026 and ADR 0027):
+The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026, ADR 0027 and ADR 0029):
 
 | Check  | What it compares                                                                | Limit             |
 | ------ | ------------------------------------------------------------------------------- | ----------------- |
@@ -49,6 +49,7 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026 and ADR 
 - A guide's way out starts where its way in ends. Where the way out starts earlier and passes that place later (route 3: Gomez St Junction, then Savemore at its km 1), it starts that many km before, so the shared km count once (ADR 0028). The route builder, the pin drafts and the fare check share `outboundStartKm` in `scripts/guide-loop.mts`.
 - A same road (ADR 0027) is two or more route plan names for one road on the map. Name it in `GUIDE_ROUTES`, first name first: `sameRoads: [["Luzon Avenue Extension", "Entrance Road", "Kassel City Entrance Road"]]`. T8 and T9 then take each name as the first one. `STREETS` in `scripts/route-streets.mts` needs only that first name, with the map's names for the road.
 - A crossed street (ADR 0027) is a listing that the line only crosses at a junction. Name it by its number among that street's listings between the terminals: `crossedStreets: [{ street: "Montilla Street", nth: 1 }]`. T8 and T9 leave that listing out. `pnpm data:routes` writes a flag for each same road and crossed street, and `pnpm data:status` prints it. Never name one to pass a check.
+- A passed place (ADR 0029) is a place that the route plan lists between the terminals, such as "New Bus Terminal" on route 4. Give its position in `PLACES` in `scripts/route-streets.mts`. T8 leaves it out of the street order, and fails when the line stays more than 50 m from it. `pnpm data:routes` writes it into the route. A place with no position in `PLACES` still counts as a street, so T8 reports it.
 - The map street that the route plan names the terminal by, such as Mindanao Drive for "Kassel City Mindanao Drive", can start and end the line at any length. Away from the ends, the 0.15 km limit holds.
 - On a rotonda, `pnpm data:trace` names a piece by the rotonda only when `STREETS` lists the rotonda's name. Otherwise the piece keeps the name of its exit road.
 - For each limit that a route is over, `pnpm data:status` prints the difference and how many km are over the limit.

@@ -124,6 +124,26 @@ describe("preflight", () => {
     ]);
   });
 
+  it("takes a place between the terminals as a point, not a street", () => {
+    const { checks } = preflight({
+      ...passing,
+      route: {
+        ...route,
+        street_sequence: [
+          "Terminal",
+          "Long Road",
+          "Bus Station",
+          "Long Road",
+          "Loop Street",
+          "Long Road",
+          "Terminal",
+        ],
+      },
+      places: { ...passing.places, "Bus Station": at(1000, 0) },
+    });
+    expect(checks[0]).toEqual({ test: "T8", result: "passed", problems: [] });
+  });
+
   it("fails T10 and names the lengths when the road is too long for both documents", () => {
     // The route plan and the guide both give 7 km; the road is 8 km.
     const shorter = {

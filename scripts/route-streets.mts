@@ -167,6 +167,24 @@ export function lptrpNameOf(
   return null;
 }
 
+/** A place that the route plan lists between its terminals (ADR 0029). */
+type PassedPlace = { name: string; lat: number; lng: number };
+
+/**
+ * The places that a street sequence names between its two terminals, such as
+ * the New Bus Terminal on route 4, each once. One with no position in
+ * `places` is left out, so T8 still reports it.
+ */
+export function passedPlaces(
+  sequence: readonly string[],
+  places: Readonly<Record<string, readonly [lng: number, lat: number]>>,
+): PassedPlace[] {
+  return [...new Set(sequence.slice(1, -1))].flatMap((name) => {
+    const position = places[name];
+    return position ? [{ name, lat: position[1], lng: position[0] }] : [];
+  });
+}
+
 /**
  * Where the places of the route plan are, [longitude, latitude]. Each one
  * comes from the map, never from the km of a landmark.

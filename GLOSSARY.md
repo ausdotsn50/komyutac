@@ -36,6 +36,10 @@ _Avoid_: Alias, which suggests the names are interchangeable everywhere
 A street that the **route plan** lists at a place where the **route line** only crosses it at a junction. The line checks leave that one listing out, and the route carries a flag (ADR 0027).
 _Avoid_: Skipped street
 
+**Passed place**:
+A place that the **route plan** lists between the two terminals of a route, where the units go in and come out again, such as the New Bus Terminal on route 4. The line checks take it as a point that the **route line** must pass, not as a street (ADR 0029).
+_Avoid_: Stop, which is a landmark of the fare guide
+
 **Rate**:
 The price that LTFRB sets for one **vehicle type** from a start date: a base fare for the first 4 km, then an amount for each km. A **fare guide** gives the km, and the rate turns them into pesos.
 _Avoid_: Fare table, which is the printed list of fares at one rate

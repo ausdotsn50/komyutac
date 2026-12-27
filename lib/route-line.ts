@@ -1,21 +1,24 @@
 // A route line (data/lines) checked against the route plan (LPTRP) and the
 // fare guide, T8 to T11. A route only counts as complete when its line passes:
 //   T8  its streets, in order, are the LPTRP's: names of one road count as one,
-//       a listing the line only crosses is left out, and the terminal's own
-//       street may start and end it
+//       a listing the line only crosses is left out, the terminal's own
+//       street may start and end it, and a place listed between the terminals
+//       is a point it must pass, not a street
 //   T9  the downtown loop runs once, one way, in the LPTRP's order
 //   T10 its length is within 0.5 km of the closer of the two official lengths
 //   T11 from each pinned landmark to the next, it is within 0.2 km of the guide,
 //       and each landmark with no pin has a stand-in pin on it; a short
 //       stretch the route names is within 0.2 km of the LPTRP's streets
-// The limits are in ADR 0021, short stretches in ADR 0026, and same roads and
-// crossed listings in ADR 0027.
+// The limits are in ADR 0021, short stretches in ADR 0026, same roads and
+// crossed listings in ADR 0027, and places between the terminals in ADR 0029.
 import { distanceKm, type LatLng } from "./geo";
 import type { Place, Route, RouteLine, RouteStop } from "./schema";
 import { km, type Km } from "./types";
 
 /** T8: an unlisted link longer than this means the line left the LPTRP streets. */
 export const MAX_UNLISTED_KM = km(0.15);
+/** T8: how far the line may stay from a place the LPTRP lists on the way. */
+export const MAX_PASSED_PLACE_KM = km(0.05);
 /** T10: how far the line's length may be from the closer official length. */
 export const MAX_LENGTH_DIFFERENCE_KM = km(0.5);
 /** T11: how far a stretch between two landmarks may be from the fare guide's. */
@@ -453,7 +456,14 @@ export function lineProblems(
 
   // T8. The street sequence starts and ends at the terminal, a place. A
   // street of the terminal's own may start and end the line.
-  const listed = roadSequence(route).slice(1, -1);
+  // A place in between is left out of the order, so the two listings of the
+  // street either side of it are one run on that street.
+  const passed = new Set(route.passed_places.map((place) => place.name));
+  const listed = collapse(
+    roadSequence(route)
+      .slice(1, -1)
+      .filter((name) => !passed.has(name)),
+  );
   for (const [i, street] of streets.entries()) {
     const lengthKm = street.to_km - street.from_km;
     const atAnEnd = i === 0 || i === streets.length - 1;
@@ -478,6 +488,18 @@ export function lineProblems(
     );
   }
 
+  const wholeKm = lineLengthKm(line);
+  for (const place of route.passed_places) {
+    const nearestKm = kmAlongLine(line, place, 0, wholeKm)!;
+    const [lng, lat] = pointAtKm(line, vertexKms(line), nearestKm);
+    const offKm = distanceKm(place, { lat, lng });
+    if (kmOverLimit(offKm, MAX_PASSED_PLACE_KM) !== undefined) {
+      problems.push(
+        `T8: the line doesn't pass ${place.name}, which the LPTRP lists on the way: it stays ${Math.round(offKm * 1000)} m away (the limit is ${MAX_PASSED_PLACE_KM * 1000} m)`,
+      );
+    }
+  }
+
   // T9. The downtown loop is the streets the LPTRP lists only once, by road;
   // the rest are passed both ways.
   const loop = listed.filter(
@@ -491,7 +513,7 @@ export function lineProblems(
   }
 
   // T10.
-  const lengthKm = lineLengthKm(line);
+  const lengthKm = wholeKm;
   const { source, officialKm, offKm, overKm } = lengthOffOfficial(
     lengthKm,
     route,

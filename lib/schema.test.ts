@@ -202,6 +202,20 @@ describe("RouteSchema", () => {
     ).toContain('"Real Street" is in two same roads');
   });
 
+  it("accepts a passed place between the terminals only, and fills in none", () => {
+    const place = { name: "Real Street", lat: 11.2, lng: 125 };
+    expect(RouteSchema.parse(route7).passed_places).toEqual([]);
+    expect(
+      RouteSchema.parse({ ...route7, passed_places: [place] }).passed_places,
+    ).toEqual([place]);
+    expect(
+      RouteSchema.safeParse({
+        ...route7,
+        passed_places: [{ ...place, name: "Marasbaras-Palo Border" }],
+      }).success,
+    ).toBe(false);
+  });
+
   it("rejects a crossed listing past the street's last listing", () => {
     expect(
       problems(RouteSchema, {

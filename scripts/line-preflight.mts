@@ -8,7 +8,7 @@ import { km } from "../lib/types";
 import { guideLoop, type LoopGuide } from "./guide-loop.mts";
 import type { GuideRoute } from "./guide-routes.mts";
 import { drawRoad, type Position, type Road } from "./route-road.mts";
-import type { StreetNames } from "./route-streets.mts";
+import { passedPlaces, type StreetNames } from "./route-streets.mts";
 
 export type PreflightInput = {
   /** The route's record from the route plan (LPTRP). */
@@ -85,6 +85,7 @@ export function preflight({
     ),
     same_roads: entry.sameRoads ?? [],
     crossed_streets: entry.crossedStreets ?? [],
+    passed_places: passedPlaces(route.street_sequence, places),
   };
   const { coordinates, streets } = drawRoad(roadSequence(built), {
     roads,

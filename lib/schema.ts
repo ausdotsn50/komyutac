@@ -76,6 +76,16 @@ const CrossedStreetSchema = z.strictObject({
 });
 export type CrossedStreet = z.infer<typeof CrossedStreetSchema>;
 
+// A place that the LPTRP lists between its terminals (ADR 0029), such as the
+// New Bus Terminal on route 4: the units go in and come out again. The line
+// must pass through its point; it is never a street.
+const PassedPlaceSchema = z.strictObject({
+  name: text,
+  lat: z.number().min(-90).max(90),
+  lng: z.number().min(-180).max(180),
+});
+export type PassedPlace = z.infer<typeof PassedPlaceSchema>;
+
 // From the LPTRP (LTFRB MC 2024-035), except circuit_km and fare_guides,
 // which come from the LTFRB fare guides and are missing until one is
 // entered. The LPTRP's "PUJ Class 1" or "Class 2" is a vehicle size, not a
@@ -100,6 +110,7 @@ export const RouteSchema = z
     // its first listing (ADR 0027). The line checks take them as one street.
     same_roads: z.array(z.array(text).min(2)).default([]),
     crossed_streets: z.array(CrossedStreetSchema).default([]),
+    passed_places: z.array(PassedPlaceSchema).default([]),
   })
   .superRefine((route, ctx) => {
     // The streets between the two terminals: a same road or a crossed
@@ -132,6 +143,16 @@ export const RouteSchema = z
           code: "custom",
           path: ["crossed_streets", i, "nth"],
           message: `the LPTRP lists "${street}" ${count === 1 ? "once" : `${count} times`} between its terminals, so it has no listing ${nth}`,
+        });
+      }
+    });
+
+    route.passed_places.forEach(({ name }, i) => {
+      if (!listed.includes(name)) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["passed_places", i, "name"],
+          message: `"${name}" is not listed between the LPTRP's terminals`,
         });
       }
     });
