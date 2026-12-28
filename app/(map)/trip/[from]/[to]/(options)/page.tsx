@@ -17,27 +17,26 @@ import { faresDiffer } from "@/lib/trip-options";
 import {
   detailsHref,
   isKnownPlace,
-  landmarkPairs,
+  sampleTrips,
   searchHref,
   shownRoutes,
   tripOptions,
   type Ride,
 } from "../../../trip-data";
 
-// Landmark pairs are prerendered; a trip from any other place on the map is
-// worked out on its first visit, so the page reads its address outside a
+// A few trips are prerendered; every other one is worked out on its first
+// visit and kept for the next, so the page reads its address outside a
 // Suspense boundary on purpose: nothing to show instantly anyway.
 export const instant = false;
 
 /**
- * Every pair of landmarks. Pairs no shown route serves, the same place twice
- * included, reach notFound() while prerendering, so they're served as real
- * 404s. An id that isn't a landmark or a place on the map can't be listed here:
- * it gets the not-found page with noindex, but a 200 status, because the page
- * has already started streaming.
+ * A sample, one trip for each route: a page for every pair of landmarks made
+ * the build longer than the host allows. A trip that isn't listed and that no
+ * shown route serves gets the not-found page with noindex, but a 200 status,
+ * because the page has already started streaming.
  */
 export function generateStaticParams() {
-  return landmarkPairs();
+  return sampleTrips();
 }
 
 /**

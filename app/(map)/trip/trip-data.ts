@@ -27,15 +27,22 @@ import { SHOWN_ROUTES } from "@/lib/shown-routes";
 export const shownRoutes = () => routeRepository.listRoutes(SHOWN_ROUTES);
 
 /**
- * Every pair of landmarks on every route in data/, complete or not, so the
- * list is never empty (Cache Components needs at least one).
+ * One trip for each route in data/ with stops, complete or not, so the list
+ * is never empty (Cache Components needs at least one): from its first stop
+ * to the next different one. Only a sample, because every pair of landmarks
+ * was over 21,000 pages with 18 routes, too many to build.
  */
-export function landmarkPairs() {
-  const all = searchLandmarks(
-    routeRepository,
-    routeRepository.listRoutes({ includeIncomplete: true }),
-  );
-  return all.flatMap((from) => all.map((to) => ({ from: from.id, to: to.id })));
+export function sampleTrips() {
+  return routeRepository
+    .listRoutes({ includeIncomplete: true })
+    .flatMap((route) => {
+      const ids = routeRepository
+        .routeStops(route)
+        .map((stop) => stop.place_id);
+      const from = ids[0];
+      const to = ids.find((id) => id !== from);
+      return from && to ? [{ from, to }] : [];
+    });
 }
 
 /**
