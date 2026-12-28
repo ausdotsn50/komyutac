@@ -1031,6 +1031,47 @@ export const nonAirconGuide11: FareGuide = {
   ],
 };
 
+export const airconGuide4: FareGuide = {
+  plate: "NER3680",
+  lptrp_no: 4,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Budhist Temple", "14.00", "11.25"],
+        [2, "Star Oil", "14.00", "11.25"],
+        [3, "EP Fuels", "14.00", "11.25"],
+        [4, "Quick Trip Gas Station", "14.00", "11.25"],
+        [5, "SOS Children's Village", "16.20", "13.00"],
+        [6, "Villa Cesar Townhomes", "18.50", "14.75"],
+        [7, "Moderna Hardware Warehouse", "20.50", "16.50"],
+        [8, "Virgen de la Candelaria Mission Station", "22.75", "18.25"],
+        [9, "San Juanico Bridge Junction", "25.00", "20.00"],
+        [10, "Cabalawan", "27.25", "21.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Cabalawan", "0.00", "0.00"],
+        [1, "San Juanico Bridge Junction", "14.00", "11.25"],
+        [2, "Virgen de la Candelaria Mission Station", "14.00", "11.25"],
+        [3, "Moderna Hardware Warehouse", "14.00", "11.25"],
+        [4, "Villa Cesar Townhomes", "14.00", "11.25"],
+        [5, "SOS Children's Village", "16.25", "13.00"],
+        [6, "Quick Trip Gas Station", "18.50", "14.75"],
+        [7, "EP Fuels", "20.50", "16.50"],
+        [8, "Star Oil", "22.75", "18.25"],
+        [9, "Tacloban Budhist Temple", "25.00", "20.00"],
+        [10, "Bo's Coffee (Avenida - Veteranos Ave.)", "27.25", "21.75"],
+        [11, "Ritz Tower de Leyte", "29.50", "23.50"],
+        [12, "Savemore", "31.50", "25.25"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -1072,4 +1113,5 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...guide11, file: "traditional", page: 15 },
   { ...airconGuide11, file: "modern", page: 4 },
   { ...nonAirconGuide11, file: "non-aircon-modern", page: 2 },
+  { ...airconGuide4, file: "modern", page: 2 },
 ];

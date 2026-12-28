@@ -57,6 +57,21 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     // Street to Paterno Street, which the map calls Athletic Road.
     "Msgr. Gonzaga Avenue": ["Athletic Road"],
   },
+  4: {
+    // OpenStreetMap leaves "City" out of the name of the road north of the
+    // Cabalawan Rotonda. To check by eye, as the other names here.
+    "Tacloban City-Babatngon Road": ["Tacloban-Babatngon Road"],
+    "Maharlika Highway": [],
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+    "Cong. Mate Avenue": ["Congressman Artemio Mate Avenue"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Anibong Road": [],
+  },
   5: {
     "Caibaan Road": [],
     // From Crossing Caibaan to Maharlika Highway by the Picas Triangle, the
@@ -297,6 +312,8 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   "Marasbaras-Palo Border": [125.003327, 11.19008],
   // OpenStreetMap's Santa Elena Barangay Hall.
   "Sta. Elena": [124.93657, 11.34117],
+  // OpenStreetMap's Cabalawan Barangay Hall.
+  Cabalawan: [124.957828, 11.298307],
   // OpenStreetMap's label for Palanog village. The exact terminal is a question
   // for acceptance testing.
   Palanog: [124.94931, 11.25429],

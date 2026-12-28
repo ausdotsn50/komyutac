@@ -71,6 +71,24 @@ export type GuideRoute = {
   placeIds?: RoutePlaceIds;
 };
 export const GUIDE_ROUTES: Record<number, GuideRoute> = {
+  // The LPTRP's streets hold 24.04 km, 1.51 km more than its length. The
+  // maintainer named this route for acceptance testing on 2026-12-28 (#71).
+  4: {
+    guides: [{ file: "modern", page: 2 }],
+    inbound: 1,
+    planDecides: true,
+    // As on route 16: the temple, the stretches by Star Oil, by Sergio Osmeña
+    // Avenue and by Magsaysay Boulevard. The barangay hall is 0.68 km from the
+    // Cabalawan Rotonda, and the guide says 1 km.
+    leftOut: [9],
+    shortStretches: [
+      { fromKm: 0, toKm: 1, roadKm: 0.68 },
+      { fromKm: 5, toKm: 10, roadKm: 6.32 },
+      { fromKm: 11, toKm: 12, roadKm: 2.29 },
+      { fromKm: 13, toKm: 17, roadKm: 4.14 },
+      { fromKm: 21, toKm: 22, roadKm: 0.68 },
+    ],
+  },
   // Both guides print the same landmarks and km ("Abucay to Kassel").
   1: {
     guides: [

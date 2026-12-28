@@ -154,6 +154,7 @@
     "lptrp_mode": "PUJ Class 2",
     "authorized_units": 41,
     "official_length_km": 22.53,
+    "plan_decides": true,
     "street_sequence": [
       "Cabalawan",
       "Tacloban City-Babatngon Road",
@@ -174,8 +175,62 @@
       "Tacloban City-Babatngon Road",
       "Cabalawan"
     ],
-    "fare_guides": [],
-    "flags": []
+    "circuit_km": 22,
+    "fare_guides": [
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "NER3680",
+        "case_no": "VIII-2020-0296"
+      }
+    ],
+    "flags": [
+      "The LTFRB fare guide (plate NER3680) gives a 22 km circuit; the LPTRP gives 22.53 km. The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate NER3680) gives 1 km from km 0 to km 1; the LPTRP's streets give 0.68 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate NER3680) gives 5 km from km 5 to km 10; the LPTRP's streets give 6.32 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate NER3680) gives 1 km from km 11 to km 12; the LPTRP's streets give 2.29 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate NER3680) gives 4 km from km 13 to km 17; the LPTRP's streets give 4.14 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate NER3680) gives 1 km from km 21 to km 22; the LPTRP's streets give 0.68 km. The guide's km and fares are kept as printed (ADR 0026)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 1,
+        "road_km": 0.68
+      },
+      {
+        "from_km": 5,
+        "to_km": 10,
+        "road_km": 6.32
+      },
+      {
+        "from_km": 11,
+        "to_km": 12,
+        "road_km": 2.29
+      },
+      {
+        "from_km": 13,
+        "to_km": 17,
+        "road_km": 4.14
+      },
+      {
+        "from_km": 21,
+        "to_km": 22,
+        "road_km": 0.68
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "New Bus Terminal",
+        "lat": 11.23905,
+        "lng": 124.98785
+      }
+    ],
+    "left_out_stops": [
+      {
+        "landmark": "Tacloban Budhist Temple",
+        "km": 9
+      }
+    ]
   },
   {
     "lptrp_no": 5,

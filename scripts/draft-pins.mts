@@ -110,6 +110,32 @@ const JUAN_LUNA_CORNER: { position: Position; note: string } = {
   note: "The point of Real Street nearest to Juan Luna Street on public/map/tacloban.pmtiles",
 };
 
+// Routes 4 and 16 print these landmarks at the same km from Savemore.
+// OpenStreetMap places that are probably the guide's landmark, but whose names
+// don't match by the script's rule. Drafts like the rest.
+const MODERN_HINTS: Record<string, { position: Position; note: string }> = {
+  "Tacloban Budhist Temple": {
+    position: [124.993823, 11.248387],
+    note: "OpenStreetMap Tacloban Buddhist Temple (way/900289137) on Anibong Road",
+  },
+  "Quick Trip Gas Station": {
+    position: [124.976099, 11.251533],
+    note: "OpenStreetMap QuickTrip (way/821389587) on Maharlika Highway",
+  },
+  "Star Oil": {
+    position: [124.979168, 11.248421],
+    note: "OpenStreetMap Star Oil (node/3925480354) on Maharlika Highway, not at its km in the guide",
+  },
+  "Bo's Coffee (Avenida - Veteranos Ave.)": {
+    position: [125.000127, 11.241957],
+    note: "OpenStreetMap Bo's Coffee (node/10904530114) on Avenida Veteranos",
+  },
+  "Ritz Tower de Leyte": {
+    position: [125.006481, 11.241347],
+    note: "OpenStreetMap Ritz Tower (way/217730671) by Real Street",
+  },
+};
+
 // Which guide each route takes (ADR 0017), and which of its two printed
 // directions runs from the terminal to downtown (inbound).
 export const ROUTE_GUIDES: Record<
@@ -225,6 +251,13 @@ export const ROUTE_GUIDES: Record<
         note: "OpenStreetMap St. Roch the Healer Parish (way/993731349) on Manlurip Road",
       },
     },
+  },
+  4: {
+    file: "modern",
+    page: 2,
+    inbound: 1,
+    terminal: PLACES["Cabalawan"]!,
+    hints: { ...NORTH_HINTS, ...MODERN_HINTS },
   },
   5: {
     file: "traditional",
@@ -406,32 +439,11 @@ export const ROUTE_GUIDES: Record<
     page: 1,
     inbound: 1,
     terminal: PLACES["Palanog"]!,
-    // OpenStreetMap places that are probably the guide's landmark, but whose
-    // names don't match by the script's rule. Drafts like the rest.
     hints: {
-      "Tacloban Budhist Temple": {
-        position: [124.993823, 11.248387],
-        note: "OpenStreetMap Tacloban Buddhist Temple (way/900289137) on Anibong Road",
-      },
+      ...MODERN_HINTS,
       "Holy Cross Memorial Gardens": {
         position: [124.961058, 11.253672],
         note: "OpenStreetMap Holy Cross (node/12963631399), by the road from Maharlika Highway to Palanog",
-      },
-      "Quick Trip Gas Station": {
-        position: [124.976099, 11.251533],
-        note: "OpenStreetMap QuickTrip (way/821389587) on Maharlika Highway",
-      },
-      "Star Oil": {
-        position: [124.979168, 11.248421],
-        note: "OpenStreetMap Star Oil (node/3925480354) on Maharlika Highway, not at its km in the guide",
-      },
-      "Bo's Coffee (Avenida - Veteranos Ave.)": {
-        position: [125.000127, 11.241957],
-        note: "OpenStreetMap Bo's Coffee (node/10904530114) on Avenida Veteranos",
-      },
-      "Ritz Tower de Leyte": {
-        position: [125.006481, 11.241347],
-        note: "OpenStreetMap Ritz Tower (way/217730671) by Real Street",
       },
     },
   },
