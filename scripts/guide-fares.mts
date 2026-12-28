@@ -180,14 +180,19 @@ type GuideStop = Pick<
  * (`placeIds` in `GUIDE_ROUTES`). Without them, every landmark takes its
  * shared place ID.
  */
-type GuideOfRoute = { guide: FareGuide; routePlaceIds?: RoutePlaceIds };
+type GuideOfRoute = {
+  guide: FareGuide;
+  routePlaceIds?: RoutePlaceIds;
+  /** The km of the stops that the route leaves out (ADR 0034). */
+  leftOut?: readonly number[];
+};
 
 /**
  * The guide's two directions as one loop from km 0, starting at the place
  * where the route starts. Undefined when no direction starts there.
  */
 function guideLoop(
-  { guide, routePlaceIds }: GuideOfRoute,
+  { guide, routePlaceIds, leftOut = [] }: GuideOfRoute,
   startPlaceId: string | undefined,
 ) {
   const placeOf = (landmark: string) => guidePlaceId(landmark, routePlaceIds);
@@ -222,7 +227,7 @@ function guideLoop(
     stops: [
       ...stopsOf(inbound, "inbound", 0),
       ...stopsOf(outbound, "outbound", outboundKm),
-    ],
+    ].filter((stop) => !leftOut.includes(stop.chainage_km)),
   };
 }
 
@@ -257,6 +262,7 @@ export function checkGuide({
   stops,
   guide,
   routePlaceIds,
+  leftOut,
 }: RouteData & GuideOfRoute): {
   problems: string[];
   /** The known print errors on this guide, which are not problems. */
@@ -268,7 +274,7 @@ export function checkGuide({
   const printErrors: string[] = [];
   const fares: RideFare[] = [];
 
-  const loop = guideLoop({ guide, routePlaceIds }, stops[0]?.place_id);
+  const loop = guideLoop({ guide, routePlaceIds, leftOut }, stops[0]?.place_id);
   if (!loop) {
     problems.push(
       `No direction of the guide starts at ${stops[0]?.place_id}, the start of the route, or its outbound doesn't pass where its inbound ends`,
@@ -401,6 +407,7 @@ export function checkPairs({
   tripDate,
   vehicleClass,
   routePlaceIds,
+  leftOut,
 }: RouteData & AppData & GuideOfRoute): {
   problems: string[];
   rides: RideFare[];
@@ -410,7 +417,7 @@ export function checkPairs({
   const rides: RideFare[] = [];
   let wrongWay = 0;
 
-  const loop = guideLoop({ guide, routePlaceIds }, stops[0]?.place_id);
+  const loop = guideLoop({ guide, routePlaceIds, leftOut }, stops[0]?.place_id);
   // checkGuide says what is wrong with a route like this.
   if (!loop || !route.circuit_km) return { problems, rides, wrongWay };
   const guideStops = loop.stops.map((stop) => ({

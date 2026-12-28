@@ -416,10 +416,13 @@ const stops = [
     chainage: Number((outboundKm + row.km).toFixed(3)),
     direction: "outbound",
   })),
-].map((stop) => ({
-  ...stop,
-  id: placeIdOf(stop.landmark),
-}));
+]
+  // The road doesn't pass these on that way (ADR 0034).
+  .filter((stop) => !GUIDE_ROUTES[lptrpNo]?.leftOut?.includes(stop.chainage))
+  .map((stop) => ({
+    ...stop,
+    id: placeIdOf(stop.landmark),
+  }));
 
 // What happened to each landmark (ADR 0018).
 const { lists, problems } = readLandmarkLists(SOURCES);

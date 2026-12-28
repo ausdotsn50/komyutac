@@ -136,6 +136,8 @@ const guideRoutes = new Map<
     guides: Guide[];
     circuitKm: number;
     stops: GuideStop[];
+    /** The guide's stops that the route plan's road doesn't pass (ADR 0034). */
+    leftOut: { landmark: string; km: number }[];
   }
 >();
 // Route 7's places under its guide's spelling. They keep only that name, as
@@ -223,8 +225,15 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
       `route ${lptrpNo}: outbound doesn't end where inbound starts`,
     );
   }
-  const loop = guideLoop(guide, config.inbound, lptrpNo, config.placeIds);
-  if (!loop) {
+  const wholeLoop = guideLoop(guide, config.inbound, lptrpNo, config.placeIds);
+  const loop = guideLoop(
+    guide,
+    config.inbound,
+    lptrpNo,
+    config.placeIds,
+    config.leftOut,
+  );
+  if (!loop || !wholeLoop) {
     // Already a problem above when outbound misses where inbound ends.
     if (passesEnd) {
       problems.push(
@@ -233,10 +242,29 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
     }
     continue;
   }
+  const leftOut = (config.leftOut ?? []).flatMap((atKm) => {
+    const stop = wholeLoop.stops.find((each) => each.chainage_km === atKm);
+    if (!stop || stop.printed_km === 0) {
+      problems.push(
+        `route ${lptrpNo}: leftOut km ${atKm} is ${stop ? "an end of the route, which always stays" : "not a stop of the guide"}`,
+      );
+      return [];
+    }
+    const { rows } =
+      guide.directions[
+        stop.printed_direction === "inbound"
+          ? config.inbound
+          : 1 - config.inbound
+      ]!;
+    const row = rows.find((each) => each.km === stop.printed_km)!;
+    return [{ landmark: row.landmark.normalize("NFC"), km: atKm }];
+  });
+  const kept = new Set(loop.stops.map((stop) => stop.place_id));
   // As the stops: a direction's last row is a row of the other direction.
   for (const row of [...inRows.slice(0, -1), ...outRows.slice(0, -1)]) {
     const landmark = row.landmark.normalize("NFC");
     const placeId = placeIdOn(lptrpNo, landmark);
+    if (!kept.has(placeId)) continue;
     if (lptrpNo === LPTRP_NO) {
       names.set(placeId, landmark);
       // A route numbered below 7 is built first and may have listed it.
@@ -258,7 +286,13 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
     const otherLoop =
       otherInbound === -1
         ? undefined
-        : guideLoop(other, otherInbound, lptrpNo, config.placeIds);
+        : guideLoop(
+            other,
+            otherInbound,
+            lptrpNo,
+            config.placeIds,
+            config.leftOut,
+          );
     const name = `route ${lptrpNo}: guide ${other.plate} (${other.vehicle_class})`;
     if (!otherLoop) {
       problems.push(`${name} has no direction that starts at ${startId}`);
@@ -281,6 +315,7 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
     guides: routeGuides,
     circuitKm: loop.circuitKm,
     stops: loop.stops,
+    leftOut,
   });
 }
 
@@ -468,7 +503,13 @@ function guideRouteRecord(
     guide,
     guides: routeGuides,
     circuitKm: guideCircuitKm,
-  }: { guide: Guide; guides: Guide[]; circuitKm: number },
+    leftOut,
+  }: {
+    guide: Guide;
+    guides: Guide[];
+    circuitKm: number;
+    leftOut: { landmark: string; km: number }[];
+  },
 ) {
   const streets = entry.sequence.map((item) => item.name);
   const first = streets[0];
@@ -538,6 +579,7 @@ function guideRouteRecord(
     same_roads: sameRoads.length > 0 ? sameRoads : undefined,
     crossed_streets: crossedStreets.length > 0 ? crossedStreets : undefined,
     passed_places: placesPassed.length > 0 ? placesPassed : undefined,
+    left_out_stops: leftOut.length > 0 ? leftOut : undefined,
   };
 }
 

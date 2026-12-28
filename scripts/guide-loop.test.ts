@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { outboundStartKm } from "./guide-loop.mts";
+import { guideLoop, outboundStartKm } from "./guide-loop.mts";
 
 const rows = (list: [km: number, landmark: string][]) =>
   list.map(([km, landmark]) => ({ km, landmark }));
@@ -88,5 +88,38 @@ describe("outboundStartKm", () => {
       [7, "NIA"],
     ]);
     expect(outboundStartKm(inbound, outbound)).toBeUndefined();
+  });
+});
+
+describe("guideLoop", () => {
+  it("leaves out a stop on one way only, and keeps the km (ADR 0034)", () => {
+    // Route 15: the route plan's road passes the mosque only on the way out.
+    const guide = {
+      directions: [
+        {
+          rows: rows([
+            [0, "Savemore"],
+            [2, "Tacloban City Mosque"],
+            [16, "Sta Elena"],
+          ]),
+        },
+        {
+          rows: rows([
+            [0, "Sta Elena"],
+            [14, "Tacloban City Mosque"],
+            [18, "Savemore"],
+          ]),
+        },
+      ],
+    };
+    const loop = guideLoop(guide, 1, 15, undefined, [14]);
+    expect(loop?.circuitKm).toBe(34);
+    expect(
+      loop?.stops.map((stop) => [stop.place_id, stop.chainage_km]),
+    ).toEqual([
+      ["sta-elena", 0],
+      ["savemore", 18],
+      ["tacloban-city-mosque", 20],
+    ]);
   });
 });

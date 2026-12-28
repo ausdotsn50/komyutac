@@ -53,6 +53,16 @@ describe("routeFlags", () => {
     );
   });
 
+  it("names a guide stop left out because the road doesn't pass it (ADR 0034)", () => {
+    const withStop = RouteSchema.parse({
+      ...route7,
+      left_out_stops: [{ landmark: "Tacloban City Mosque", km: 14 }],
+    });
+    expect(routeFlags(withStop, undefined, [], [])).toContain(
+      "the fare guide lists Tacloban City Mosque at km 14, but the route plan's road doesn't pass it on that way: left out of the trips (ADR 0034)",
+    );
+  });
+
   it("lists none of them when the route names none", () => {
     expect(routeFlags(RouteSchema.parse(route7), undefined, [], [])).toEqual([
       "the fare guide's 14 km and the route plan's 14.22 km are 0.22 km apart (within the 2 km limit)",

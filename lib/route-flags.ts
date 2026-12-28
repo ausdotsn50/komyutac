@@ -52,6 +52,11 @@ export function routeFlags(
             `km ${stretch.from_km} to km ${stretch.to_km} is a ${stretchKind(stretch).words}: ${toMetre(stretch.to_km - stretch.from_km)} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (${stretchKind(stretch).adr})`,
         )),
   );
+  for (const { landmark, km } of route.left_out_stops) {
+    flags.push(
+      `the fare guide lists ${landmark} at km ${km}, but the route plan's road doesn't pass it on that way: left out of the trips (ADR 0034)`,
+    );
+  }
   if (route.terminal_road) {
     const own = line?.properties.streets ?? [];
     const lengths = [own[0], own.at(-1)].flatMap((street) =>

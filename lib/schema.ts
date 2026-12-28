@@ -126,6 +126,11 @@ export const RouteSchema = z
     same_roads: z.array(z.array(text).min(2)).default([]),
     crossed_streets: z.array(CrossedStreetSchema).default([]),
     passed_places: z.array(PassedPlaceSchema).default([]),
+    // Stops of the fare guide that the LPTRP's road doesn't pass on that way
+    // (ADR 0034). They are not in route-stops.json, so no trip uses them.
+    left_out_stops: z
+      .array(z.strictObject({ landmark: text, km: distance }))
+      .default([]),
   })
   .superRefine((route, ctx) => {
     // The streets between the two terminals: a same road or a crossed

@@ -48,6 +48,11 @@ import type { RoutePlaceIds } from "./guide-places.mts";
 // `terminalRoad` (ADR 0033) allows a road with no name on the map between the
 // terminal and the first and last street of the LPTRP. The route gets a flag.
 //
+// `leftOut` (ADR 0034) is the km along the loop of each guide stop that the
+// LPTRP's road does not pass on that way. The route has no such stop, so no
+// trip starts or ends there, and it gets a flag. Name one only where the road
+// shows it, never to pass a check. Km 0 and the downtown end always stay.
+//
 // A guide with `noPlate` is a blank copy that prints no plate and no case
 // number (ADR 0031). Without it, such a guide stops the route builder.
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
@@ -59,6 +64,7 @@ export type GuideRoute = {
   planLengthOneWay?: true;
   planDecides?: true;
   terminalRoad?: true;
+  leftOut?: number[];
   shortStretches?: ShortStretch[];
   sameRoads?: string[][];
   crossedStreets?: CrossedStreet[];

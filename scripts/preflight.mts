@@ -64,6 +64,7 @@ const DraftSchema = z.strictObject({
       planLengthOneWay: z.literal(true).optional(),
       planDecides: z.literal(true).optional(),
       terminalRoad: z.literal(true).optional(),
+      leftOut: z.array(z.number()).optional(),
       shortStretches: z
         .array(
           z.strictObject({

@@ -50,13 +50,16 @@ export type GuideStop = {
  * (the index of the direction that leaves the terminal), as the route
  * builder writes its stops. Undefined when the guide has no such direction,
  * or when outbound doesn't pass where inbound ends. `routePlaceIds` are the
- * route's own spellings (`placeIds` in `GUIDE_ROUTES`).
+ * route's own spellings (`placeIds` in `GUIDE_ROUTES`). `leftOut` is the km
+ * along the loop of the stops that the route plan's road doesn't pass (ADR
+ * 0034): the loop keeps its km, and those stops are not in it.
  */
 export function guideLoop(
   guide: LoopGuide,
   inbound: number,
   lptrpNo: number,
   routePlaceIds?: RoutePlaceIds,
+  leftOut: readonly number[] = [],
 ): { circuitKm: number; stops: GuideStop[] } | undefined {
   const inRows = guide.directions[inbound]?.rows ?? [];
   const outRows = guide.directions[1 - inbound]?.rows ?? [];
@@ -88,5 +91,8 @@ export function guideLoop(
     }
   }
   stops.sort((a, b) => a.chainage_km - b.chainage_km);
-  return { circuitKm, stops };
+  return {
+    circuitKm,
+    stops: stops.filter((stop) => !leftOut.includes(stop.chainage_km)),
+  };
 }

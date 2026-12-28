@@ -80,7 +80,8 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   console.log(`${String(route.lptrp_no).padStart(2)} ${route.name}`);
   // The route's own guide spellings, where one names another place than on
   // the other routes.
-  const routePlaceIds = GUIDE_ROUTES[route.lptrp_no]?.placeIds;
+  const { placeIds: routePlaceIds, leftOut } =
+    GUIDE_ROUTES[route.lptrp_no] ?? {};
   const plates = new Set(stops.map((stop) => stop.matrix_plate));
   const ofRoute = guides.filter((guide) => guide.lptrp_no === route.lptrp_no);
   const own = ofRoute.find((guide) => plates.has(guide.plate));
@@ -108,6 +109,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
       stops,
       guide,
       routePlaceIds,
+      leftOut,
     });
     report(
       check,
@@ -147,6 +149,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
       vehicleClass,
       guide: own,
       routePlaceIds,
+      leftOut,
     });
     report(
       `current rate, ${words}`,

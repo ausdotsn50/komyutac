@@ -66,7 +66,13 @@ export function preflight({
   roads,
   pins,
 }: PreflightInput): Preflight {
-  const loop = guideLoop(guide, entry.inbound, route.lptrp_no, entry.placeIds);
+  const loop = guideLoop(
+    guide,
+    entry.inbound,
+    route.lptrp_no,
+    entry.placeIds,
+    entry.leftOut,
+  );
   if (!loop) {
     throw new Error(
       `The fare guide (plate ${guide.plate}) has no two directions that make one loop from direction ${entry.inbound}`,
