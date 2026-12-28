@@ -561,8 +561,50 @@
       "city": "Tacloban City"
     },
     {
-      "place_id": "peerless-village",
-      "barangay": "Bagacay",
+      "place_id": "sta-elena",
+      "barangay": "Santa Elena",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "new-hope-village",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Tagpuro",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "north-kawayan-junction",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Santo Niño",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "north-hill-junction",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Suhi",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "st-francis-village-junction",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Suhi",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "villa-de-tacloban",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Cabalawan",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "brgy-97-cabalawan-marker",
+      "street": "Tacloban-Babatngon Road",
+      "barangay": "Cabalawan",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "san-juanico-bridge-junction",
+      "street": "Maharlika Highway",
+      "barangay": "Cabalawan",
       "city": "Tacloban City"
     },
     {
@@ -597,7 +639,7 @@
     },
     {
       "place_id": "rotunda",
-      "street": "Anibong Road",
+      "street": "Naga-Naga Rotonda",
       "barangay": "Barangay 71",
       "city": "Tacloban City"
     },
@@ -611,6 +653,17 @@
       "place_id": "tacloban-buddhist-temple",
       "street": "Anibong Road",
       "barangay": "Barangay 66-A",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "cor-juan-luna-st-and-justice-romualdez-st",
+      "street": "Real Street",
+      "barangay": "Barangay 27",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "peerless-village",
+      "barangay": "Bagacay",
       "city": "Tacloban City"
     },
     {
@@ -700,6 +753,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -713,6 +767,7 @@
       "lat": 11.245522,
       "lng": 125.010091,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -762,6 +817,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -802,6 +858,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -824,6 +881,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -846,6 +904,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -901,6 +960,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -923,6 +983,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Arellano Street",
@@ -979,6 +1040,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -1001,6 +1063,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -1038,6 +1101,7 @@
       "lat": 11.253672,
       "lng": 124.973683,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -1050,7 +1114,9 @@
       "kind": "convenience",
       "lat": 11.321629,
       "lng": 124.951887,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "Santo Niño",
       "city": "Tacloban City"
@@ -1084,6 +1150,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -1097,6 +1164,7 @@
       "lat": 11.269142,
       "lng": 124.964091,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -1161,6 +1229,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -1211,6 +1280,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -1266,6 +1336,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -1298,6 +1369,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -1369,6 +1441,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -1462,6 +1535,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -1492,6 +1566,7 @@
       "lat": 11.231976,
       "lng": 124.988199,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -1505,6 +1580,7 @@
       "lat": 11.230058,
       "lng": 124.989178,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -1520,6 +1596,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -1541,6 +1618,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -1563,6 +1641,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -1619,6 +1698,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -1656,6 +1736,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -1688,6 +1769,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -1734,6 +1816,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -1756,6 +1839,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -1778,6 +1862,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -1828,6 +1913,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -1886,6 +1972,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -1908,6 +1995,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -1949,6 +2037,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -1971,6 +2060,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -2032,6 +2122,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -2053,6 +2144,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -2095,6 +2187,7 @@
       "lat": 11.259659,
       "lng": 124.967573,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -2117,6 +2210,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -2183,6 +2277,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -2216,6 +2311,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -2238,6 +2334,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -2260,6 +2357,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -2301,6 +2399,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -2344,6 +2443,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -2376,6 +2476,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -2475,6 +2576,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "V. Mapa Street",
@@ -2633,6 +2735,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -2655,6 +2758,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -2677,6 +2781,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -2691,6 +2796,7 @@
       "lng": 124.985082,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -2713,6 +2819,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -2810,6 +2917,7 @@
       "lng": 124.989859,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -2840,6 +2948,7 @@
       "lng": 124.990221,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -2862,6 +2971,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -2902,6 +3012,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -2978,6 +3089,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -3001,6 +3113,7 @@
       "lat": 11.250062,
       "lng": 125.00894,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -3064,6 +3177,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -3161,6 +3275,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -3192,6 +3307,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -3205,6 +3321,7 @@
       "lat": 11.247079,
       "lng": 125.008224,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Army Road",
@@ -3218,6 +3335,7 @@
       "lat": 11.247981,
       "lng": 125.008208,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -3240,6 +3358,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -3262,6 +3381,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -3300,6 +3420,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -3349,6 +3470,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -3371,6 +3493,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -3384,6 +3507,7 @@
       "lat": 11.24745,
       "lng": 125.007567,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -3406,6 +3530,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -3418,7 +3543,9 @@
       "kind": "sports_centre",
       "lat": 11.323699,
       "lng": 124.953628,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -3456,6 +3583,7 @@
       "lat": 11.246937,
       "lng": 125.006883,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -3478,6 +3606,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -3513,6 +3642,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -3534,7 +3664,9 @@
       "kind": "school",
       "lat": 11.315898,
       "lng": 124.952829,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Suhi",
       "city": "Tacloban City"
     },
@@ -3554,6 +3686,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -3586,6 +3719,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -3654,6 +3788,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -3677,6 +3812,7 @@
       "lat": 11.283086,
       "lng": 124.95844,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -3779,6 +3915,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -3919,6 +4056,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -3969,6 +4107,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -4067,6 +4206,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -4089,6 +4229,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -4198,6 +4339,7 @@
       "lat": 11.248639,
       "lng": 125.005574,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Jones Street",
@@ -4220,6 +4362,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -4242,6 +4385,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -4255,7 +4399,8 @@
       "lat": 11.240308,
       "lng": 124.995768,
       "lptrp_nos": [
-        3
+        3,
+        15
       ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Barangay 43-B",
@@ -4277,6 +4422,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -4299,6 +4445,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -4321,6 +4468,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Esperas Avenue",
@@ -4343,6 +4491,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -4365,6 +4514,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -4387,6 +4537,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -4464,6 +4615,7 @@
       "lng": 124.990535,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -4478,6 +4630,7 @@
       "lng": 124.988735,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "barangay": "Barangay 69",
@@ -4491,6 +4644,7 @@
       "lng": 124.981627,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "barangay": "Barangay 71",
@@ -4503,6 +4657,7 @@
       "lat": 11.2489,
       "lng": 124.974259,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "74 Lower",
@@ -4541,6 +4696,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -4760,6 +4916,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -4787,6 +4944,7 @@
       "lat": 11.250652,
       "lng": 125.007967,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -4808,6 +4966,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "V. Mapa Street",
@@ -4841,6 +5000,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -5046,6 +5206,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -5099,6 +5260,7 @@
       "lng": 124.98133,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -5168,6 +5330,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -5190,6 +5353,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -5212,6 +5376,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -5234,6 +5399,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -5275,6 +5441,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -5297,6 +5464,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -5339,6 +5507,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -5370,6 +5539,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -5392,6 +5562,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -5414,6 +5585,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -5436,6 +5608,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -5458,6 +5631,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -5488,6 +5662,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -5501,6 +5676,7 @@
       "lat": 11.249036,
       "lng": 124.979154,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -5523,6 +5699,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -5538,6 +5715,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -5613,6 +5791,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -5635,6 +5814,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -5657,6 +5837,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -5692,6 +5873,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -5723,6 +5905,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -5745,6 +5928,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -5790,6 +5974,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -5812,6 +5997,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -5834,6 +6020,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -5856,6 +6043,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -5944,6 +6132,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -6026,6 +6215,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -6064,6 +6254,7 @@
       "lat": 11.2557,
       "lng": 124.970298,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -6096,6 +6287,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -6118,6 +6310,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -6133,6 +6326,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         17
       ],
       "barangay": "Barangay 71",
@@ -6147,6 +6341,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -6183,6 +6378,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -6251,6 +6447,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -6299,6 +6496,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -6321,6 +6519,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -6369,6 +6568,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -6391,6 +6591,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -6413,6 +6614,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -6435,6 +6637,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -6457,6 +6660,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -6489,6 +6693,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -6565,6 +6770,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -6587,6 +6793,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -6632,6 +6839,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -6646,6 +6854,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -6668,6 +6877,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -6690,6 +6900,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -6712,6 +6923,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -6788,6 +7000,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -6853,6 +7066,7 @@
       "lat": 11.246963,
       "lng": 125.00691,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -6909,6 +7123,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -6931,6 +7146,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -6979,6 +7195,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -7001,6 +7218,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -7046,6 +7264,7 @@
       "lat": 11.246264,
       "lng": 125.009455,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -7324,6 +7543,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -7397,6 +7617,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -7410,6 +7631,7 @@
       "lat": 11.233068,
       "lng": 124.98803,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Congressman Artemio Mate Avenue",
@@ -7452,6 +7674,7 @@
       "lat": 11.247287,
       "lng": 125.008415,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -7474,6 +7697,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -7510,6 +7734,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -7532,6 +7757,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -7554,6 +7780,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -7575,7 +7802,9 @@
       "kind": "townhall",
       "lat": 11.298307,
       "lng": 124.957828,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "Cabalawan",
       "city": "Tacloban City"
@@ -7718,6 +7947,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -7750,6 +7980,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -7789,6 +8020,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -7826,6 +8058,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -7957,6 +8190,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Independencia Street",
@@ -8084,6 +8318,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -8554,6 +8789,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -8604,6 +8840,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -8664,6 +8901,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -8695,6 +8933,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -8717,6 +8956,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -8951,6 +9191,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -8973,6 +9214,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -9003,6 +9245,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -9024,6 +9267,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -9046,6 +9290,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -9078,6 +9323,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -9100,6 +9346,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -9122,6 +9369,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -9154,6 +9402,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -9179,6 +9428,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -9201,6 +9451,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -9223,6 +9474,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -9245,6 +9497,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -9258,6 +9511,7 @@
       "lat": 11.250265,
       "lng": 125.002592,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Jones Street",
@@ -9280,6 +9534,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -9312,6 +9567,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -9344,6 +9600,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -9359,6 +9616,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -9372,6 +9630,7 @@
       "lat": 11.278822,
       "lng": 124.959636,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -9404,6 +9663,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -9464,6 +9724,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -9486,6 +9747,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -9527,6 +9789,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -9576,6 +9839,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -9599,6 +9863,7 @@
       "lat": 11.251927,
       "lng": 125.003353,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -9621,6 +9886,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -9643,6 +9909,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -9665,6 +9932,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -9687,6 +9955,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -9726,6 +9995,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -9752,6 +10022,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -9906,6 +10177,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -9921,6 +10193,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -9934,6 +10207,7 @@
       "lat": 11.289938,
       "lng": 124.958823,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -9971,6 +10245,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -10017,6 +10292,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -10051,6 +10327,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -10088,6 +10365,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -10148,6 +10426,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -10241,6 +10520,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -10273,6 +10553,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -10295,6 +10576,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -10327,6 +10609,7 @@
       "lat": 11.233886,
       "lng": 124.987729,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -10349,6 +10632,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -10362,6 +10646,7 @@
       "lat": 11.283772,
       "lng": 124.957721,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -10383,6 +10668,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -10448,6 +10734,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -10480,6 +10767,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -10502,6 +10790,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -10545,6 +10834,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -10631,6 +10921,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -10847,6 +11138,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -10869,6 +11161,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -10969,6 +11262,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -10991,6 +11285,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -11013,6 +11308,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -11035,6 +11331,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -11057,6 +11354,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -11079,6 +11377,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -11116,6 +11415,7 @@
       "lat": 11.233323,
       "lng": 124.988352,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Congressman Artemio Mate Avenue",
@@ -11128,7 +11428,9 @@
       "kind": "fast_food",
       "lat": 11.321342,
       "lng": 124.951976,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "Santo Niño",
       "city": "Tacloban City"
@@ -11149,6 +11451,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -11207,6 +11510,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -11229,6 +11533,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -11261,6 +11566,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -11283,6 +11589,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -11322,6 +11629,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -11344,6 +11652,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -11390,6 +11699,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Trece Martirez Street",
@@ -11412,6 +11722,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -11434,6 +11745,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -11547,6 +11859,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -11569,6 +11882,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -11584,6 +11898,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -11620,6 +11935,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -11642,6 +11958,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -11680,6 +11997,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -11755,6 +12073,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -11780,6 +12099,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -11809,6 +12129,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -11845,6 +12166,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -11867,6 +12189,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -11929,6 +12252,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -11961,6 +12285,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12013,6 +12338,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -12035,6 +12361,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -12048,6 +12375,7 @@
       "lat": 11.247124,
       "lng": 125.008181,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Army Road",
@@ -12070,6 +12398,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12167,6 +12496,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12189,6 +12519,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12243,6 +12574,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -12289,6 +12621,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -12340,6 +12673,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -12382,6 +12716,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -12397,6 +12732,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -12444,6 +12780,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -12475,6 +12812,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12497,6 +12835,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -12556,6 +12895,7 @@
       "lat": 11.248944,
       "lng": 125.006207,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -12569,6 +12909,7 @@
       "lat": 11.282623,
       "lng": 124.958585,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -12596,6 +12937,7 @@
       "lng": 124.979919,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "King James Street",
@@ -12637,6 +12979,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -12688,6 +13031,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -12787,6 +13131,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12819,6 +13164,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12841,6 +13187,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -12897,6 +13244,7 @@
       "lat": 11.271023,
       "lng": 124.963582,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -12919,6 +13267,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -12934,6 +13283,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -12956,6 +13306,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -12978,6 +13329,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -13000,6 +13352,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Quezon Boulevard",
@@ -13062,6 +13415,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -13084,6 +13438,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13099,6 +13454,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -13136,6 +13492,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -13158,6 +13515,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13180,6 +13538,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13226,6 +13585,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -13248,6 +13608,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -13270,6 +13631,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -13292,6 +13654,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -13348,6 +13711,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -13363,6 +13727,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -13400,6 +13765,7 @@
       "lat": 11.288838,
       "lng": 124.957667,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -13413,6 +13779,7 @@
       "lat": 11.251165,
       "lng": 125.004027,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -13426,6 +13793,7 @@
       "lat": 11.25153,
       "lng": 125.00481,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -13439,7 +13807,8 @@
       "lat": 11.239147,
       "lng": 124.9972,
       "lptrp_nos": [
-        3
+        3,
+        15
       ],
       "barangay": "Barangay 43-B",
       "city": "Tacloban City"
@@ -13528,6 +13897,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13589,6 +13959,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -13611,6 +13982,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -13633,6 +14005,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -13717,6 +14090,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -13739,6 +14113,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -13754,6 +14129,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -13776,6 +14152,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -13798,6 +14175,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -13820,6 +14198,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -13871,6 +14250,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13899,6 +14279,7 @@
       "lat": 11.278138,
       "lng": 124.959596,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -13921,6 +14302,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13943,6 +14325,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -13965,6 +14348,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -13987,6 +14371,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -14009,6 +14394,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -14031,6 +14417,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -14128,6 +14515,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -14180,6 +14568,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -14208,6 +14597,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -14260,6 +14650,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14275,6 +14666,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -14289,6 +14681,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -14336,6 +14729,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14368,6 +14762,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -14429,6 +14824,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14451,6 +14847,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -14493,6 +14890,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -14551,6 +14949,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14573,6 +14972,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -14595,6 +14995,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -14617,6 +15018,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Athletic Road",
@@ -14631,7 +15033,8 @@
       "lng": 124.997764,
       "lptrp_nos": [
         3,
-        5
+        5,
+        15
       ],
       "street": "Athletic Road",
       "barangay": "Utap",
@@ -14653,6 +15056,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -14681,6 +15085,7 @@
       "lat": 11.252364,
       "lng": 125.004273,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -14696,6 +15101,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -14717,6 +15123,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -14739,6 +15146,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14761,6 +15169,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -14783,6 +15192,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -14806,6 +15216,7 @@
       "lat": 11.250967,
       "lng": 124.978631,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "74 Lower",
@@ -14827,6 +15238,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -14840,6 +15252,7 @@
       "lat": 11.245001,
       "lng": 125.009978,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -14892,6 +15305,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -14926,6 +15340,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -14948,6 +15363,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -15004,6 +15420,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -15077,6 +15494,7 @@
       "lng": 124.982497,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -15099,6 +15517,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Quezon Boulevard",
@@ -15166,6 +15585,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "V. Mapa Street",
@@ -15202,6 +15622,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Athletic Road",
@@ -15264,6 +15685,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -15277,6 +15699,7 @@
       "lat": 11.252706,
       "lng": 124.974882,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -15328,6 +15751,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -15359,6 +15783,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -15430,6 +15855,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -15469,6 +15895,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -15548,6 +15975,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -15570,6 +15998,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -15592,6 +16021,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -15648,6 +16078,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -15670,6 +16101,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -15692,6 +16124,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -15747,6 +16180,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -15776,6 +16210,7 @@
       "lat": 11.233186,
       "lng": 124.988553,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Congressman Artemio Mate Avenue",
@@ -15798,6 +16233,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -15876,6 +16312,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -15898,6 +16335,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -15920,6 +16358,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -15942,6 +16381,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -15964,6 +16404,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -16014,6 +16455,7 @@
       "lat": 11.27752,
       "lng": 124.95878,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -16026,6 +16468,7 @@
       "lat": 11.27914,
       "lng": 124.958965,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -16039,6 +16482,7 @@
       "lat": 11.28842,
       "lng": 124.955953,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Tacloban Bypass Road",
@@ -16061,6 +16505,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -16129,6 +16574,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -16170,6 +16616,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -16192,6 +16639,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -16224,6 +16672,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -16246,6 +16695,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -16268,6 +16718,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -16290,6 +16741,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -16327,6 +16779,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -16363,6 +16816,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -16385,6 +16839,7 @@
       "lat": 11.246253,
       "lng": 124.978245,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "74 Lower",
@@ -16399,6 +16854,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -16444,6 +16900,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -16527,6 +16984,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -16539,7 +16997,9 @@
       "kind": "residential",
       "lat": 11.32262,
       "lng": 124.954623,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -16559,6 +17019,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -16581,6 +17042,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -16603,6 +17065,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -16660,6 +17123,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -16707,6 +17171,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -16729,6 +17194,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -16807,6 +17273,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -16844,6 +17311,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -16881,6 +17349,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -16918,6 +17387,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -16957,6 +17427,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -16979,6 +17450,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -17023,6 +17495,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -17045,6 +17518,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -17112,6 +17586,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -17154,6 +17629,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -17191,6 +17667,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -17215,6 +17692,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Luzon Avenue",
@@ -17247,6 +17725,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -17284,6 +17763,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -17367,6 +17847,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -17404,6 +17885,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -17426,6 +17908,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -17463,6 +17946,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -17495,6 +17979,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -17527,6 +18012,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -17567,6 +18053,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -17604,6 +18091,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -17626,6 +18114,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -17688,6 +18177,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -17713,6 +18203,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -17786,6 +18277,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -17808,6 +18300,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -17841,6 +18334,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -17880,6 +18374,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -17926,6 +18421,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -17948,6 +18444,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -17970,6 +18467,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18014,6 +18512,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18098,6 +18597,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -18226,6 +18726,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -18248,6 +18749,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -18270,6 +18772,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18344,6 +18847,7 @@
       "lng": 124.989561,
       "lptrp_nos": [
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -18366,6 +18870,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -18388,6 +18893,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18410,6 +18916,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -18432,6 +18939,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -18466,6 +18974,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Ninoy Aquino Avenue",
@@ -18481,6 +18990,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -18534,6 +19044,7 @@
       "lat": 11.248689,
       "lng": 125.007559,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -18596,6 +19107,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -18618,6 +19130,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -18633,6 +19146,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -18674,6 +19188,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18725,6 +19240,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -18747,6 +19263,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -18786,6 +19303,7 @@
       "lng": 124.992981,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -18838,6 +19356,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18860,6 +19379,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -18891,6 +19411,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -18913,6 +19434,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -18935,6 +19457,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -18965,6 +19488,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -18987,6 +19511,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -19019,6 +19544,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -19041,6 +19567,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -19063,6 +19590,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -19085,6 +19613,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -19107,6 +19636,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -19135,6 +19665,7 @@
       "lat": 11.260603,
       "lng": 124.968919,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -19156,6 +19687,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -19169,6 +19701,7 @@
       "lat": 11.247505,
       "lng": 125.007489,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -19201,6 +19734,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -19240,6 +19774,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -19263,6 +19798,7 @@
       "lat": 11.254669,
       "lng": 124.972398,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -19285,6 +19821,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -19307,6 +19844,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -19329,6 +19867,7 @@
       "lng": 124.982204,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -19366,6 +19905,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -19388,6 +19928,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -19410,6 +19951,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -19432,6 +19974,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -19454,6 +19997,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -19499,6 +20043,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -19559,6 +20104,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -19581,6 +20127,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -19613,6 +20160,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -19635,6 +20183,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -19649,6 +20198,7 @@
       "lng": 124.986061,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -19671,6 +20221,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -19732,6 +20283,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -19745,6 +20297,7 @@
       "lat": 11.261745,
       "lng": 124.967036,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -19767,6 +20320,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -19789,6 +20343,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Jones Street",
@@ -19831,6 +20386,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -19865,6 +20421,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -19878,6 +20435,7 @@
       "lat": 11.289572,
       "lng": 124.960266,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -19899,6 +20457,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -19921,6 +20480,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -19943,6 +20503,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20006,6 +20567,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20042,6 +20604,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -20088,6 +20651,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -20110,6 +20674,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -20139,6 +20704,7 @@
       "lat": 11.289201,
       "lng": 124.959577,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -20160,6 +20726,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20182,6 +20749,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20204,6 +20772,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20226,6 +20795,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -20241,6 +20811,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -20263,6 +20834,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -20293,6 +20865,7 @@
       "lat": 11.290422,
       "lng": 124.959024,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -20349,6 +20922,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -20371,6 +20945,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -20412,6 +20987,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -20434,6 +21010,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -20466,6 +21043,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -20488,6 +21066,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -20503,6 +21082,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -20524,6 +21104,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20564,6 +21145,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20578,6 +21160,7 @@
       "lng": 124.984479,
       "lptrp_nos": [
         1,
+        15,
         19
       ],
       "street": "Montilla Street",
@@ -20600,6 +21183,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -20627,6 +21211,7 @@
       "lng": 124.98122,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -20658,6 +21243,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -20725,6 +21311,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20747,6 +21334,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -20786,6 +21374,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20808,6 +21397,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -20871,6 +21461,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20893,6 +21484,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -20924,6 +21516,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -20946,6 +21539,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -20978,6 +21572,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -20990,7 +21585,9 @@
       "kind": "childcare",
       "lat": 11.323196,
       "lng": 124.954706,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -21000,7 +21597,9 @@
       "kind": "water",
       "lat": 11.323888,
       "lng": 124.953625,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -21010,7 +21609,9 @@
       "kind": "school",
       "lat": 11.323393,
       "lng": 124.954843,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -21030,6 +21631,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -21052,6 +21654,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -21074,6 +21677,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -21168,6 +21772,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -21207,6 +21812,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -21229,6 +21835,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -21320,6 +21927,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -21357,6 +21965,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -21437,6 +22046,7 @@
       "lat": 11.291613,
       "lng": 124.958335,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -21469,6 +22079,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -21491,6 +22102,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -21513,6 +22125,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -21535,6 +22148,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -21567,6 +22181,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -21614,6 +22229,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -21636,6 +22252,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -21651,6 +22268,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -21704,6 +22322,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -21726,6 +22345,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -21739,6 +22359,7 @@
       "lat": 11.291516,
       "lng": 124.961178,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -21788,6 +22409,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -21810,6 +22432,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -21832,6 +22455,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -21874,6 +22498,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -21896,6 +22521,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -21947,6 +22573,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -21962,6 +22589,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -21974,6 +22602,7 @@
       "lat": 11.258478,
       "lng": 124.971422,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Tigbao",
@@ -21986,6 +22615,7 @@
       "lat": 11.258528,
       "lng": 124.97132,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Tigbao",
@@ -22007,6 +22637,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -22068,6 +22699,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -22090,6 +22722,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -22112,6 +22745,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -22197,6 +22831,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -22228,6 +22863,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -22241,6 +22877,7 @@
       "lat": 11.249994,
       "lng": 125.003238,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -22302,6 +22939,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -22338,6 +22976,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -22360,6 +22999,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -22390,6 +23030,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -22411,6 +23052,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -22433,6 +23075,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -22464,6 +23107,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -22535,6 +23179,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -22550,6 +23195,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -22583,6 +23229,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -22598,6 +23245,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -22626,6 +23274,7 @@
       "lat": 11.27923,
       "lng": 124.959749,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -22648,6 +23297,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -22670,6 +23320,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -22731,6 +23382,7 @@
       "lat": 11.259575,
       "lng": 124.966368,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -22752,6 +23404,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -22793,6 +23446,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Independencia Street",
@@ -22815,6 +23469,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Independencia Street",
@@ -22871,6 +23526,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -22893,6 +23549,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -22906,6 +23563,7 @@
       "lat": 11.25092,
       "lng": 125.006875,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -22918,6 +23576,7 @@
       "lat": 11.251288,
       "lng": 125.005706,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -22945,6 +23604,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -22967,6 +23627,7 @@
       "lat": 11.250186,
       "lng": 125.002983,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -23008,6 +23669,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Athletic Road",
@@ -23030,6 +23692,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -23052,6 +23715,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -23092,6 +23756,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -23114,6 +23779,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -23136,6 +23802,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -23158,6 +23825,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -23199,6 +23867,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -23277,6 +23946,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -23299,6 +23969,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -23321,6 +23992,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -23418,6 +24090,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -23440,6 +24113,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -23516,6 +24190,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -23551,6 +24226,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -23572,6 +24248,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -23604,6 +24281,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -23633,7 +24311,9 @@
       "kind": "school",
       "lat": 11.332125,
       "lng": 124.948778,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "New Kawayan",
       "city": "Tacloban City"
@@ -23668,6 +24348,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -23724,6 +24405,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -23759,6 +24441,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -23781,6 +24464,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -23833,6 +24517,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Tarcela Street",
@@ -23855,6 +24540,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -23887,6 +24573,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -23900,6 +24587,7 @@
       "lat": 11.289414,
       "lng": 124.960041,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -23921,6 +24609,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -23954,6 +24643,7 @@
       "lat": 11.233941,
       "lng": 124.987711,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -24013,7 +24703,8 @@
       "lat": 11.238621,
       "lng": 124.997045,
       "lptrp_nos": [
-        3
+        3,
+        15
       ],
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -24119,6 +24810,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -24132,6 +24824,7 @@
       "lat": 11.262292,
       "lng": 124.964713,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -24153,6 +24846,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -24175,6 +24869,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -24197,6 +24892,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -24219,6 +24915,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -24275,6 +24972,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -24349,6 +25047,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -24386,6 +25085,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -24401,6 +25101,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -24432,6 +25133,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -24461,6 +25163,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -24518,6 +25221,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -24541,6 +25245,7 @@
       "lat": 11.251015,
       "lng": 125.007943,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -24633,6 +25338,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -24677,6 +25383,7 @@
       "lng": 124.98167,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -24709,6 +25416,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -24758,6 +25466,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -24789,6 +25498,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -24831,6 +25541,7 @@
       "lat": 11.260569,
       "lng": 124.969002,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -24881,6 +25592,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -24903,6 +25615,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -24925,6 +25638,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -24962,6 +25676,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -24993,6 +25708,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -25033,6 +25749,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -25063,6 +25780,7 @@
       "lat": 11.291029,
       "lng": 124.958743,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -25085,6 +25803,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -25100,6 +25819,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -25122,6 +25842,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Quezon Boulevard",
@@ -25154,6 +25875,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -25176,6 +25898,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -25198,6 +25921,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Tarcela Street",
@@ -25230,6 +25954,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -25262,6 +25987,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -25340,6 +26066,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -25413,6 +26140,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Torres Street",
@@ -25435,6 +26163,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -25487,6 +26216,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -25517,6 +26247,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -25539,6 +26270,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -25562,6 +26294,7 @@
       "lat": 11.264533,
       "lng": 124.963045,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -25591,6 +26324,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -25613,6 +26347,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -25669,6 +26404,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -25691,6 +26427,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -25713,6 +26450,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -25745,6 +26483,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -25797,6 +26536,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -25834,6 +26574,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Jones Street",
@@ -25868,6 +26609,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -25919,6 +26661,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -25941,6 +26684,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -25973,6 +26717,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -25997,6 +26742,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -26032,6 +26778,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -26045,6 +26792,7 @@
       "lat": 11.248839,
       "lng": 125.007165,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Covered Walk",
@@ -26086,6 +26834,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -26108,6 +26857,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -26130,6 +26880,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -26162,6 +26913,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -26213,6 +26965,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -26235,6 +26988,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -26273,6 +27027,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -26317,6 +27072,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Esperas Avenue",
@@ -26366,6 +27122,7 @@
       "lat": 11.249176,
       "lng": 124.978811,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -26405,6 +27162,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Tarcela Street",
@@ -26491,6 +27249,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -26532,6 +27291,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -26564,6 +27324,7 @@
       "lat": 11.288294,
       "lng": 124.956353,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -26585,6 +27346,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -26620,6 +27382,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -26641,6 +27404,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -26697,6 +27461,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -26778,6 +27543,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -26815,6 +27581,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -26906,6 +27673,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Congressman Artemio Mate Avenue",
@@ -26921,6 +27689,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -26955,6 +27724,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -26993,6 +27763,7 @@
       "lng": 124.986984,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -27035,6 +27806,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -27057,6 +27829,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -27070,6 +27843,7 @@
       "lat": 11.291124,
       "lng": 124.96084,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -27091,6 +27865,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -27119,6 +27894,7 @@
       "lat": 11.247479,
       "lng": 125.007599,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -27151,6 +27927,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -27214,6 +27991,7 @@
       "lat": 11.247169,
       "lng": 125.008653,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -27290,6 +28068,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -27312,6 +28091,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -27353,7 +28133,9 @@
       "kind": "school",
       "lat": 11.340291,
       "lng": 124.944736,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Tagpuro",
       "city": "Tacloban City"
     },
@@ -27386,6 +28168,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -27398,7 +28181,9 @@
       "kind": "townhall",
       "lat": 11.332033,
       "lng": 124.946453,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "New Kawayan",
       "city": "Tacloban City"
     },
@@ -27427,6 +28212,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -27469,6 +28255,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -27513,6 +28300,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -27535,6 +28323,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -27636,6 +28425,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -27658,6 +28448,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -27680,6 +28471,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -27702,6 +28494,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -27760,6 +28553,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -27801,7 +28595,9 @@
       "kind": "school",
       "lat": 11.330849,
       "lng": 124.950345,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "New Kawayan",
       "city": "Tacloban City"
     },
@@ -27821,6 +28617,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -27843,6 +28640,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -27889,6 +28687,7 @@
       "lat": 11.250715,
       "lng": 124.972216,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "3 Upper",
@@ -27910,6 +28709,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -27932,6 +28732,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -27964,6 +28765,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -27986,6 +28788,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -28036,6 +28839,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -28079,6 +28883,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -28101,6 +28906,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -28217,6 +29023,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -28239,6 +29046,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -28252,6 +29060,7 @@
       "lat": 11.252033,
       "lng": 124.976008,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -28318,6 +29127,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -28333,6 +29143,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -28355,6 +29166,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -28401,6 +29213,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -28479,6 +29292,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Luzon Avenue",
@@ -28594,6 +29408,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -28633,6 +29448,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -28661,6 +29477,7 @@
       "lat": 11.23261,
       "lng": 124.987901,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -28674,6 +29491,7 @@
       "lat": 11.231826,
       "lng": 124.988258,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -28696,6 +29514,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -28776,6 +29595,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -28791,6 +29611,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -28881,6 +29702,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -28903,6 +29725,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -28925,6 +29748,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -28947,6 +29771,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -28979,6 +29804,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -29021,6 +29847,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -29043,6 +29870,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -29306,6 +30134,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -29365,6 +30194,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -29401,6 +30231,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -29433,6 +30264,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -29463,6 +30295,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -29485,6 +30318,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -29507,6 +30341,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -29542,6 +30377,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -29564,6 +30400,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -29587,6 +30424,7 @@
       "lat": 11.247179,
       "lng": 125.0072,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -29609,6 +30447,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -29758,6 +30597,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -29779,6 +30619,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -29875,6 +30716,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -29951,6 +30793,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -29983,6 +30826,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30005,6 +30849,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30051,6 +30896,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -30083,6 +30929,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -30113,6 +30960,7 @@
       "lat": 11.290527,
       "lng": 124.961908,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -30127,6 +30975,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -30164,6 +31013,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -30186,6 +31036,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -30218,6 +31069,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30263,6 +31115,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -30306,6 +31159,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30400,6 +31254,7 @@
       "lat": 11.233402,
       "lng": 124.987561,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -30422,6 +31277,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -30444,6 +31300,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -30517,6 +31374,7 @@
       "lng": 124.983669,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -30539,6 +31397,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -30554,6 +31413,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -30622,6 +31482,7 @@
       "lat": 11.253882,
       "lng": 124.972867,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -30724,6 +31585,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30746,6 +31608,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -30795,6 +31658,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -30826,6 +31690,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -30905,6 +31770,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -30927,6 +31793,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -30951,6 +31818,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -30973,6 +31841,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -31005,6 +31874,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -31027,6 +31897,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -31073,6 +31944,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -31095,6 +31967,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -31117,6 +31990,7 @@
       "lat": 11.250862,
       "lng": 125.002943,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -31140,6 +32014,7 @@
       "lat": 11.248684,
       "lng": 125.004912,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Jones Street",
@@ -31263,6 +32138,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -31285,6 +32161,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -31307,6 +32184,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -31341,6 +32219,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -31407,6 +32286,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -31429,6 +32309,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -31451,6 +32332,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -31488,6 +32370,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -31520,6 +32403,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -31542,6 +32426,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -31598,6 +32483,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -31611,6 +32497,7 @@
       "lat": 11.246984,
       "lng": 125.006929,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -31633,6 +32520,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -31662,6 +32550,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -31715,6 +32604,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -31740,6 +32630,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -31786,6 +32677,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -31856,6 +32748,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -31878,6 +32771,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -31900,6 +32794,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -31941,6 +32836,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -32007,6 +32903,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Trece Martirez Street",
@@ -32053,6 +32950,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -32075,6 +32973,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -32097,6 +32996,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32119,6 +33019,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32141,6 +33042,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -32163,6 +33065,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -32195,6 +33098,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32217,6 +33121,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -32239,6 +33144,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -32252,6 +33158,7 @@
       "lat": 11.251533,
       "lng": 124.976099,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -32283,6 +33190,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Senator Enage Street",
@@ -32353,6 +33261,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -32375,6 +33284,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -32397,6 +33307,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -32419,6 +33330,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32441,6 +33353,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -32463,6 +33376,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -32485,6 +33399,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32531,6 +33446,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -32563,6 +33479,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -32585,6 +33502,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -32607,6 +33525,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -32629,6 +33548,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -32661,6 +33581,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -32683,6 +33604,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32705,6 +33627,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -32737,6 +33660,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -32759,6 +33683,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -32784,6 +33709,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -32815,6 +33741,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -32852,6 +33779,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -32882,6 +33810,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -32904,6 +33833,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santa Cruz Street",
@@ -32926,6 +33856,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -32975,6 +33906,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -33026,6 +33958,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -33041,6 +33974,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -33152,6 +34086,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -33187,6 +34122,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -33202,6 +34138,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33233,6 +34170,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -33275,6 +34213,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -33297,6 +34236,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -33319,6 +34259,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -33351,6 +34292,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -33383,6 +34325,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -33405,6 +34348,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -33427,6 +34371,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -33449,6 +34394,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -33471,6 +34417,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -33527,6 +34474,7 @@
       "lat": 11.289804,
       "lng": 124.959894,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -33567,6 +34515,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -33589,6 +34538,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -33611,6 +34561,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -33633,6 +34584,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -33665,6 +34617,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33697,6 +34650,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33757,6 +34711,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33845,6 +34800,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33874,6 +34830,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -33916,6 +34873,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -33975,6 +34933,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -33997,6 +34956,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -34019,6 +34979,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -34041,6 +35002,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -34083,6 +35045,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -34105,6 +35068,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -34127,6 +35091,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -34168,6 +35133,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -34200,6 +35166,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -34222,6 +35189,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -34292,6 +35260,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -34314,6 +35283,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -34336,6 +35306,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -34358,6 +35329,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -34442,6 +35414,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -34464,6 +35437,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -34486,6 +35460,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -34508,6 +35483,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -34539,6 +35515,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -34580,6 +35557,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -34593,6 +35571,7 @@
       "lat": 11.288928,
       "lng": 124.959692,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -34654,6 +35633,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -34676,6 +35656,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -34716,6 +35697,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -34904,6 +35886,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -34936,6 +35919,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -34951,6 +35935,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -35097,6 +36082,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -35169,6 +36155,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -35191,6 +36178,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -35206,6 +36194,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -35891,6 +36880,7 @@
       "lat": 11.291364,
       "lng": 124.958257,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -35904,6 +36894,7 @@
       "lat": 11.277883,
       "lng": 124.960221,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -35919,6 +36910,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -35967,7 +36959,9 @@
       "kind": "townhall",
       "lat": 11.341169,
       "lng": 124.936572,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santa Elena",
       "city": "Tacloban City"
     },
@@ -35994,7 +36988,9 @@
       "kind": "school",
       "lat": 11.340814,
       "lng": 124.934686,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santa Elena",
       "city": "Tacloban City"
     },
@@ -36086,6 +37082,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -36127,6 +37124,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -36172,6 +37170,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -36194,6 +37193,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -36207,6 +37207,7 @@
       "lat": 11.248994,
       "lng": 125.005625,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -36229,6 +37230,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -36251,6 +37253,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -36306,6 +37309,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -36328,6 +37332,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -36360,6 +37365,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -36382,6 +37388,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -36464,6 +37471,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -36479,6 +37487,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -36492,6 +37501,7 @@
       "lat": 11.277407,
       "lng": 124.960484,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -36514,6 +37524,7 @@
       "lat": 11.250841,
       "lng": 125.008028,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Libertad",
@@ -36526,6 +37537,7 @@
       "lat": 11.248292,
       "lng": 125.005196,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -36548,6 +37560,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -36570,6 +37583,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -36592,6 +37606,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -36614,6 +37629,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -36706,6 +37722,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -36757,6 +37774,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -36838,6 +37856,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -36860,6 +37879,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -36911,6 +37931,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -36958,6 +37979,7 @@
       "lat": 11.269189,
       "lng": 124.964209,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -36980,6 +38002,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -36993,6 +38016,7 @@
       "lat": 11.255618,
       "lng": 124.971381,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -37005,7 +38029,9 @@
       "kind": "fuel",
       "lat": 11.235641,
       "lng": 124.991595,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -37068,6 +38094,7 @@
       "lat": 11.252227,
       "lng": 124.974788,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -37097,6 +38124,7 @@
       "lng": 124.989382,
       "lptrp_nos": [
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -37126,6 +38154,7 @@
       "lng": 124.989347,
       "lptrp_nos": [
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -37256,7 +38285,9 @@
       "kind": "restaurant",
       "lat": 11.321358,
       "lng": 124.952032,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "Santo Niño",
       "city": "Tacloban City"
@@ -37296,6 +38327,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Trece Martirez Street",
@@ -37336,6 +38368,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -37587,6 +38620,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -37644,6 +38678,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -37666,6 +38701,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -37703,6 +38739,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -37725,6 +38762,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -37747,6 +38785,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -37769,6 +38808,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -37806,6 +38846,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -37828,6 +38869,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -37850,6 +38892,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -37872,6 +38915,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -37894,6 +38938,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -37916,6 +38961,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -37947,6 +38993,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -37961,6 +39008,7 @@
       "lng": 124.98928,
       "lptrp_nos": [
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -37983,6 +39031,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -38005,6 +39054,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -38027,6 +39077,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -38074,6 +39125,7 @@
       "lat": 11.249931,
       "lng": 125.006585,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -38105,6 +39157,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38162,6 +39215,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -38177,6 +39231,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -38214,6 +39269,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -38236,6 +39292,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -38268,6 +39325,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -38283,6 +39341,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -38362,6 +39421,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38375,6 +39435,7 @@
       "lat": 11.255253,
       "lng": 124.96996,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Tacloban City Bypass Road",
@@ -38418,6 +39479,7 @@
       "lng": 124.98262,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -38440,6 +39502,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38462,6 +39525,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38585,6 +39649,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38600,6 +39665,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "Mindanao Drive",
@@ -38614,6 +39680,7 @@
       "lng": 124.983602,
       "lptrp_nos": [
         1,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -38656,6 +39723,7 @@
       "lat": 11.248421,
       "lng": 124.979168,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -38710,6 +39778,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -38742,6 +39811,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -38764,6 +39834,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -38776,7 +39847,9 @@
       "kind": "residential",
       "lat": 11.328553,
       "lng": 124.9485,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santo Niño",
       "city": "Tacloban City"
     },
@@ -38815,6 +39888,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -38847,6 +39921,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -38890,6 +39965,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -38912,6 +39988,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -38943,6 +40020,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -38965,6 +40043,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -38995,6 +40074,7 @@
       "lng": 124.981424,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -39028,6 +40108,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -39043,6 +40124,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -39055,6 +40137,7 @@
       "lat": 11.260414,
       "lng": 124.965274,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Diit",
@@ -39086,6 +40169,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -39122,6 +40206,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -39136,6 +40221,7 @@
       "lng": 124.983787,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -39190,6 +40276,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -39272,6 +40359,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -39321,6 +40409,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -39336,6 +40425,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -39369,6 +40459,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Athletic Road",
@@ -39408,6 +40499,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -39449,6 +40541,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -39471,6 +40564,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "barangay": "Barangay 25",
@@ -39492,6 +40586,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -39520,6 +40615,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -39533,6 +40629,7 @@
       "lat": 11.287423,
       "lng": 124.959258,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -39555,6 +40652,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Athletic Road",
@@ -39577,6 +40675,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Extension",
@@ -39604,6 +40703,7 @@
       "lat": 11.250786,
       "lng": 125.005019,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -39652,6 +40752,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -39674,6 +40775,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -39713,6 +40815,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -39735,6 +40838,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Quezon Boulevard",
@@ -39776,6 +40880,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -39809,7 +40914,9 @@
       "kind": "police",
       "lat": 11.330176,
       "lng": 124.949626,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "street": "Tacloban-Babatngon Road",
       "barangay": "New Kawayan",
       "city": "Tacloban City"
@@ -39830,6 +40937,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Trece Martirez Street",
@@ -39852,6 +40960,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Quezon Boulevard",
@@ -39897,6 +41006,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -39919,6 +41029,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Mendiola Boulevard",
@@ -40029,6 +41140,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -40333,6 +41445,7 @@
       "lat": 11.2629,
       "lng": 124.966103,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -40391,6 +41504,7 @@
       "lat": 11.253964,
       "lng": 124.973774,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -40413,6 +41527,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -40435,6 +41550,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -40457,6 +41573,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -40486,6 +41603,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -40508,6 +41626,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -40530,6 +41649,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -40599,6 +41719,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -40630,6 +41751,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -40667,6 +41789,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -40728,6 +41851,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -40750,6 +41874,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -40787,6 +41912,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -40836,6 +41962,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -40888,6 +42015,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -40910,6 +42038,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -40932,6 +42061,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -40997,6 +42127,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -41019,6 +42150,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -41050,6 +42182,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -41096,6 +42229,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -41118,6 +42252,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -41178,6 +42313,7 @@
       "lat": 11.258417,
       "lng": 124.968967,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -41191,6 +42327,7 @@
       "lat": 11.249618,
       "lng": 125.00639,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -41232,6 +42369,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -41264,6 +42402,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -41304,6 +42443,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -41325,6 +42465,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -41423,6 +42564,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -41445,6 +42587,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -41467,6 +42610,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -41482,6 +42626,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -41503,6 +42648,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -41516,6 +42662,7 @@
       "lat": 11.288762,
       "lng": 124.958609,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -41554,6 +42701,7 @@
       "lng": 124.984514,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -41569,6 +42717,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -41606,6 +42755,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Esperas Avenue",
@@ -41628,6 +42778,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -41650,6 +42801,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -41713,6 +42865,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Private Road",
@@ -41735,6 +42888,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -41757,6 +42911,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -41891,6 +43046,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -41906,6 +43062,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -41927,6 +43084,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -41968,6 +43126,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -41990,6 +43149,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -42003,6 +43163,7 @@
       "lat": 11.267298,
       "lng": 124.96532,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",
@@ -42025,6 +43186,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -42094,6 +43256,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -42107,6 +43270,7 @@
       "lat": 11.23201,
       "lng": 124.988644,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Maharlika Highway",
@@ -42129,6 +43293,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -42253,6 +43418,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -42276,6 +43442,7 @@
       "lat": 11.248971,
       "lng": 125.006529,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Covered Walk",
@@ -42289,6 +43456,7 @@
       "lat": 11.248087,
       "lng": 125.008297,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -42301,7 +43469,9 @@
       "kind": "university",
       "lat": 11.338673,
       "lng": 124.943148,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Santa Elena",
       "city": "Tacloban City"
     },
@@ -42321,6 +43491,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -42334,6 +43505,7 @@
       "lat": 11.248147,
       "lng": 125.008661,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -42347,6 +43519,7 @@
       "lat": 11.248363,
       "lng": 125.008283,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -42360,6 +43533,7 @@
       "lat": 11.24734,
       "lng": 125.008275,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -42391,6 +43565,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -42404,6 +43579,7 @@
       "lat": 11.247113,
       "lng": 125.00894,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Magsaysay Boulevard",
@@ -42417,6 +43593,7 @@
       "lat": 11.24856,
       "lng": 125.007441,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Covered Walk",
@@ -42430,6 +43607,7 @@
       "lat": 11.247397,
       "lng": 125.008122,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -42484,7 +43662,9 @@
       "kind": "sports_hall",
       "lat": 11.231571,
       "lng": 124.992625,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        15
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -42600,6 +43780,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -42622,6 +43803,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -42644,6 +43826,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -42676,6 +43859,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -42698,6 +43882,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -42744,6 +43929,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -42798,6 +43984,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -42882,6 +44069,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -42919,6 +44107,7 @@
       "lat": 11.283928,
       "lng": 124.961629,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -42940,6 +44129,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Real Street",
@@ -42977,6 +44167,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Juan Luna Street",
@@ -43047,6 +44238,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -43077,6 +44269,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -43131,6 +44324,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -43155,6 +44349,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -43177,6 +44372,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -43199,6 +44395,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -43241,6 +44438,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -43292,6 +44490,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -43314,6 +44513,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -43336,6 +44536,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -43358,6 +44559,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -43380,6 +44582,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -43402,6 +44605,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -43424,6 +44628,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -43437,6 +44642,7 @@
       "lat": 11.288494,
       "lng": 124.955892,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Tacloban Bypass Road",
@@ -43463,6 +44669,7 @@
       "lat": 11.246892,
       "lng": 125.006854,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -43505,6 +44712,7 @@
       "lat": 11.290006,
       "lng": 124.95988,
       "lptrp_nos": [
+        15,
         17
       ],
       "barangay": "Bagacay",
@@ -43526,6 +44734,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -43541,6 +44750,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "barangay": "Abucay",
@@ -43562,6 +44772,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "A. Mabini Street",
@@ -43599,6 +44810,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -43621,6 +44833,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Santo Niño Street",
@@ -43653,6 +44866,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "T. Claudio Street",
@@ -43675,6 +44889,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -43688,6 +44903,7 @@
       "lat": 11.24675,
       "lng": 125.008557,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Army Road",
@@ -43727,6 +44943,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -43800,6 +45017,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Tarcela Street",
@@ -43841,6 +45059,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -43856,6 +45075,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -43878,6 +45098,7 @@
       "lat": 11.233299,
       "lng": 124.988223,
       "lptrp_nos": [
+        15,
         19
       ],
       "street": "Congressman Artemio Mate Avenue",
@@ -43900,6 +45121,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -43922,6 +45144,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Justice Romualdez Street",
@@ -43944,6 +45167,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Rizal Avenue",
@@ -43976,6 +45200,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -44008,6 +45233,7 @@
       "lptrp_nos": [
         1,
         8,
+        15,
         19
       ],
       "street": "President Sergio Osmeña Avenue",
@@ -44049,6 +45275,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Paterno Street",
@@ -44095,6 +45322,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -44117,6 +45345,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -44149,6 +45378,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -44209,6 +45439,7 @@
       "lng": 124.991133,
       "lptrp_nos": [
         1,
+        15,
         17
       ],
       "street": "Anibong Road",
@@ -44282,6 +45513,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Salazar Street",
@@ -44304,6 +45536,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Ninoy Aquino Avenue",
@@ -44326,6 +45559,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -44348,6 +45582,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -44380,6 +45615,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -44402,6 +45638,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Lopez Jaena Street",
@@ -44434,6 +45671,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Zamora Street",
@@ -44456,6 +45694,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Gomez Street",
@@ -44530,6 +45769,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -44552,6 +45792,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -44574,6 +45815,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "P. Burgos Street",
@@ -44614,6 +45856,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "Avenida Veteranos",
@@ -44636,6 +45879,7 @@
         10,
         12,
         13,
+        15,
         17
       ],
       "street": "M. H. del Pilar Street",
@@ -44677,6 +45921,7 @@
       "lat": 11.262563,
       "lng": 124.966502,
       "lptrp_nos": [
+        15,
         17
       ],
       "street": "Maharlika Highway",

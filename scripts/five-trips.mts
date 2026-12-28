@@ -281,6 +281,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5),
     },
   ],
+  15: [
+    {
+      kind: "under 4 km",
+      from: "sta-elena",
+      to: "north-hill-junction",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "san-juanico-bridge-junction",
+      to: "flying-v-gas-station",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "sta-elena",
+      to: "savemore",
+      km: km(18),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "sta-elena",
+      km: km(16),
+    },
+    {
+      kind: "through downtown",
+      from: "st-pauls-hospital",
+      to: "tacloban-buddhist-temple",
+      km: km(3),
+    },
+  ],
   17: [
     {
       kind: "under 4 km",

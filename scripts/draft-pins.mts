@@ -62,6 +62,47 @@ const SOURCES: string = sourcesArg;
 const DRAFTS: string = draftsArg;
 const lptrpNo = Number(lptrpArg);
 
+// The landmarks that the routes by the Cabalawan Rotonda share (routes 6, 11
+// and 15), under the spelling of their guides. Drafts like the rest.
+const NORTH_HINTS: Record<string, { position: Position; note: string }> = {
+  "New Hope Village": {
+    position: [124.949012, 11.339272],
+    note: "The maintainer's hand pin for route 11, on Tacloban-Babatngon Road",
+  },
+  "New Kawayan Junction": {
+    position: [124.951864, 11.322377],
+    note: "The maintainer's hand pin for route 11, on Tacloban-Babatngon Road",
+  },
+  "San Juanico Bridge Junction": {
+    position: [124.958046, 11.292455],
+    note: "The maintainer's hand pin for route 11, at the Cabalawan Rotonda",
+  },
+  "Moderna Hardware Warehouse": {
+    position: [124.961845, 11.273611],
+    note: "The maintainer's hand pin for route 11, on Maharlika Highway",
+  },
+  "Villa Cesar Townhomes": {
+    position: [124.96577, 11.26566],
+    note: "The maintainer's hand pin for route 11, on Maharlika Highway",
+  },
+  "SOS Children's Village": {
+    position: [124.967813, 11.258697],
+    note: "OpenStreetMap SOS Children's Villages Tacloban, by Maharlika Highway",
+  },
+  "Flying V Gas Station": {
+    position: [124.974882, 11.252706],
+    note: "OpenStreetMap Flying V (way/821389584) on Maharlika Highway",
+  },
+  Rotunda: {
+    position: [124.983641, 11.245724],
+    note: "The Naga-Naga Rotonda on public/map/tacloban.pmtiles",
+  },
+  "Tacloban City Mosque": {
+    position: [124.988085, 11.250488],
+    note: "The maintainer's hand pin for route 11, on Anibong Road",
+  },
+};
+
 // Which guide each route takes (ADR 0017), and which of its two printed
 // directions runs from the terminal to downtown (inbound).
 export const ROUTE_GUIDES: Record<
@@ -289,6 +330,21 @@ export const ROUTE_GUIDES: Record<
       "Sun Alley St.": {
         position: [124.998766, 11.1969],
         note: "Sun Alley Street between Japan Street and Jupiter Alley Street on public/map/tacloban.pmtiles, 44 m from each",
+      },
+    },
+  },
+  15: {
+    file: "traditional",
+    page: 17,
+    inbound: 1,
+    terminal: PLACES["Sta. Elena"]!,
+    hints: {
+      ...NORTH_HINTS,
+      // The corner itself is a block north of Real Street, which the LPTRP
+      // takes. For the final check.
+      "Cor Juan Luna St & Justice Romualdez St": {
+        position: [125.005854, 11.241023],
+        note: "The point of Real Street nearest to Juan Luna Street on public/map/tacloban.pmtiles",
       },
     },
   },

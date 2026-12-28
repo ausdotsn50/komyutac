@@ -193,6 +193,31 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     // Julio Street" on the way back, as on route 12.
     sameRoads: [["Don Julio Street", "V&G Don Julio Street"]],
   },
+  // The route plan's 17.88 km is one way: decided on 2026-12-28, for
+  // acceptance testing (#95). Both guides print the same landmarks and km.
+  15: {
+    guides: [
+      { file: "traditional", page: 17 },
+      { file: "modern", page: 10 },
+    ],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // On the way in, the LPTRP takes Sergio Osmeña Avenue and Cong. Mate
+    // Avenue, not Anibong Road, where the mosque and the temple are.
+    leftOut: [14, 15],
+    // The guide and the LPTRP's streets space the junctions north of the
+    // Cabalawan Rotonda differently, both ways. By Sergio Osmeña Avenue, and
+    // downtown by Magsaysay Boulevard, the streets are longer (ADR 0032).
+    shortStretches: [
+      { fromKm: 0, toKm: 7, roadKm: 6.73 },
+      { fromKm: 12, toKm: 16, roadKm: 5.35 },
+      { fromKm: 16, toKm: 18, roadKm: 3.17 },
+      { fromKm: 20, toKm: 22, roadKm: 2.03 },
+      { fromKm: 27, toKm: 34, roadKm: 6.86 },
+    ],
+  },
   // The route plan's 9.65 km is one way: decided on 2026-12-28, for acceptance
   // testing (#98). Both documents name Peerless Village as the terminal.
   17: {

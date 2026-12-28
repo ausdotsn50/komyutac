@@ -35,17 +35,19 @@ describe("the route pages", () => {
   });
 });
 
-describe("a route with only its route plan (Sta. Elena)", async () => {
-  const html = await render("15-sta-elena");
+describe("a route with only its route plan (Camansihay)", async () => {
+  const html = await render("14-camansihay-via-ridgeview-subdivision");
 
   it("is named like the Routes heading, with no photo card", () => {
-    expect(html).toMatch(/<h1 [^>]*>Sta\. Elena<\/h1>/);
-    expect(html).toContain(">Tacloban City – Sta. Elena<");
+    expect(html).toMatch(/<h1 [^>]*>Camansihay<\/h1>/);
+    expect(html).toContain(
+      ">Tacloban City – Camansihay via Ridgeview Subdivision<",
+    );
     expect(html).not.toContain("<img");
   });
 
   it("gives the two route plan facts", () => {
-    expect(text(html)).toContain("Length in the route plan17.88 km");
+    expect(text(html)).toContain("Length in the route plan15.16 km");
     expect(text(html)).toContain("Vehicle classPUJ Class 2");
   });
 
@@ -54,14 +56,14 @@ describe("a route with only its route plan (Sta. Elena)", async () => {
     expect(text(html)).not.toContain("Jeepney fares do not apply");
   });
 
-  it("lists its 18 streets from Sta. Elena and back, in order", () => {
+  it("lists its 20 streets from Camansihay and back, in order", () => {
     const streets = html.slice(html.indexOf('id="route-streets"'));
-    expect(streets.match(/<li/g)).toHaveLength(18);
+    expect(streets.match(/<li/g)).toHaveLength(20);
     expect(text(streets)).toContain(
-      "From Sta. Elena and back, in the route plan’s order",
+      "From Camansihay (Knightsridge Subdivision) and back, in the route plan’s order",
     );
     const order = [
-      "Sta. Elena",
+      "Camansihay (Knightsridge Subdivision)",
       "Tacloban City-Babatngon Road",
       "New Bus Terminal",
       "Anibong Road",

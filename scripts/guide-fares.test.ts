@@ -69,10 +69,10 @@ describe("checkGuide", () => {
 
   it.each(built)("finds nothing wrong with route %i", (lptrpNo, plate) => {
     const guide = GUIDES.find((each) => each.plate === plate)!;
-    const routePlaceIds = GUIDE_ROUTES[lptrpNo]?.placeIds;
-    expect(whatIsWrong({ ...dataOf(lptrpNo), guide, routePlaceIds })).toEqual(
-      [],
-    );
+    const { placeIds: routePlaceIds, leftOut } = GUIDE_ROUTES[lptrpNo] ?? {};
+    expect(
+      whatIsWrong({ ...dataOf(lptrpNo), guide, routePlaceIds, leftOut }),
+    ).toEqual([]);
   });
 
   // As on route 3's guide, AXA9498: the discounted fare at km 10.2 is printed

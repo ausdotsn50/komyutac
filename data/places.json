@@ -855,12 +855,82 @@
     }
   },
   {
-    "id": "peerless-village",
-    "name": "Peerless Village",
+    "id": "sta-elena",
+    "name": "Sta Elena",
     "names_seen": [],
     "coords": {
-      "lat": 11.290483,
-      "lng": 124.961967,
+      "lat": 11.341098,
+      "lng": 124.936656,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "new-hope-village",
+    "name": "New Hope Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.339159,
+      "lng": 124.948901,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "north-kawayan-junction",
+    "name": "New Kawayan Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.322366,
+      "lng": 124.951833,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "north-hill-junction",
+    "name": "North Hill Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.316495,
+      "lng": 124.953939,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "st-francis-village-junction",
+    "name": "St Francis Village Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.310592,
+      "lng": 124.955973,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "villa-de-tacloban",
+    "name": "Villa De Tacloban",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.304664,
+      "lng": 124.957882,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "brgy-97-cabalawan-marker",
+    "name": "Brgy 97, Cabalawan Marker",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.298429,
+      "lng": 124.957951,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "san-juanico-bridge-junction",
+    "name": "San Juanico Bridge Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.292457,
+      "lng": 124.958068,
       "source": "draft"
     }
   },
@@ -876,8 +946,10 @@
   },
   {
     "id": "moderna-hardware-warehouse",
-    "name": "Moderna Hardware",
-    "names_seen": [],
+    "name": "Moderna Hardware Warehouse",
+    "names_seen": [
+      "Moderna Hardware"
+    ],
     "coords": {
       "lat": 11.27361,
       "lng": 124.961842,
@@ -919,8 +991,8 @@
     "name": "Rotunda",
     "names_seen": [],
     "coords": {
-      "lat": 11.245637,
-      "lng": 124.983722,
+      "lat": 11.245261,
+      "lng": 124.982999,
       "source": "draft"
     }
   },
@@ -941,6 +1013,26 @@
     "coords": {
       "lat": 11.248431,
       "lng": 124.99396,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cor-juan-luna-st-and-justice-romualdez-st",
+    "name": "Cor Juan Luna St & Justice Romualdez St",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.241023,
+      "lng": 125.005854,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "peerless-village",
+    "name": "Peerless Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.290483,
+      "lng": 124.961967,
       "source": "draft"
     }
   },

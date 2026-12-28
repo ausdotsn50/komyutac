@@ -47,7 +47,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   // draft pins and a line not yet checked by eye (ADR 0025).
   13: ["checked_line", "accepted_pins"],
   14: NOTHING_YET,
-  15: NOTHING_YET,
+  15: ["checked_line", "accepted_pins"],
   16: NOTHING_YET,
   17: ["checked_line", "accepted_pins"],
   18: NOTHING_YET,
