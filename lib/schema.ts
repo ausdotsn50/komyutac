@@ -47,9 +47,9 @@ const RouteFareGuideSchema = z.strictObject({
 });
 export type RouteFareGuide = z.infer<typeof RouteFareGuideSchema>;
 
-// A short stretch (ADR 0026): from one landmark to a later one, by chainage,
-// the fare guide gives more km than the LPTRP's streets hold, and no pin can
-// fix it. The guide's km and fares stay as printed, and T11 compares the
+// A short stretch (ADR 0026) or a long stretch (ADR 0032): from one landmark to
+// a later one, by chainage, the fare guide gives more or fewer km than the
+// LPTRP's streets hold, and no pin can fix it. The guide's km and fares stay as printed, and T11 compares the
 // stretch with road_km, the km of the LPTRP's streets, instead of the guide.
 // to_km can be the circuit, where the loop closes at km 0.
 const ShortStretchSchema = z
@@ -62,11 +62,15 @@ const ShortStretchSchema = z
     message: "from_km must come before to_km",
     path: ["to_km"],
   })
-  .refine((stretch) => stretch.road_km < stretch.to_km - stretch.from_km, {
-    message:
-      "road_km must be shorter than the guide's km from from_km to to_km: only a short stretch is named",
-    path: ["road_km"],
-  });
+  .refine(
+    (stretch) =>
+      Math.abs(stretch.road_km - (stretch.to_km - stretch.from_km)) > 1e-6,
+    {
+      message:
+        "road_km must differ from the guide's km from from_km to to_km: only a short or a long stretch is named",
+      path: ["road_km"],
+    },
+  );
 export type ShortStretch = z.infer<typeof ShortStretchSchema>;
 
 // A listing of the LPTRP's street sequence that the line only crosses (ADR
@@ -103,6 +107,9 @@ export const RouteSchema = z
     // The route plan's length covers one way only (ADR 0030). It never says
     // so itself: a person decides it, route by route.
     plan_length_one_way: z.literal(true).optional(),
+    // The route plan decides when the fare guide's total is over the 2 km
+    // limit (ADR 0032). A person names the route.
+    plan_decides: z.literal(true).optional(),
     street_sequence: z.array(text).min(2),
     circuit_km: length.optional(),
     // One guide for each vehicle type, in the order they were entered. The

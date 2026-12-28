@@ -470,6 +470,7 @@ function guideRouteRecord(
   const last = streets.at(-1);
   const official = entry.official_length_km;
   const oneWay = GUIDE_ROUTES[entry.lptrp_no]?.planLengthOneWay;
+  const planDecides = GUIDE_ROUTES[entry.lptrp_no]?.planDecides;
   const shortStretches = GUIDE_ROUTES[entry.lptrp_no]?.shortStretches ?? [];
   const sameRoads = GUIDE_ROUTES[entry.lptrp_no]?.sameRoads ?? [];
   const crossedStreets = GUIDE_ROUTES[entry.lptrp_no]?.crossedStreets ?? [];
@@ -486,6 +487,7 @@ function guideRouteRecord(
     authorized_units: entry.authorized_units,
     official_length_km: official,
     plan_length_one_way: oneWay,
+    plan_decides: planDecides,
     street_sequence: streets,
     circuit_km: guideCircuitKm,
     fare_guides: routeGuides.map((each) => ({
@@ -502,12 +504,12 @@ function guideRouteRecord(
           ]),
       ...(guideCircuitKm !== official
         ? [
-            `The LTFRB fare guide (${plateWords(guide)}) gives a ${guideCircuitKm} km circuit; the LPTRP gives ${official} km${oneWay ? ", taken as one way (ADR 0030)" : ""}.`,
+            `The LTFRB fare guide (${plateWords(guide)}) gives a ${guideCircuitKm} km circuit; the LPTRP gives ${official} km${oneWay ? ", taken as one way (ADR 0030)" : ""}.${planDecides ? " The route plan decides the road (ADR 0032)." : ""}`,
           ]
         : []),
       ...shortStretches.map(
         ({ fromKm, toKm, roadKm }) =>
-          `The LTFRB fare guide (${plateWords(guide)}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (ADR 0026).`,
+          `The LTFRB fare guide (${plateWords(guide)}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (${roadKm < toKm - fromKm ? "ADR 0026" : "ADR 0032"}).`,
       ),
       ...sameRoads.map(
         (names) =>

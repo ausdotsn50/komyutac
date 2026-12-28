@@ -33,6 +33,19 @@ describe("routeFlags", () => {
     );
   });
 
+  it("names a long stretch, and a length over the limit where the plan decides (ADR 0032)", () => {
+    const planDecides = RouteSchema.parse({
+      ...route7,
+      official_length_km: 18,
+      plan_decides: true,
+      short_stretches: [{ from_km: 5, to_km: 7, road_km: 3 }],
+    });
+    expect(routeFlags(planDecides, undefined, [], [])).toEqual([
+      "the fare guide's 14 km and the route plan's 18 km are 4 km apart (over the 2 km limit, and the route plan decides, ADR 0032)",
+      "km 5 to km 7 is a long stretch: 2 km in the fare guide and 3 km on the LPTRP's streets (ADR 0032)",
+    ]);
+  });
+
   it("lists none of them when the route names none", () => {
     expect(routeFlags(RouteSchema.parse(route7), undefined, [], [])).toEqual([
       "the fare guide's 14 km and the route plan's 14.22 km are 0.22 km apart (within the 2 km limit)",

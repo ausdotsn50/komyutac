@@ -1,9 +1,16 @@
 // The flags of a route, in words, for the final check and acceptance testing
 // (ADR 0025): the km between the fare guide and the route plan when within
-// the limit (ADR 0022), each short stretch (ADR 0026), each same road and
+// the limit (ADR 0022), each short or long
+// stretch (ADR 0026, ADR 0032), each same road and
 // each crossed street (ADR 0027). `pnpm data:status` prints them.
 import { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } from "./completeness";
-import { planLoopKm, shortStretchFlags, toMetre } from "./route-line";
+import {
+  kmOverLimit,
+  planLoopKm,
+  shortStretchFlags,
+  stretchKind,
+  toMetre,
+} from "./route-line";
 import type { Place, Route, RouteLine, RouteStop } from "./schema";
 
 const ORDINALS = ["first", "second", "third", "fourth", "fifth"];
@@ -30,7 +37,11 @@ export function routeFlags(
   const difference = lengthDifference(route);
   if (difference && difference.km > 0 && difference.overKm === undefined) {
     flags.push(
-      `the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km${route.plan_length_one_way ? ` one way, ${planLoopKm(route)} km both ways (ADR 0030),` : ""} are ${difference.km} km apart (within the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit)`,
+      `the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km${route.plan_length_one_way ? ` one way, ${planLoopKm(route)} km both ways (ADR 0030),` : ""} are ${difference.km} km apart (${
+        kmOverLimit(difference.km, MAX_GUIDE_PLAN_DIFFERENCE_KM) === undefined
+          ? `within the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit`
+          : `over the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit, and the route plan decides, ADR 0032`
+      })`,
     );
   }
   flags.push(
@@ -38,7 +49,7 @@ export function routeFlags(
       ? shortStretchFlags(route, line, stops, places)
       : route.short_stretches.map(
           (stretch) =>
-            `km ${stretch.from_km} to km ${stretch.to_km} is a short stretch: ${toMetre(stretch.to_km - stretch.from_km)} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (ADR 0026)`,
+            `km ${stretch.from_km} to km ${stretch.to_km} is a ${stretchKind(stretch).words}: ${toMetre(stretch.to_km - stretch.from_km)} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (${stretchKind(stretch).adr})`,
         )),
   );
   for (const names of route.same_roads) {

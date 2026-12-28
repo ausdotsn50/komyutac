@@ -42,6 +42,18 @@ describe("the fare guide's total against the route plan's length", () => {
     );
   });
 
+  it("never stops a route where the route plan decides (route 11, ADR 0032)", () => {
+    const route11 = {
+      circuit_km: km(32.9),
+      official_length_km: km(18.85),
+      plan_length_one_way: true as const,
+    };
+    expect(lengthDifference(route11)).toEqual({ km: 4.8, overKm: 2.8 });
+    expect(lengthDifference({ ...route11, plan_decides: true })).toEqual({
+      km: 4.8,
+    });
+  });
+
   it("stops a route whose only problem is the difference", () => {
     // The line is 14.02 km, so it matches the guide and passes T10.
     const { route, dataset } = withLengths(14, 16.01);

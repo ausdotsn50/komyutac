@@ -4,6 +4,7 @@
 //   3. a route line that passes its checks (T8 to T11, lib/route-line.ts)
 //   4. a fare period for the vehicle type of one of its fare guides
 // and a fare guide total within 2 km of the route plan's length (ADR 0022),
+// unless a person named the route as one where the plan decides (ADR 0032),
 // and no stop at a draft pin: a pin a script placed that nobody has accepted
 // by eye yet (ADR 0018), and a line a person has checked by eye: a line the
 // router guessed can pass every check and still take the wrong street.
@@ -30,18 +31,21 @@ export type MissingPart =
  * How far apart the fare guide's total and the route plan's length are, with
  * `overKm` when that is over the limit and stops the route. A difference
  * within the limit is only a flag on the route, which scripts/build-routes.mts
- * writes. A length that is one way counts twice (ADR 0030). Undefined when the
- * route has no fare guide in data/.
+ * writes. A length that is one way counts twice (ADR 0030). A route where the
+ * route plan decides never stops here (ADR 0032). Undefined when the route has
+ * no fare guide in data/.
  */
 export function lengthDifference(
   route: Pick<
     Route,
-    "circuit_km" | "official_length_km" | "plan_length_one_way"
+    "circuit_km" | "official_length_km" | "plan_length_one_way" | "plan_decides"
   >,
 ): { km: Km; overKm?: Km } | undefined {
   if (route.circuit_km === undefined) return undefined;
   const difference = toMetre(Math.abs(route.circuit_km - planLoopKm(route)));
-  const overKm = kmOverLimit(difference, MAX_GUIDE_PLAN_DIFFERENCE_KM);
+  const overKm = route.plan_decides
+    ? undefined
+    : kmOverLimit(difference, MAX_GUIDE_PLAN_DIFFERENCE_KM);
   return overKm === undefined ? { km: difference } : { km: difference, overKm };
 }
 

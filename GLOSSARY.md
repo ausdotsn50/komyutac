@@ -28,6 +28,10 @@ _Avoid_: Estimated pin, fake pin
 A part of a route, from one **landmark** to a later one, where the **fare guide** gives more km than the streets of the **route plan** hold. The guide's km and fares stay, the **route line** stays on the streets, and the route carries a flag (ADR 0026).
 _Avoid_: Gap, missing km
 
+**Long stretch**:
+The opposite of a **short stretch**: the streets of the **route plan** hold more km than the **fare guide** gives, from one **landmark** to a later one. The guide's km and fares stay, and the route carries a flag (ADR 0032).
+_Avoid_: Detour, which suggests that the units leave the route
+
 **Same road**:
 Two or more **route plan** names for one road on the map, such as "Don Julio Street" and "V&G Don Julio Street". The line checks take them as one street, and the route carries a flag (ADR 0027).
 _Avoid_: Alias, which suggests the names are interchangeable everywhere

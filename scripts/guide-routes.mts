@@ -20,6 +20,9 @@ import type { RoutePlaceIds } from "./guide-places.mts";
 // compares that stretch with `roadKm`, and the route gets a flag. Name one
 // only when the sources disagree, never to pass a check.
 //
+// The same list names a long stretch (ADR 0032), where the LPTRP's streets hold
+// more km than the guide: `roadKm` is then more than the guide's km.
+//
 // A same road (ADR 0027) is a list of LPTRP street names that are one road
 // on the map, first name first: route 1's "Luzon Avenue Extension", "Entrance
 // Road" and "Kassel City Entrance Road" are one Luzon Avenue. A crossed street
@@ -39,6 +42,9 @@ import type { RoutePlaceIds } from "./guide-places.mts";
 // decided covers one way only. The checks then take twice that length, and the
 // route gets a flag. Never set it to pass a check.
 //
+// `planDecides` (ADR 0032) lets a route continue when its two lengths differ by
+// more than 2 km, because its road fits the route plan. A person names it.
+//
 // A guide with `noPlate` is a blank copy that prints no plate and no case
 // number (ADR 0031). Without it, such a guide stops the route builder.
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
@@ -48,6 +54,7 @@ export type GuideRoute = {
   guides: { file: string; page: number; noPlate?: true }[];
   inbound: 0 | 1;
   planLengthOneWay?: true;
+  planDecides?: true;
   shortStretches?: ShortStretch[];
   sameRoads?: string[][];
   crossedStreets?: CrossedStreet[];

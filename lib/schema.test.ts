@@ -138,13 +138,22 @@ describe("RouteSchema", () => {
     expect(RouteSchema.parse(route7).short_stretches).toEqual([]);
   });
 
-  it("rejects a short stretch whose road is not shorter than the guide", () => {
+  it("accepts a long stretch, where the road is longer (route 15, ADR 0032)", () => {
+    expect(
+      problems(RouteSchema, {
+        ...route7,
+        short_stretches: [{ from_km: 9, to_km: 11, road_km: 3 }],
+      }),
+    ).toBe("");
+  });
+
+  it("rejects a named stretch whose road and guide are the same length", () => {
     expect(
       problems(RouteSchema, {
         ...route7,
         short_stretches: [{ from_km: 9, to_km: 12, road_km: 3 }],
       }),
-    ).toContain("road_km must be shorter than the guide's km");
+    ).toContain("road_km must differ from the guide's km");
   });
 
   it("rejects a short stretch that ends before it starts", () => {

@@ -9,10 +9,17 @@
 //   T11 from each pinned landmark to the next, it is within 0.2 km of the guide,
 //       and each landmark with no pin has a stand-in pin on it; a short
 //       stretch the route names is within 0.2 km of the LPTRP's streets
-// The limits are in ADR 0021, short stretches in ADR 0026, same roads and
+// The limits are in ADR 0021, short stretches in ADR 0026, long ones in ADR
+// 0032, same roads and
 // crossed listings in ADR 0027, and places between the terminals in ADR 0029.
 import { distanceKm, type LatLng } from "./geo";
-import type { Place, Route, RouteLine, RouteStop } from "./schema";
+import type {
+  Place,
+  Route,
+  RouteLine,
+  RouteStop,
+  ShortStretch,
+} from "./schema";
 import { km, type Km } from "./types";
 
 /** T8: an unlisted link longer than this means the line left the LPTRP streets. */
@@ -360,6 +367,12 @@ export function lengthOffOfficial(
   return overKm === undefined ? compared : { ...compared, overKm };
 }
 
+/** What to call a stretch the route names, and the decision that allows it. */
+export const stretchKind = (stretch: ShortStretch) =>
+  stretch.road_km < stretch.to_km - stretch.from_km
+    ? { words: "short stretch", adr: "ADR 0026" }
+    : { words: "long stretch", adr: "ADR 0032" };
+
 /** A pinned landmark found along the line. */
 type LandmarkOnLine = { name: string; chainageKm: number; lineKm: number };
 
@@ -368,7 +381,7 @@ type LandmarkOnLine = { name: string; chainageKm: number; lineKm: number };
  * its own, so a small difference doesn't add up along the route. The line is
  * a loop: the last landmark's next one is the first, past the end of the line.
  *
- * A short stretch the route names (ADR 0026) is compared with its km on the
+ * A short or a long stretch the route names (ADR 0026, ADR 0032) is compared with its km on the
  * LPTRP's streets instead of the guide's, as one stretch from end to end, and
  * comes back as a flag when it passes. The stretches between the landmarks
  * inside it aren't checked on their own: the guide's km don't fit there.
@@ -418,11 +431,12 @@ function stretchResults(
   });
 
   for (const stretch of route.short_stretches) {
+    const kind = stretchKind(stretch);
     const from = found.find((each) => each.chainageKm === stretch.from_km);
     const to = found.find((each) => each.chainageKm === stretch.to_km);
     if (!from || !to) {
       problems.push(
-        `T11: the short stretch from km ${stretch.from_km} to km ${stretch.to_km} needs a pinned landmark at each end`,
+        `T11: the ${kind.words} from km ${stretch.from_km} to km ${stretch.to_km} needs a pinned landmark at each end`,
       );
       continue;
     }
@@ -430,10 +444,10 @@ function stretchResults(
     const inGuideKm = toMetre(to.chainageKm - from.chainageKm);
     const offKm = Math.abs(onLineKm - stretch.road_km);
     const overKm = kmOverLimit(offKm, STRETCH_TOLERANCE_KM);
-    const what = `T11: ${from.name} (km ${from.chainageKm}) to ${to.name} (km ${to.chainageKm}) is a short stretch: ${toMetre(onLineKm)} km along the line`;
+    const what = `T11: ${from.name} (km ${from.chainageKm}) to ${to.name} (km ${to.chainageKm}) is a ${kind.words}: ${toMetre(onLineKm)} km along the line`;
     if (overKm === undefined) {
       flags.push(
-        `${what}, ${inGuideKm} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (ADR 0026)`,
+        `${what}, ${inGuideKm} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (${kind.adr})`,
       );
     } else {
       problems.push(

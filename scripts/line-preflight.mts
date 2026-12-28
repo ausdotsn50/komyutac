@@ -77,6 +77,7 @@ export function preflight({
     ...route,
     circuit_km: km(loop.circuitKm),
     plan_length_one_way: entry.planLengthOneWay,
+    plan_decides: entry.planDecides,
     short_stretches: (entry.shortStretches ?? []).map(
       ({ fromKm, toKm, roadKm }) => ({
         from_km: km(fromKm),
