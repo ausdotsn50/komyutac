@@ -121,6 +121,9 @@ type Guide = {
   lptrp_no: number | null;
   directions: { printed_name: string; rows: GuideRow[] }[];
 };
+/** A guide's plate in words: a blank copy prints none (ADR 0031). */
+const plateWords = (guide: Guide) =>
+  guide.plate ? `plate ${guide.plate}` : "no plate";
 type PinSource = "manual" | "draft";
 
 const guides = (readJson(GUIDES_FILE) as { guides: Guide[] }).guides;
@@ -153,15 +156,20 @@ const stopWords = (stop: GuideStop) =>
 for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
   const lptrpNo = Number(no);
   const routeGuides: Guide[] = [];
-  for (const { file, page } of config.guides) {
+  for (const { file, page, noPlate } of config.guides) {
     const where = `guide ${file} p. ${page}`;
-    const guide = guides.find(
+    const found = guides.find(
       (candidate) => candidate.file === file && candidate.page === page,
     );
-    if (!guide) {
+    if (!found) {
       problems.push(`route ${lptrpNo}: no ${where}`);
       continue;
     }
+    // An empty "Case No:" is read from the PDF as its colon only.
+    const guide = {
+      ...found,
+      case_no: /[A-Z0-9]/i.test(found.case_no ?? "") ? found.case_no : null,
+    };
     if (guide.lptrp_no !== lptrpNo) {
       problems.push(
         `route ${lptrpNo}: ${where} is matched to route ${guide.lptrp_no}`,
@@ -172,7 +180,13 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
         `route ${lptrpNo}: ${where} is a ${guide.vehicle_class} guide, not a vehicle type with a rate`,
       );
     }
-    if (!guide.plate || !guide.case_no) {
+    if (noPlate) {
+      if (guide.plate || guide.case_no) {
+        problems.push(
+          `route ${lptrpNo}: ${where} prints a plate or a case number, so it is no blank copy`,
+        );
+      }
+    } else if (!guide.plate || !guide.case_no) {
       problems.push(
         `route ${lptrpNo}: ${where} prints no plate or no case number`,
       );
@@ -455,6 +469,7 @@ function guideRouteRecord(
   const first = streets[0];
   const last = streets.at(-1);
   const official = entry.official_length_km;
+  const oneWay = GUIDE_ROUTES[entry.lptrp_no]?.planLengthOneWay;
   const shortStretches = GUIDE_ROUTES[entry.lptrp_no]?.shortStretches ?? [];
   const sameRoads = GUIDE_ROUTES[entry.lptrp_no]?.sameRoads ?? [];
   const crossedStreets = GUIDE_ROUTES[entry.lptrp_no]?.crossedStreets ?? [];
@@ -470,12 +485,13 @@ function guideRouteRecord(
     lptrp_mode: entry.mode,
     authorized_units: entry.authorized_units,
     official_length_km: official,
+    plan_length_one_way: oneWay,
     street_sequence: streets,
     circuit_km: guideCircuitKm,
     fare_guides: routeGuides.map((each) => ({
       vehicle_class: each.vehicle_class,
-      plate: each.plate,
-      case_no: each.case_no,
+      plate: each.plate ?? undefined,
+      case_no: each.case_no ?? undefined,
     })),
     flags: [
       ...(entry.flags ?? []).map((flag) => `LPTRP transcription: ${flag}`),
@@ -486,12 +502,12 @@ function guideRouteRecord(
           ]),
       ...(guideCircuitKm !== official
         ? [
-            `The LTFRB fare guide (plate ${guide.plate}) gives a ${guideCircuitKm} km circuit; the LPTRP gives ${official} km.`,
+            `The LTFRB fare guide (${plateWords(guide)}) gives a ${guideCircuitKm} km circuit; the LPTRP gives ${official} km${oneWay ? ", taken as one way (ADR 0030)" : ""}.`,
           ]
         : []),
       ...shortStretches.map(
         ({ fromKm, toKm, roadKm }) =>
-          `The LTFRB fare guide (plate ${guide.plate}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (ADR 0026).`,
+          `The LTFRB fare guide (${plateWords(guide)}) gives ${Number((toKm - fromKm).toFixed(3))} km from km ${fromKm} to km ${toKm}; the LPTRP's streets give ${roadKm} km. The guide's km and fares are kept as printed (ADR 0026).`,
       ),
       ...sameRoads.map(
         (names) =>
@@ -560,7 +576,7 @@ for (const [
     (id) => !places.find((place) => place.id === id)?.coords,
   );
   console.log(
-    `Route ${lptrpNo} from guide ${guide.file} p. ${guide.page} (plate ${guide.plate}${
+    `Route ${lptrpNo} from guide ${guide.file} p. ${guide.page} (${plateWords(guide)}${
       routeGuides.length > 1
         ? `, and the same km on ${routeGuides
             .slice(1)

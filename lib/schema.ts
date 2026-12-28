@@ -38,10 +38,12 @@ export type VehicleClass = z.infer<typeof VehicleClassSchema>;
 // landmarks at the same km, so the route keeps one list of stops.
 const RouteFareGuideSchema = z.strictObject({
   vehicle_class: VehicleClassSchema,
+  // Missing on a blank copy of a guide, which prints neither (ADR 0031).
   plate: z
     .string()
-    .regex(/^[A-Z0-9]+$/, "use the plate as printed, for example HVU429"),
-  case_no: text,
+    .regex(/^[A-Z0-9]+$/, "use the plate as printed, for example HVU429")
+    .optional(),
+  case_no: text.optional(),
 });
 export type RouteFareGuide = z.infer<typeof RouteFareGuideSchema>;
 
@@ -98,6 +100,9 @@ export const RouteSchema = z
     lptrp_mode: text,
     authorized_units: z.int().positive(),
     official_length_km: length,
+    // The route plan's length covers one way only (ADR 0030). It never says
+    // so itself: a person decides it, route by route.
+    plan_length_one_way: z.literal(true).optional(),
     street_sequence: z.array(text).min(2),
     circuit_km: length.optional(),
     // One guide for each vehicle type, in the order they were entered. The
@@ -219,12 +224,14 @@ export const RouteStopSchema = z.strictObject({
   chainage_km: distance,
   printed_direction: z.enum(["inbound", "outbound"]),
   printed_km: z.number().nonnegative(),
+  // Missing when the guide prints no plate (ADR 0031).
   matrix_plate: z
     .string()
     .regex(
       /^[A-Z0-9]+$/,
       "use the plate as printed, for example 084402 or HVP458",
-    ),
+    )
+    .optional(),
 });
 export type RouteStop = z.infer<typeof RouteStopSchema>;
 

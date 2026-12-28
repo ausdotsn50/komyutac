@@ -76,6 +76,7 @@ export function preflight({
   const built: Route = {
     ...route,
     circuit_km: km(loop.circuitKm),
+    plan_length_one_way: entry.planLengthOneWay,
     short_stretches: (entry.shortStretches ?? []).map(
       ({ fromKm, toKm, roadKm }) => ({
         from_km: km(fromKm),

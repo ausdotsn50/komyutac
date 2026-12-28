@@ -32,6 +32,15 @@ const AIRCON_MODERN = [
   "Succeeding kilometers = Additional P 1.76 per kilometer",
   "NOTE: Fares are rounded off to the nearest 25 centavos",
 ];
+const NON_AIRCON_MODERN = [
+  "REGULAR",
+  "First Four (4) kilometers = P 14.00",
+  "Succeeding kilometers = Additional P 1.80 per kilometer",
+  "STUDENT/ELDERLY/DISABLED ( 20% Discount )",
+  "First Four (4) kilometers = P 11.25",
+  "Succeeding kilometers = Additional P 1.44 per kilometer",
+  "NOTE: Fares are rounded off to the nearest 25 centavos",
+];
 
 export const guide1: FareGuide = {
   plate: "HVU734",
@@ -435,6 +444,69 @@ export const airconGuide13: FareGuide = {
   ],
 };
 
+/** A blank copy: it prints no plate and no case number (ADR 0031). */
+export const guide19: FareGuide = {
+  lptrp_no: 19,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Robinsons Marasbaras", "0.00", "0.00"],
+        [1, "Coca Cola Rotunda", "12.00", "9.50"],
+        [2, "Calanipawan Road Junction", "12.00", "9.50"],
+        [3, "Nicolas Tire Supply", "12.00", "9.50"],
+        [4, "South Pacific Hardware", "12.00", "9.50"],
+        [5, "CIE School", "13.75", "11.00"],
+        [5.5, "Robinsons Abucay Terminal", "14.75", "11.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Robinsons Abucay Terminal", "0.00", "0.00"],
+        [1, "Ultrasteel", "12.00", "9.50"],
+        [2, "Ninoy Aquino Ave Junction", "12.00", "9.50"],
+        [3, "Primark Town Center", "12.00", "9.50"],
+        [4, "Caltex Gasoline Station", "12.00", "9.50"],
+        [5, "League One", "13.75", "11.00"],
+        [5.5, "Robinsons Marasbaras", "14.75", "11.75"],
+      ]),
+    },
+  ],
+};
+
+/** Prints the fares of km 5.5 as for 6 km. */
+export const nonAirconGuide19: FareGuide = {
+  plate: "NBQ8155",
+  lptrp_no: 19,
+  vehicle_class: "non_aircon_modern_puj",
+  computation: NON_AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Robinsons Marasbaras", "0.00", "0.00"],
+        [1, "Coca Cola Rotunda", "14.00", "11.25"],
+        [2, "Calanipawan Road Junction", "14.00", "11.25"],
+        [3, "Nicolas Tire Supply", "14.00", "11.25"],
+        [4, "South Pacific Hardware", "14.00", "11.25"],
+        [5, "CIE School", "15.80", "12.75"],
+        [5.5, "Robinsons Abucay Terminal", "17.50", "14.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Robinsons Abucay Terminal", "0.00", "0.00"],
+        [1, "Ultrasteel", "14.00", "11.25"],
+        [2, "Ninoy Aquino Ave Junction", "14.00", "11.25"],
+        [3, "Primark Town Center", "14.00", "11.25"],
+        [4, "Caltex Gasoline Station", "14.00", "11.25"],
+        [5, "League One", "15.75", "12.75"],
+        [5.5, "Robinsons Marasbaras", "17.50", "14.00"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -463,4 +535,6 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...airconGuide12, file: "modern", page: 5 },
   { ...guide13, file: "traditional", page: 12 },
   { ...airconGuide13, file: "modern", page: 7 },
+  { ...guide19, file: "traditional", page: 2 },
+  { ...nonAirconGuide19, file: "non-aircon-modern", page: 3 },
 ];

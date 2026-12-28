@@ -39,9 +39,14 @@ if (!folder) {
 const readJson = (file: string): unknown =>
   JSON.parse(readFileSync(path.join(folder, file), "utf8"));
 
-const { guides } = readJson("fare-matrices/guides.json") as {
-  guides: FareGuide[];
+const { guides: transcribed } = readJson("fare-matrices/guides.json") as {
+  guides: (Omit<FareGuide, "plate"> & { plate?: string | null })[];
 };
+// The file writes null where a guide prints no plate (ADR 0031).
+const guides: FareGuide[] = transcribed.map((guide) => ({
+  ...guide,
+  plate: guide.plate ?? undefined,
+}));
 
 /** The most problems of one check that are printed: one wrong km changes many pairs. */
 const MOST_SHOWN = 5;
@@ -82,7 +87,9 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   if (!own || plates.size > 1) {
     report(
       "guide",
-      [`Needs one guide in the folder with plate ${[...plates].join(" or ")}`],
+      [
+        `Needs one guide in the folder with plate ${[...plates].map((plate) => plate ?? "not printed").join(" or ")}`,
+      ],
       "",
     );
     continue;
@@ -91,7 +98,7 @@ for (const route of routeRepository.listRoutes({ includeIncomplete: true })) {
   // The guide the route is built from, then the other guides of the route,
   // such as the one for another vehicle type.
   for (const guide of [own, ...ofRoute.filter((other) => other !== own)]) {
-    const check = `guide ${guide.plate}, ${guide.vehicle_class}`;
+    const check = `guide ${guide.plate ?? "with no plate"}, ${guide.vehicle_class}`;
     if (!sameLandmarks(own, guide, routePlaceIds)) {
       console.log(`     ${check}: not compared, it lists other landmarks`);
       continue;

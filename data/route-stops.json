@@ -886,5 +886,89 @@
     "printed_direction": "outbound",
     "printed_km": 7,
     "matrix_plate": "HVD939"
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "robinsons-south",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "coca-cola-rotunda",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "calanipawan-road-junction",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "nicolas-tire-supply",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "south-pacific-hardware",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "cie-school",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "new-bus-terminal",
+    "chainage_km": 5.5,
+    "printed_direction": "outbound",
+    "printed_km": 0
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "ultrasteel",
+    "chainage_km": 6.5,
+    "printed_direction": "outbound",
+    "printed_km": 1
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "ninoy-aquino-ave-junction",
+    "chainage_km": 7.5,
+    "printed_direction": "outbound",
+    "printed_km": 2
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "primark-town-center",
+    "chainage_km": 8.5,
+    "printed_direction": "outbound",
+    "printed_km": 3
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "caltex-gasoline-station",
+    "chainage_km": 9.5,
+    "printed_direction": "outbound",
+    "printed_km": 4
+  },
+  {
+    "lptrp_no": 19,
+    "place_id": "league-one",
+    "chainage_km": 10.5,
+    "printed_direction": "outbound",
+    "printed_km": 5
   }
 ]

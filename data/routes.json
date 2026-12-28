@@ -701,6 +701,7 @@
     "lptrp_mode": "PUJ Class 1",
     "authorized_units": 59,
     "official_length_km": 5.03,
+    "plan_length_one_way": true,
     "street_sequence": [
       "Robinsons South",
       "Tabuan National Highway",
@@ -714,10 +715,54 @@
       "Tabuan National Highway",
       "Robinsons South"
     ],
-    "fare_guides": [],
+    "circuit_km": 11,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj"
+      },
+      {
+        "vehicle_class": "non_aircon_modern_puj",
+        "plate": "NBQ8155",
+        "case_no": "VIII-2018-0056"
+      }
+    ],
     "flags": [
       "LPTRP transcription: Only rationalized route that bypasses downtown.",
-      "LPTRP transcription: 5.03 km is shorter than route 8's whole loop (5.82 km) though it spans Robinsons South to the New Bus Terminal; likely a one-way length, unlike the other routes. Check against the traced shape."
+      "LPTRP transcription: 5.03 km is shorter than route 8's whole loop (5.82 km) though it spans Robinsons South to the New Bus Terminal; likely a one-way length, unlike the other routes. Check against the traced shape.",
+      "The LTFRB fare guide (no plate) gives a 11 km circuit; the LPTRP gives 5.03 km, taken as one way (ADR 0030).",
+      "The LTFRB fare guide (no plate) gives 1 km from km 0 to km 1; the LPTRP's streets give 0.48 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (no plate) gives 1.5 km from km 9.5 to km 11; the LPTRP's streets give 0.94 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The line only crosses \"Picas-San Jose-DZR Airport Road\" where the LPTRP lists it for the first time. T8 leaves that listing out (ADR 0027).",
+      "The line only crosses \"Picas-San Jose-DZR Airport Road\" where the LPTRP lists it for the second time. T8 leaves that listing out (ADR 0027)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 1,
+        "road_km": 0.48
+      },
+      {
+        "from_km": 9.5,
+        "to_km": 11,
+        "road_km": 0.94
+      }
+    ],
+    "crossed_streets": [
+      {
+        "street": "Picas-San Jose-DZR Airport Road",
+        "nth": 1
+      },
+      {
+        "street": "Picas-San Jose-DZR Airport Road",
+        "nth": 2
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "New Bus Terminal",
+        "lat": 11.23905,
+        "lng": 124.98785
+      }
     ]
   },
   {

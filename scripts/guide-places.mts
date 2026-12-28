@@ -32,6 +32,9 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   // Routes 12, 13 and 18: route 7's Kalipayan Road, 3 km after Savemore on
   // Real Street on every one of these guides.
   "Kalipayan Road Junction": "kalipayan-road",
+  // Route 19's guides. The route plan lists the New Bus Terminal there, and
+  // calls it "New Bus Terminal (Robinsons North)" on route 20.
+  "Robinsons Abucay Terminal": "new-bus-terminal",
 };
 
 /** A landmark's name as an ID: "Tea Cup Café" is "tea-cup-cafe". */

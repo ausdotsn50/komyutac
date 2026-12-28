@@ -30,7 +30,7 @@ export function outboundStartKm(
 
 /** A fare guide as the loop needs it: its plate and its two directions. */
 export type LoopGuide = {
-  plate: string | null;
+  plate?: string | null;
   directions: readonly { rows: readonly Row[] }[];
 };
 
@@ -41,7 +41,8 @@ export type GuideStop = {
   chainage_km: number;
   printed_direction: "inbound" | "outbound";
   printed_km: number;
-  matrix_plate: string;
+  /** Missing when the guide prints no plate (ADR 0031). */
+  matrix_plate?: string;
 };
 
 /**
@@ -82,7 +83,7 @@ export function guideLoop(
         chainage_km: Number(((start + row.km) % circuitKm).toFixed(3)),
         printed_direction: direction,
         printed_km: row.km,
-        matrix_plate: guide.plate ?? "",
+        matrix_plate: guide.plate ?? undefined,
       });
     }
   }

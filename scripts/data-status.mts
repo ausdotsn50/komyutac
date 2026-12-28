@@ -13,7 +13,8 @@ register("./lib-imports.mts", import.meta.url);
 const { routeRepository } = await import("../lib/data");
 const { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } =
   await import("../lib/completeness");
-const { lineProblems, standInPins } = await import("../lib/route-line");
+const { lineProblems, planLoopKm, standInPins } =
+  await import("../lib/route-line");
 const { routeFlags } = await import("../lib/route-flags");
 const { shortestLoopKm } = await import("../lib/plan-length");
 
@@ -36,7 +37,7 @@ for (const route of routes) {
     places: routeRepository.places(),
     osmPlaces: routeRepository.osmPlaces().places,
   });
-  if (loopKm !== undefined && route.official_length_km < loopKm) {
+  if (loopKm !== undefined && planLoopKm(route) < loopKm) {
     console.log(
       `     length: the route plan's ${route.official_length_km} km is too short for the whole loop (at least ${loopKm.toFixed(1)} km)`,
     );

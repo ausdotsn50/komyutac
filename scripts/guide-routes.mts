@@ -34,12 +34,20 @@ import type { RoutePlaceIds } from "./guide-places.mts";
 // It wins over `GUIDE_PLACE_IDS` in scripts/guide-places.mts for this route
 // only, in the route builder, the pin drafts and the fare check. Its pin is
 // drafted like any other landmark's.
+//
+// A one-way plan length (ADR 0030) is a length in the route plan that a person
+// decided covers one way only. The checks then take twice that length, and the
+// route gets a flag. Never set it to pass a check.
+//
+// A guide with `noPlate` is a blank copy that prints no plate and no case
+// number (ADR 0031). Without it, such a guide stops the route builder.
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
 type CrossedStreet = { street: string; nth: number };
 /** One route's entry: its guides and what the line checks take as written. */
 export type GuideRoute = {
-  guides: { file: string; page: number }[];
+  guides: { file: string; page: number; noPlate?: true }[];
   inbound: 0 | 1;
+  planLengthOneWay?: true;
   shortStretches?: ShortStretch[];
   sameRoads?: string[][];
   crossedStreets?: CrossedStreet[];
@@ -144,5 +152,30 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     // OpenStreetMap has one Don Julio Street, which the LPTRP calls "V&G Don
     // Julio Street" on the way back, as on route 12.
     sameRoads: [["Don Julio Street", "V&G Don Julio Street"]],
+  },
+  // Both guides print the same landmarks and km ("Robinsons Marasbaras -
+  // Robinsons Abucay Terminal"). The traditional one is a blank copy. The
+  // route plan's 5.03 km is one way: decided on 2026-12-28, for acceptance
+  // testing (#92).
+  19: {
+    guides: [
+      { file: "traditional", page: 2, noPlate: true },
+      { file: "non-aircon-modern", page: 3 },
+    ],
+    inbound: 0,
+    planLengthOneWay: true,
+    // Both at the Robinsons South end: the start to the Coca-Cola Rotonda
+    // (km 1), and Caltex (km 9.5) back to the start (km 11). For acceptance
+    // testing (#92): do the units go into the transport terminal there?
+    shortStretches: [
+      { fromKm: 0, toKm: 1, roadKm: 0.48 },
+      { fromKm: 9.5, toKm: 11, roadKm: 0.94 },
+    ],
+    // The line goes round the Coca-Cola Rotonda, where San Jose Road, the
+    // map's name for this road, only joins it, on the way out and back.
+    crossedStreets: [
+      { street: "Picas-San Jose-DZR Airport Road", nth: 1 },
+      { street: "Picas-San Jose-DZR Airport Road", nth: 2 },
+    ],
   },
 };

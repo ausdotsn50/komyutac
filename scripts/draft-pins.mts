@@ -260,6 +260,48 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  19: {
+    file: "traditional",
+    page: 2,
+    inbound: 0,
+    terminal: PLACES["Robinsons South"]!,
+    // OpenStreetMap places and street corners that are probably the guide's
+    // landmark, but whose names don't match by the script's rule. Drafts like
+    // the rest.
+    hints: {
+      "Coca Cola Rotunda": {
+        position: [125.00994, 11.21182],
+        note: "The east side of the Coca-Cola Rotonda on public/map/tacloban.pmtiles, which the route goes round on the way out",
+      },
+      // Route 3's draft: the same crossing on the same avenue.
+      "Calanipawan Road Junction": {
+        position: [125.001521, 11.214554],
+        note: "Where Calanipawan Road crosses Governor Benjamin Romualdez Avenue on public/map/tacloban.pmtiles, as route 3's draft",
+      },
+      // OpenStreetMap's "Nicolas Tire Supply" (way/245557231) is on Sergio
+      // Osmeña Avenue, 2.6 km farther along the road.
+      "Nicolas Tire Supply": {
+        position: [124.994293, 11.218106],
+        note: "OpenStreetMap Nicolas (node/1147671505), a car repair shop on Maharlika Highway",
+      },
+      "South Pacific Hardware": {
+        position: [124.990034, 11.227254],
+        note: "OpenStreetMap Tacloban South Pacific (node/6625286187), a hardware store on Maharlika Highway",
+      },
+      "CIE School": {
+        position: [124.986166, 11.23577],
+        note: "OpenStreetMap CIE British School Tacloban (node/2541972747) on Maharlika Highway",
+      },
+      "Ninoy Aquino Ave Junction": {
+        position: [124.992394, 11.222565],
+        note: "Where Ninoy Aquino Avenue meets Maharlika Highway (Crossing Apitong) on public/map/tacloban.pmtiles",
+      },
+      "Caltex Gasoline Station": {
+        position: [125.005421, 11.213157],
+        note: "OpenStreetMap Caltex (way/245318817) on Governor Benjamin Romualdez Avenue",
+      },
+    },
+  },
 };
 
 const config = ROUTE_GUIDES[lptrpNo];

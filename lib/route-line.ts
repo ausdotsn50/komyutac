@@ -312,6 +312,19 @@ export function isTerminalStreet(
   return ends.some((end) => words(end).includes(street));
 }
 
+/**
+ * The route plan's length for the whole loop: as printed, or twice that for a
+ * route whose length is one way (ADR 0030). Only the checks use it. The
+ * screens show the printed length.
+ */
+export function planLoopKm(
+  route: Pick<Route, "official_length_km" | "plan_length_one_way">,
+): Km {
+  return route.plan_length_one_way
+    ? toMetre(2 * route.official_length_km)
+    : route.official_length_km;
+}
+
 /** The line's length compared with the closer of the two official lengths. */
 export type LengthOffOfficial = {
   source: "route plan" | "fare guide";
@@ -329,9 +342,12 @@ export type LengthOffOfficial = {
  */
 export function lengthOffOfficial(
   lengthKm: number,
-  route: Pick<Route, "official_length_km" | "circuit_km">,
+  route: Pick<
+    Route,
+    "official_length_km" | "plan_length_one_way" | "circuit_km"
+  >,
 ): LengthOffOfficial {
-  const planKm = route.official_length_km;
+  const planKm = planLoopKm(route);
   const guideKm = route.circuit_km;
   const closer =
     guideKm !== undefined &&

@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest";
 import { lengthDifference, missingParts } from "./completeness";
 import { parseDataset } from "./dataset";
 import { completeDataset, route7 } from "./test-fixtures";
+import { km } from "./types";
 
 const withLengths = (circuit_km: number, official_length_km: number) => {
   const dataset = parseDataset({
@@ -31,6 +32,14 @@ describe("the fare guide's total against the route plan's length", () => {
     const { route, dataset } = withLengths(15, 6.96);
     expect(lengthDifference(route)).toEqual({ km: 8.04, overKm: 6.04 });
     expect(missingParts(route, dataset)).toContain("matching_lengths");
+  });
+
+  it("takes a one-way plan length twice (route 19, ADR 0030)", () => {
+    const route19 = { circuit_km: km(11), official_length_km: km(5.03) };
+    expect(lengthDifference(route19)).toEqual({ km: 5.97, overKm: 3.97 });
+    expect(lengthDifference({ ...route19, plan_length_one_way: true })).toEqual(
+      { km: 0.94 },
+    );
   });
 
   it("stops a route whose only problem is the difference", () => {

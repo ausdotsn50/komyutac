@@ -26,7 +26,8 @@ export type GuideRow = {
 
 /** A guide of fare-matrices/guides.json, with only what the checks read. */
 export type FareGuide = {
-  plate: string;
+  /** Missing on a guide that prints none (ADR 0031). */
+  plate?: string;
   lptrp_no: number | null;
   vehicle_class: string;
   /** The printed lines that give the rate. */
@@ -133,6 +134,29 @@ const KNOWN_PRINT_ERRORS: {
     km: 10.2,
     printed: "20.75",
     correct: "18.50",
+  },
+  // Robinsons to Robinsons, route 19: ₱15.80 is not rounded to ₱0.25, and the
+  // fares at km 5.5 are the ones for 6 km.
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBQ8155"],
+    km: 5,
+    printed: "15.80",
+    correct: "15.75",
+  },
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBQ8155"],
+    km: 5.5,
+    printed: "17.50",
+    correct: "16.75",
+  },
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBQ8155"],
+    km: 5.5,
+    printed: "14.00",
+    correct: "13.50",
   },
 ];
 
@@ -329,7 +353,7 @@ export function checkGuide({
         const known = KNOWN_PRINT_ERRORS.some(
           (error) =>
             error.vehicle_class === guide.vehicle_class &&
-            (error.plates?.includes(guide.plate) ?? true) &&
+            (error.plates?.includes(guide.plate ?? "") ?? true) &&
             error.km === row.km &&
             error.printed === printed &&
             toCentavos(error.correct) === given,

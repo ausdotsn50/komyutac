@@ -139,6 +139,21 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Rizal Avenue": [],
     "Avenida Veteranos": [],
   },
+  19: {
+    // As on route 7.
+    "Tabuan National Highway": ["Tacloban-Baybay South Road"],
+    // From the Coca-Cola Rotonda to the avenue. To check by eye.
+    "Picas-San Jose-DZR Airport Road": ["San Jose Road"],
+    // The avenue ends at Maharlika Highway by the Picas Triangle, and the
+    // LPTRP names nothing from there to Sergio Osmeña Avenue. The highway is
+    // the road between them, as on route 3. To check by eye.
+    "Gov. Benjamin Romualdez Avenue": [
+      "Governor Benjamin Romualdez Avenue",
+      "Maharlika Highway",
+    ],
+    // As on route 8.
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+  },
 };
 
 // "Real St." and "Real Street" compare equal.

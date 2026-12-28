@@ -3,7 +3,7 @@
 // the limit (ADR 0022), each short stretch (ADR 0026), each same road and
 // each crossed street (ADR 0027). `pnpm data:status` prints them.
 import { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } from "./completeness";
-import { shortStretchFlags, toMetre } from "./route-line";
+import { planLoopKm, shortStretchFlags, toMetre } from "./route-line";
 import type { Place, Route, RouteLine, RouteStop } from "./schema";
 
 const ORDINALS = ["first", "second", "third", "fourth", "fifth"];
@@ -30,7 +30,7 @@ export function routeFlags(
   const difference = lengthDifference(route);
   if (difference && difference.km > 0 && difference.overKm === undefined) {
     flags.push(
-      `the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km are ${difference.km} km apart (within the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit)`,
+      `the fare guide's ${route.circuit_km} km and the route plan's ${route.official_length_km} km${route.plan_length_one_way ? ` one way, ${planLoopKm(route)} km both ways (ADR 0030),` : ""} are ${difference.km} km apart (within the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit)`,
     );
   }
   flags.push(

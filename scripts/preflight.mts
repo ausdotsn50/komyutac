@@ -52,9 +52,16 @@ const DraftSchema = z.strictObject({
   GUIDE_ROUTES: z
     .strictObject({
       guides: z
-        .array(z.strictObject({ file: z.string(), page: z.int() }))
+        .array(
+          z.strictObject({
+            file: z.string(),
+            page: z.int(),
+            noPlate: z.literal(true).optional(),
+          }),
+        )
         .min(1),
       inbound: z.union([z.literal(0), z.literal(1)]),
+      planLengthOneWay: z.literal(true).optional(),
       shortStretches: z
         .array(
           z.strictObject({
@@ -147,7 +154,9 @@ const PASSED = {
 };
 console.log(`Route ${lptrpNo}, ${route.name}`);
 console.log(`Streets and places: ${draftFile ?? "scripts/route-streets.mts"}`);
-console.log(`Fare guide: ${file} p. ${page}, plate ${guide.plate}\n`);
+console.log(
+  `Fare guide: ${file} p. ${page}, plate ${guide.plate ?? "not printed"}\n`,
+);
 console.log(
   `The road is ${lengthKm.toFixed(2)} km. The route plan gives ${route.official_length_km} km, and the fare guide ${circuitKm} km.`,
 );

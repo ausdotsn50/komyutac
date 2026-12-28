@@ -44,6 +44,7 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026, ADR 002
 | T11    | A short stretch, on the line and on the streets of the route plan               | 0.2 km            |
 
 - If the two lengths differ by 2 km or less, the route continues with a flag. `pnpm data:routes` writes the flag. If they differ by more, the route stays out of production.
+- A one-way plan length (ADR 0030) is a length in the route plan that a person decided covers one way only. Name it in `GUIDE_ROUTES`: `planLengthOneWay: true`. The 2 km check and T10 then use twice the length, and the route gets a flag. Never set it to pass a check.
 - T11 measures each stretch on its own, so a small difference does not add up along the route. The last stretch goes from the last landmark back to the first one, where the loop closes.
 - A short stretch (ADR 0026) is where the guide gives more km than the streets of the route plan hold, from one pinned landmark to a later one, and no pin can fix it. Name it in `GUIDE_ROUTES` in `scripts/guide-routes.mts`: `shortStretches: [{ fromKm: 9, toKm: 12, roadKm: 1.73 }]`. `toKm` can be the circuit, where the loop closes. T11 then compares the whole stretch with `roadKm` and skips the stretches inside it. `pnpm data:routes` writes a flag on the route, and `pnpm data:status` prints it. The guide's km and fares stay as printed. Never name one to pass a check.
 - A guide's way out starts where its way in ends. Where the way out starts earlier and passes that place later (route 3: Gomez St Junction, then Savemore at its km 1), it starts that many km before, so the shared km count once (ADR 0028). The route builder, the pin drafts and the fare check share `outboundStartKm` in `scripts/guide-loop.mts`.
@@ -141,6 +142,7 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026, ADR 002
 A route can have a fare guide for each vehicle type: traditional, aircon modern and non-aircon modern. List them all in `GUIDE_ROUTES`. The route keeps one list of stops, from its first guide.
 
 - If another guide gives a landmark a different km, or lists other landmarks, `pnpm data:routes` stops and writes nothing. It names each difference. A person decides what the route takes.
+- A guide that prints no plate and no case number stops `pnpm data:routes`. If the PDF shows that it is a blank copy, mark it in `GUIDE_ROUTES` with `noPlate: true` (ADR 0031).
 - Keep one guide for each vehicle type. Route 7 has two traditional guides with the same km: the route takes HVU429, and the fare check compares HVU766.
 - A vehicle type without a current rate in `data/fares.json` gives no fare. Today that is non-aircon modern.
 
@@ -176,7 +178,7 @@ The fares that the guides print wrong are in `KNOWN_PRINT_ERRORS` in `scripts/gu
 
 ## Pitfalls
 
-- The route plan does not say if a length is the whole loop or one way. `pnpm data:status` warns when it is too short for the loop. Take ride km from the fare guide, never from this length.
+- The route plan does not say if a length is the whole loop or one way. `pnpm data:status` warns when it is too short for the loop. If a person decides that it is one way, set `planLengthOneWay` (ADR 0030). Take ride km from the fare guide, never from this length.
 - The public OSRM server times out over IPv6. The `data:trace` command already passes `--dns-result-order=ipv4first` to Node.
 - Overpass, the public OpenStreetMap query service, is often down on every mirror. Street names come from the map tiles in `public/map/tacloban.pmtiles` instead. Only `data:areas` uses Overpass, and its saved file keeps later runs repeatable.
 - The scripts run in Node directly. A script that imports `lib/` registers `scripts/lib-imports.mts` first and runs with `--experimental-transform-types`, as `data-status.mts` does. Scripts import each other's `.mts` files with the extension, as `./guide-places.mts`.

@@ -395,7 +395,9 @@
   {
     "id": "new-bus-terminal",
     "name": "New Bus Terminal",
-    "names_seen": [],
+    "names_seen": [
+      "Robinsons Abucay Terminal"
+    ],
     "coords": {
       "lat": 11.23918,
       "lng": 124.987765,
@@ -737,6 +739,96 @@
     "coords": {
       "lat": 11.196901,
       "lng": 124.998763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "coca-cola-rotunda",
+    "name": "Coca Cola Rotunda",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.21182,
+      "lng": 125.009941,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "nicolas-tire-supply",
+    "name": "Nicolas Tire Supply",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.217981,
+      "lng": 124.993973,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "south-pacific-hardware",
+    "name": "South Pacific Hardware",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.227337,
+      "lng": 124.990244,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cie-school",
+    "name": "CIE School",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.236016,
+      "lng": 124.98678,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "ultrasteel",
+    "name": "Ultrasteel",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.231916,
+      "lng": 124.988407,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "ninoy-aquino-ave-junction",
+    "name": "Ninoy Aquino Ave Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.222485,
+      "lng": 124.992188,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "primark-town-center",
+    "name": "Primark Town Center",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.216135,
+      "lng": 124.99648,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "caltex-gasoline-station",
+    "name": "Caltex Gasoline Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.213317,
+      "lng": 125.005473,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "league-one",
+    "name": "League One",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.210436,
+      "lng": 125.009466,
       "source": "draft"
     }
   }

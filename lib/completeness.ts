@@ -11,7 +11,7 @@
 // street sequence. The other three live in other files, so any of them can
 // be missing.
 import type { Dataset } from "./dataset";
-import { kmOverLimit, lineProblems, toMetre } from "./route-line";
+import { kmOverLimit, lineProblems, planLoopKm, toMetre } from "./route-line";
 import type { Route } from "./schema";
 import { km, type Km } from "./types";
 
@@ -30,15 +30,17 @@ export type MissingPart =
  * How far apart the fare guide's total and the route plan's length are, with
  * `overKm` when that is over the limit and stops the route. A difference
  * within the limit is only a flag on the route, which scripts/build-routes.mts
- * writes. Undefined when the route has no fare guide in data/.
+ * writes. A length that is one way counts twice (ADR 0030). Undefined when the
+ * route has no fare guide in data/.
  */
 export function lengthDifference(
-  route: Pick<Route, "circuit_km" | "official_length_km">,
+  route: Pick<
+    Route,
+    "circuit_km" | "official_length_km" | "plan_length_one_way"
+  >,
 ): { km: Km; overKm?: Km } | undefined {
   if (route.circuit_km === undefined) return undefined;
-  const difference = toMetre(
-    Math.abs(route.circuit_km - route.official_length_km),
-  );
+  const difference = toMetre(Math.abs(route.circuit_km - planLoopKm(route)));
   const overKm = kmOverLimit(difference, MAX_GUIDE_PLAN_DIFFERENCE_KM);
   return overKm === undefined ? { km: difference } : { km: difference, overKm };
 }

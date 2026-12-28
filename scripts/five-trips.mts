@@ -249,6 +249,40 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5),
     },
   ],
+  // Route 19 never goes downtown: its far end is the New Bus Terminal, by
+  // Robinsons North.
+  19: [
+    {
+      kind: "under 4 km",
+      from: "calanipawan-road-junction",
+      to: "south-pacific-hardware",
+      km: km(2),
+    },
+    {
+      kind: "over 4 km",
+      from: "new-bus-terminal",
+      to: "league-one",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "robinsons-south",
+      to: "new-bus-terminal",
+      km: km(5.5),
+    },
+    {
+      kind: "full trip back",
+      from: "new-bus-terminal",
+      to: "robinsons-south",
+      km: km(5.5),
+    },
+    {
+      kind: "through downtown",
+      from: "south-pacific-hardware",
+      to: "ultrasteel",
+      km: km(2.5),
+    },
+  ],
 };
 
 /** One of the five trips, as it should show on the trip page at `path`. */

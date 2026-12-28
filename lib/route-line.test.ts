@@ -640,6 +640,14 @@ describe("stopsAlongLine", () => {
 });
 
 describe("lengthOffOfficial", () => {
+  it("compares a line with twice a one-way plan length (ADR 0030)", () => {
+    const route19 = { official_length_km: km(5.03), circuit_km: km(11) };
+    expect(lengthOffOfficial(10.11, route19).source).toBe("fare guide");
+    expect(
+      lengthOffOfficial(10.11, { ...route19, plan_length_one_way: true }),
+    ).toEqual({ source: "route plan", officialKm: 10.06, offKm: 0.05 });
+  });
+
   const route10 = { official_length_km: km(17.45), circuit_km: km(17.6) };
 
   it("compares a length with the closer of the two official lengths", () => {

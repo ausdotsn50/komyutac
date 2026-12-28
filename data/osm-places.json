@@ -493,6 +493,60 @@
       "street": "Sun Alley Street",
       "barangay": "Barangay 109-A",
       "city": "Tacloban City"
+    },
+    {
+      "place_id": "coca-cola-rotunda",
+      "street": "Coca-Cola Rotonda",
+      "barangay": "Barangay 77",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "nicolas-tire-supply",
+      "street": "Maharlika Highway",
+      "barangay": "59 Picas",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "south-pacific-hardware",
+      "street": "Maharlika Highway",
+      "barangay": "Utap",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "cie-school",
+      "street": "Maharlika Highway",
+      "barangay": "Abucay",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "ultrasteel",
+      "street": "Maharlika Highway",
+      "barangay": "Abucay",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "ninoy-aquino-ave-junction",
+      "street": "Maharlika Highway",
+      "barangay": "Apitong",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "primark-town-center",
+      "street": "Governor Benjamin Romualdez Avenue",
+      "barangay": "Barangay 95",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "caltex-gasoline-station",
+      "street": "Governor Benjamin Romualdez Avenue",
+      "barangay": "Barangay 77",
+      "city": "Tacloban City"
+    },
+    {
+      "place_id": "league-one",
+      "street": "Tacloban-Baybay South Road",
+      "barangay": "Barangay 77",
+      "city": "Tacloban City"
     }
   ],
   "places": [
@@ -504,7 +558,8 @@
       "lng": 125.008187,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -981,7 +1036,8 @@
       "lat": 11.217093,
       "lng": 124.993646,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -1130,7 +1186,8 @@
       "lat": 11.216898,
       "lng": 124.994368,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -1257,7 +1314,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -1269,7 +1327,9 @@
       "kind": "hardware",
       "lat": 11.231976,
       "lng": 124.988199,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -1280,7 +1340,9 @@
       "kind": "hardware",
       "lat": 11.230058,
       "lng": 124.989178,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -1293,7 +1355,8 @@
       "lng": 124.987917,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -1400,7 +1463,8 @@
       "lng": 125.007178,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 78",
@@ -1464,7 +1528,8 @@
       "lng": 125.007226,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -1616,7 +1681,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -1775,7 +1841,8 @@
       "lng": 124.987,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -1879,7 +1946,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Algo Homes Sub. Main Entrance",
       "barangay": "83-A Burayan",
@@ -1895,7 +1963,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Algo Homes Sub. Main Entrance",
       "barangay": "83-A Burayan",
@@ -2461,7 +2530,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Algo Homes 3rd Gate",
       "barangay": "83-A Burayan",
@@ -2477,7 +2547,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Taurus Street",
       "barangay": "Barangay 77",
@@ -2490,7 +2561,8 @@
       "lat": 11.217538,
       "lng": 124.994532,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -2957,7 +3029,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 62-A",
@@ -3346,7 +3419,8 @@
       "lng": 125.007084,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -3432,7 +3506,8 @@
       "lng": 124.986976,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -3523,7 +3598,8 @@
       "lng": 125.008224,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -3692,7 +3768,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "Barangay 75",
@@ -3817,7 +3894,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -4041,7 +4119,8 @@
       "lat": 11.216088,
       "lng": 124.997447,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-B",
@@ -4072,7 +4151,8 @@
         9,
         10,
         12,
-        13
+        13,
+        19
       ],
       "barangay": "Barangay 64",
       "city": "Tacloban City"
@@ -4134,7 +4214,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -4248,7 +4329,8 @@
       "lat": 11.217993,
       "lng": 124.991251,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -4445,7 +4527,8 @@
       "lng": 124.988143,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -4729,7 +4812,8 @@
       "lng": 125.007044,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -5107,7 +5191,8 @@
       "lng": 124.987067,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -5120,7 +5205,8 @@
       "lng": 125.007972,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -5458,7 +5544,8 @@
       "lng": 125.008125,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -5581,7 +5668,8 @@
       "lng": 125.007285,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -5679,7 +5767,8 @@
       "lng": 124.986643,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -5692,7 +5781,8 @@
       "lng": 125.007959,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -5857,7 +5947,8 @@
       "lng": 125.007108,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -5889,7 +5980,8 @@
       "lng": 124.98814,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -6024,7 +6116,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Coca-Cola Rotonda",
       "barangay": "Barangay 77",
@@ -6106,7 +6199,8 @@
       "lng": 125.008114,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -6120,7 +6214,8 @@
       "lng": 125.007814,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -6134,7 +6229,8 @@
       "lng": 124.98675,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -6147,7 +6243,8 @@
       "lng": 124.987118,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -6220,7 +6317,8 @@
       "lat": 11.216414,
       "lng": 124.995285,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -6495,7 +6593,8 @@
       "lng": 125.007417,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -6849,7 +6948,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -6881,7 +6981,9 @@
       "kind": "car_parts",
       "lat": 11.233068,
       "lng": 124.98803,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -7256,7 +7358,8 @@
       "lat": 11.21664,
       "lng": 124.995682,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -7489,7 +7592,8 @@
       "lat": 11.216859,
       "lng": 124.993773,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -7505,7 +7609,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 77",
@@ -7788,7 +7893,8 @@
       "lng": 125.00717,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -7936,7 +8042,8 @@
       "lng": 125.007481,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -8015,7 +8122,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
@@ -8039,7 +8147,8 @@
       "lng": 124.988523,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -8411,7 +8520,8 @@
       "lat": 11.216756,
       "lng": 124.994537,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -8425,7 +8535,8 @@
       "lng": 124.986726,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -8588,7 +8699,8 @@
       "lng": 124.987037,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -8753,7 +8865,8 @@
       "lng": 124.985922,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -8821,7 +8934,8 @@
       "lat": 11.216454,
       "lng": 124.997624,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-B",
@@ -8923,7 +9037,8 @@
       "lng": 125.007154,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -9071,7 +9186,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
@@ -9116,7 +9232,8 @@
       "lng": 124.987681,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -9129,7 +9246,8 @@
       "lat": 11.216535,
       "lng": 124.995924,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -9278,7 +9396,8 @@
       "lng": 124.987499,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -9303,7 +9422,8 @@
       "lng": 125.008248,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -9399,7 +9519,8 @@
       "lng": 124.986166,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -9435,7 +9556,8 @@
       "lng": 124.986941,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -9451,7 +9573,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -9514,7 +9637,8 @@
       "lat": 11.219329,
       "lng": 124.994333,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
@@ -9659,7 +9783,9 @@
       "kind": "hotel",
       "lat": 11.233886,
       "lng": 124.987729,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -9751,7 +9877,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "barangay": "Barangay 75",
       "city": "Tacloban City"
@@ -9976,7 +10103,8 @@
       "lng": 125.007924,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -10018,7 +10146,8 @@
       "lat": 11.217024,
       "lng": 124.997501,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Molave Alley",
       "barangay": "Barangay 62-B",
@@ -10051,7 +10180,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Algo Homes Sub. Main Entrance",
       "barangay": "83-A Burayan",
@@ -10065,7 +10195,8 @@
       "lng": 125.007618,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -10205,7 +10336,8 @@
       "lng": 125.007382,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -10404,7 +10536,9 @@
       "kind": "fast_food",
       "lat": 11.233323,
       "lng": 124.988352,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -10631,7 +10765,8 @@
       "lng": 125.007167,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -10845,7 +10980,8 @@
       "lng": 124.986882,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -10858,7 +10994,8 @@
       "lng": 125.00791,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -11031,7 +11168,8 @@
       "lng": 124.986466,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -11044,7 +11182,8 @@
       "lng": 125.007192,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -11058,7 +11197,8 @@
       "lng": 124.987185,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -11072,7 +11212,8 @@
       "lng": 125.007326,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -11172,7 +11313,8 @@
       "lng": 124.986962,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -11360,7 +11502,8 @@
       "lng": 125.010035,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -11433,7 +11576,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -11447,7 +11591,8 @@
       "lng": 125.008664,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -11612,7 +11757,8 @@
       "lng": 124.98678,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -11626,7 +11772,8 @@
       "lng": 125.007945,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -11748,7 +11895,8 @@
       "lng": 125.008712,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -11861,7 +12009,8 @@
       "lat": 11.221,
       "lng": 124.99168,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "South Lane",
       "barangay": "Apitong",
@@ -11958,7 +12107,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -12115,7 +12265,8 @@
       "lng": 124.987062,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -12235,7 +12386,8 @@
       "lng": 124.987113,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -12269,7 +12421,8 @@
       "lng": 124.987979,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -12283,7 +12436,8 @@
       "lng": 125.008278,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -12357,7 +12511,8 @@
       "lng": 125.007803,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -12479,7 +12634,8 @@
       "lng": 125.007125,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -12513,7 +12669,8 @@
       "lng": 124.988255,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -12536,7 +12693,8 @@
       "lng": 125.007165,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -12648,7 +12806,8 @@
       "lng": 125.008747,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -12882,7 +13041,8 @@
       "lng": 124.987155,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -13003,7 +13163,8 @@
       "lat": 11.215785,
       "lng": 124.996294,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -13147,7 +13308,8 @@
       "lat": 11.21874,
       "lng": 124.993464,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -13160,7 +13322,8 @@
       "lat": 11.22226,
       "lng": 124.991847,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Apitong Road",
       "barangay": "Apitong",
@@ -13173,7 +13336,8 @@
       "lat": 11.218619,
       "lng": 124.993604,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -13187,7 +13351,8 @@
       "lng": 125.007066,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -13200,7 +13365,8 @@
       "lat": 11.218708,
       "lng": 124.993469,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -13297,7 +13463,8 @@
       "lng": 124.98719,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -13361,7 +13528,8 @@
       "lng": 124.986716,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -13374,7 +13542,8 @@
       "lng": 124.98678,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -13727,7 +13896,8 @@
       "lng": 125.007154,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -13752,7 +13922,8 @@
       "lng": 124.986997,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -14008,7 +14179,8 @@
       "lng": 125.007302,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -14068,7 +14240,8 @@
       "lat": 11.216672,
       "lng": 124.995529,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -14082,7 +14255,8 @@
       "lng": 125.007202,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -14169,7 +14343,8 @@
       "lng": 125.007336,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -14237,7 +14412,8 @@
       "lng": 125.007044,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -14260,7 +14436,8 @@
       "lat": 11.222118,
       "lng": 124.991788,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Apitong Road",
       "barangay": "Apitong",
@@ -14325,7 +14502,8 @@
       "lng": 125.007141,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -14339,7 +14517,8 @@
       "lng": 124.98729,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -14382,7 +14561,8 @@
       "lng": 125.008133,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -14406,7 +14586,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 77",
@@ -14451,7 +14632,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "Barangay 75",
@@ -14496,7 +14678,8 @@
       "lat": 11.220632,
       "lng": 124.992734,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -14618,7 +14801,8 @@
       "lng": 125.00731,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -14701,7 +14885,8 @@
       "lng": 125.007173,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -14745,7 +14930,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -14757,7 +14943,9 @@
       "kind": "doityourself",
       "lat": 11.233186,
       "lng": 124.988553,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -15247,7 +15435,8 @@
       "lng": 125.008002,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -15334,7 +15523,8 @@
       "lng": 124.987295,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -15348,7 +15538,8 @@
       "lng": 125.007063,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -15436,7 +15627,8 @@
       "lng": 125.007849,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -15560,7 +15752,8 @@
       "lng": 125.007894,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -15594,7 +15787,8 @@
       "lng": 125.007479,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -15730,7 +15924,8 @@
       "lng": 125.007701,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -15764,7 +15959,8 @@
       "lng": 125.007248,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -15798,7 +15994,8 @@
       "lng": 125.00831,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -15897,7 +16094,8 @@
       "lat": 11.211302,
       "lng": 125.005124,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -16055,7 +16253,8 @@
       "lng": 125.007809,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -16098,7 +16297,8 @@
       "lng": 124.985326,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Luzon Avenue",
       "barangay": "Abucay",
@@ -16142,7 +16342,8 @@
       "lng": 125.008042,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -16311,7 +16512,8 @@
       "lng": 125.007441,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -16415,7 +16617,8 @@
       "lng": 125.008163,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 79",
@@ -16429,7 +16632,8 @@
       "lng": 124.987397,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -16443,7 +16647,8 @@
       "lng": 125.008248,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -16497,7 +16702,8 @@
       "lng": 125.007133,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -16521,7 +16727,8 @@
       "lng": 125.007401,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -16565,7 +16772,8 @@
       "lng": 124.9863,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -16722,7 +16930,8 @@
       "lng": 124.986182,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -16828,7 +17037,8 @@
       "lng": 125.007232,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -16908,7 +17118,8 @@
       "lng": 125.007393,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -17165,7 +17376,8 @@
       "lat": 11.242333,
       "lng": 124.989561,
       "lptrp_nos": [
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -17291,7 +17503,8 @@
       "lng": 124.987172,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -17315,7 +17528,8 @@
       "lng": 125.008034,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -17329,7 +17543,8 @@
       "lng": 125.008393,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -17373,7 +17588,8 @@
       "lat": 11.216732,
       "lng": 124.995328,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Picas Road",
       "barangay": "59 Picas",
@@ -17399,7 +17615,8 @@
       "lng": 124.987681,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -17433,7 +17650,8 @@
       "lng": 124.986992,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -17486,7 +17704,8 @@
       "lng": 125.007237,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -17500,7 +17719,8 @@
       "lng": 125.0079,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -17553,7 +17773,8 @@
       "lng": 125.008498,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -17886,7 +18107,8 @@
       "lat": 11.217317,
       "lng": 124.993864,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -17973,7 +18195,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -18089,7 +18312,8 @@
       "lng": 125.007256,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -18415,7 +18639,8 @@
       "lng": 125.007353,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -18429,7 +18654,8 @@
       "lng": 125.007304,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -18750,7 +18976,8 @@
       "lat": 11.222481,
       "lng": 124.99201,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -18814,7 +19041,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -18918,7 +19146,8 @@
       "lng": 124.985493,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -18954,7 +19183,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 77",
@@ -18979,7 +19209,8 @@
       "lng": 125.00831,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -19160,7 +19391,8 @@
       "lng": 124.986938,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -19230,7 +19462,8 @@
       "lat": 11.236125,
       "lng": 124.984479,
       "lptrp_nos": [
-        1
+        1,
+        19
       ],
       "street": "Montilla Street",
       "barangay": "Abucay",
@@ -19406,7 +19639,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -19461,7 +19695,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "barangay": "Barangay 62-A",
       "city": "Tacloban City"
@@ -19475,7 +19710,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 64",
@@ -19753,7 +19989,8 @@
       "lat": 11.216875,
       "lng": 124.994424,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -19807,7 +20044,8 @@
       "lng": 125.00743,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -19820,7 +20058,8 @@
       "lng": 124.987689,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -19854,7 +20093,8 @@
       "lng": 125.00728,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -19896,7 +20136,8 @@
       "lng": 125.008364,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -19940,7 +20181,8 @@
       "lng": 125.007291,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -20237,7 +20479,8 @@
       "lng": 124.986874,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -20252,7 +20495,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -20266,7 +20510,8 @@
       "lng": 125.007524,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -20526,7 +20771,8 @@
       "lng": 124.98652,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -20914,7 +21160,8 @@
       "lng": 125.007178,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -20928,7 +21175,8 @@
       "lng": 124.986694,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -21079,7 +21327,8 @@
       "lng": 124.987099,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -21124,7 +21373,8 @@
       "lng": 124.987123,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -21138,7 +21388,8 @@
       "lng": 125.008428,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -21214,7 +21465,9 @@
       "kind": "metal_construction",
       "lat": 11.225462,
       "lng": 124.990042,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -21225,7 +21478,9 @@
       "kind": "doityourself",
       "lat": 11.225036,
       "lng": 124.989529,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -21352,7 +21607,8 @@
       "lat": 11.225249,
       "lng": 124.991289,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
@@ -21846,7 +22102,8 @@
       "lat": 11.218064,
       "lng": 124.99083,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "barangay": "Apitong",
       "city": "Tacloban City"
@@ -22010,7 +22267,8 @@
       "lng": 124.986528,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -22101,7 +22359,8 @@
       "lng": 125.007377,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -22135,7 +22394,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "barangay": "96 Calanipawan",
       "city": "Tacloban City"
@@ -22388,7 +22648,9 @@
       "kind": "bank",
       "lat": 11.233941,
       "lng": 124.987711,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -22708,7 +22970,8 @@
       "lng": 125.007838,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -22779,7 +23042,8 @@
       "lng": 125.007602,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -22813,7 +23077,8 @@
       "lng": 124.987295,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -22870,7 +23135,8 @@
       "lng": 124.986834,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -22996,7 +23262,9 @@
       "kind": "stonemason",
       "lat": 11.226501,
       "lng": 124.990522,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -23063,7 +23331,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -23322,7 +23591,8 @@
       "lng": 125.008146,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -23394,7 +23664,8 @@
       "lat": 11.215862,
       "lng": 124.996246,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -23408,7 +23679,8 @@
       "lng": 124.986474,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -23424,7 +23696,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -23469,7 +23742,8 @@
       "lng": 124.987518,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -23633,7 +23907,8 @@
       "lng": 125.00834,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -23649,7 +23924,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -23663,7 +23939,8 @@
       "lng": 125.007817,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -23834,7 +24111,8 @@
       "lng": 124.986378,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -23982,7 +24260,8 @@
       "lng": 125.008916,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -24086,7 +24365,8 @@
       "lng": 125.008077,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -24100,7 +24380,8 @@
       "lng": 125.007023,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -24134,7 +24415,8 @@
       "lng": 125.008281,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 79",
@@ -24187,7 +24469,8 @@
       "lng": 124.986919,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -24308,7 +24591,8 @@
       "lng": 124.988384,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -24544,7 +24828,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
@@ -24753,7 +25038,8 @@
       "lng": 125.008214,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -24895,7 +25181,8 @@
       "lng": 124.986767,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -24969,7 +25256,8 @@
       "lng": 124.987212,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -25012,7 +25300,8 @@
       "lat": 11.224965,
       "lng": 124.994682,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
@@ -25058,7 +25347,8 @@
       "lat": 11.215798,
       "lng": 124.996428,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -25145,7 +25435,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -25179,7 +25470,8 @@
       "lng": 124.987314,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -25234,7 +25526,8 @@
       "lng": 125.007473,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -25351,7 +25644,8 @@
       "lng": 125.007331,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -25378,7 +25672,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -25392,7 +25687,8 @@
       "lng": 124.987064,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -25406,7 +25702,8 @@
       "lng": 125.008439,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -25430,7 +25727,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
@@ -25723,7 +26021,8 @@
       "lat": 11.218106,
       "lng": 124.994293,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
@@ -25737,7 +26036,8 @@
       "lng": 124.988253,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -25834,7 +26134,8 @@
       "lat": 11.225128,
       "lng": 124.994794,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
@@ -26458,7 +26759,8 @@
       "lng": 125.011215,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Purok 6",
       "barangay": "Barangay 77",
@@ -26512,7 +26814,8 @@
       "lng": 124.986978,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -26546,7 +26849,8 @@
       "lng": 125.007285,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -26576,7 +26880,8 @@
       "lng": 124.987198,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -26638,7 +26943,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Virgo Street",
       "barangay": "Barangay 77",
@@ -26652,7 +26958,8 @@
       "lng": 124.98523,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Luzon Avenue",
       "barangay": "Abucay",
@@ -26722,7 +27029,8 @@
       "lng": 125.007629,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 78",
@@ -26765,7 +27073,8 @@
       "lng": 124.986936,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -26781,7 +27090,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Real Street",
       "barangay": "Barangay 75",
@@ -26815,7 +27125,8 @@
       "lng": 125.008117,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -26827,7 +27138,9 @@
       "kind": "hardware",
       "lat": 11.23261,
       "lng": 124.987901,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -26838,7 +27151,9 @@
       "kind": "hardware",
       "lat": 11.231826,
       "lng": 124.988258,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -26913,7 +27228,8 @@
       "lat": 11.224894,
       "lng": 124.990996,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
@@ -26947,7 +27263,8 @@
       "lng": 124.986641,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -27245,7 +27562,8 @@
       "lat": 11.215004,
       "lng": 124.993507,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -27444,7 +27762,8 @@
       "lng": 124.987426,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -27479,7 +27798,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -27513,7 +27833,8 @@
       "lng": 125.007261,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -27575,7 +27896,8 @@
       "lat": 11.215827,
       "lng": 124.996326,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -27589,7 +27911,8 @@
       "lng": 124.986683,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -27871,7 +28194,8 @@
       "lng": 124.986887,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -27905,7 +28229,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -27920,7 +28245,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -27983,7 +28309,8 @@
       "lng": 124.98652,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -28120,7 +28447,8 @@
       "lat": 11.216501,
       "lng": 124.995996,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -28195,7 +28523,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -28219,7 +28548,8 @@
       "lng": 124.987185,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -28233,7 +28563,8 @@
       "lng": 125.008163,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -28416,7 +28747,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "Barangay 77",
@@ -28431,7 +28763,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
@@ -28454,7 +28787,8 @@
       "lat": 11.219487,
       "lng": 124.993595,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "59 Picas",
@@ -28475,7 +28809,9 @@
       "kind": "fuel",
       "lat": 11.233402,
       "lng": 124.987561,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -28619,7 +28955,8 @@
       "lng": 124.984766,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -28673,7 +29010,8 @@
       "lng": 125.008165,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 79",
@@ -28932,7 +29270,8 @@
       "lat": 11.214028,
       "lng": 124.99366,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -28995,7 +29334,8 @@
       "lng": 124.987228,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -29088,7 +29428,8 @@
       "lng": 125.0079,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -29389,7 +29730,8 @@
       "lng": 125.00728,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -29402,7 +29744,8 @@
       "lat": 11.224596,
       "lng": 124.991718,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -29475,7 +29818,8 @@
       "lat": 11.215598,
       "lng": 124.99631,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -29657,7 +30001,8 @@
       "lng": 124.987917,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -29731,7 +30076,8 @@
       "lng": 124.986981,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -29822,7 +30168,8 @@
       "lng": 125.008774,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -29943,7 +30290,8 @@
       "lat": 11.215775,
       "lng": 124.996516,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -30699,7 +31047,8 @@
       "lng": 124.987105,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -30742,7 +31091,8 @@
       "lng": 125.00823,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -30776,7 +31126,8 @@
       "lng": 125.007605,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -30790,7 +31141,8 @@
       "lng": 124.987067,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -30846,7 +31198,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -30939,7 +31292,8 @@
       "lng": 124.985211,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
@@ -30951,7 +31305,9 @@
       "kind": "fuel",
       "lat": 11.228332,
       "lng": 124.989682,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -30962,7 +31318,9 @@
       "kind": "fuel",
       "lat": 11.227643,
       "lng": 124.989929,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -31023,7 +31381,8 @@
       "lng": 125.007838,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31088,7 +31447,8 @@
       "lng": 124.986791,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -31505,7 +31865,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
@@ -31519,7 +31880,8 @@
       "lng": 124.987257,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -31535,7 +31897,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31549,7 +31912,8 @@
       "lng": 124.986954,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -31563,7 +31927,8 @@
       "lng": 125.008152,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31577,7 +31942,8 @@
       "lng": 125.007693,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -31591,7 +31957,8 @@
       "lng": 125.008214,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31605,7 +31972,8 @@
       "lng": 124.986911,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -31619,7 +31987,8 @@
       "lng": 125.007487,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -31632,7 +32001,8 @@
       "lng": 125.008012,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31646,7 +32016,8 @@
       "lng": 125.007682,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -31659,7 +32030,8 @@
       "lng": 125.008155,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -31673,7 +32045,8 @@
       "lng": 125.007125,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -31687,7 +32060,8 @@
       "lng": 124.986941,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -31701,7 +32075,8 @@
       "lng": 125.007854,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -31714,7 +32089,8 @@
       "lng": 124.986992,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -32211,7 +32587,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -32226,7 +32603,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -32550,7 +32928,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "Barangay 64",
@@ -32582,7 +32961,8 @@
       "lat": 11.221331,
       "lng": 124.993003,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -32662,7 +33042,8 @@
       "lat": 11.216761,
       "lng": 124.995425,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Picas Road",
       "barangay": "59 Picas",
@@ -32726,7 +33107,8 @@
       "lng": 124.986571,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -32849,7 +33231,8 @@
       "lng": 125.00776,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -32971,7 +33354,8 @@
       "lng": 124.987201,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -33300,7 +33684,8 @@
       "lat": 11.220208,
       "lng": 124.990452,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Apitong Road",
       "barangay": "Apitong",
@@ -33673,7 +34058,8 @@
       "lng": 124.986801,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -33798,7 +34184,8 @@
       "lng": 125.007181,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -34027,7 +34414,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "96 Calanipawan",
@@ -34041,7 +34429,8 @@
       "lng": 124.987346,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -34144,7 +34533,8 @@
       "lat": 11.215591,
       "lng": 124.997343,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 95",
@@ -34157,7 +34547,8 @@
       "lat": 11.217324,
       "lng": 124.998131,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Molave Alley",
       "barangay": "Barangay 62-B",
@@ -34201,7 +34592,8 @@
       "lng": 124.986434,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -34461,7 +34853,8 @@
       "lng": 124.987386,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -34475,7 +34868,8 @@
       "lng": 125.008299,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -34623,7 +35017,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -34639,7 +35034,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Purok 4 Burayan Road",
       "barangay": "83-A Burayan",
@@ -34722,7 +35118,9 @@
       "kind": "fuel",
       "lat": 11.227656,
       "lng": 124.990345,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -34764,7 +35162,8 @@
       "lat": 11.222071,
       "lng": 124.992547,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -34777,7 +35176,8 @@
       "lat": 11.241955,
       "lng": 124.989382,
       "lptrp_nos": [
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -34790,7 +35190,8 @@
       "lat": 11.222165,
       "lng": 124.992477,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -34803,7 +35204,8 @@
       "lat": 11.24207,
       "lng": 124.989347,
       "lptrp_nos": [
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -34843,7 +35245,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Real Street",
       "barangay": "Barangay 76",
@@ -34904,7 +35307,8 @@
       "lng": 125.007259,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -34917,7 +35321,8 @@
       "lng": 125.008938,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -35019,7 +35424,8 @@
       "lng": 125.007092,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -35048,7 +35454,9 @@
       "kind": "residential",
       "lat": 11.22935,
       "lng": 124.990814,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -35228,7 +35636,8 @@
       "lng": 125.008739,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -35262,7 +35671,8 @@
       "lng": 125.007122,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -35335,7 +35745,8 @@
       "lat": 11.216225,
       "lng": 124.993545,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Barangay 95",
@@ -35428,7 +35839,8 @@
       "lat": 11.215543,
       "lng": 124.996229,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -35590,7 +36002,8 @@
       "lat": 11.24197,
       "lng": 124.98928,
       "lptrp_nos": [
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -35758,7 +36171,8 @@
       "lng": 125.007967,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -35792,7 +36206,8 @@
       "lng": 124.987056,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -35805,7 +36220,8 @@
       "lat": 11.216775,
       "lng": 124.99539,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Picas Road",
       "barangay": "59 Picas",
@@ -35889,7 +36305,8 @@
       "lng": 124.987276,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -35913,7 +36330,8 @@
       "lng": 125.007387,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -36097,7 +36515,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -36190,7 +36609,8 @@
       "lng": 124.984594,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "Mindanao Drive",
       "barangay": "Abucay",
@@ -36203,7 +36623,8 @@
       "lat": 11.234117,
       "lng": 124.983602,
       "lptrp_nos": [
-        1
+        1,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -36259,7 +36680,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -36272,7 +36694,8 @@
       "lat": 11.221358,
       "lng": 124.992439,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -36545,7 +36968,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -36589,7 +37013,8 @@
       "lng": 124.987209,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -36603,7 +37028,8 @@
       "lng": 124.986404,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -36656,7 +37082,8 @@
       "lng": 125.007165,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -36844,7 +37271,8 @@
       "lat": 11.217848,
       "lng": 124.99458,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -37050,7 +37478,8 @@
       "lng": 124.988443,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -37151,7 +37580,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 76",
@@ -37206,7 +37636,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 62-A",
@@ -37378,7 +37809,9 @@
       "kind": "hardware",
       "lat": 11.227254,
       "lng": 124.990034,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Utap",
       "city": "Tacloban City"
@@ -37432,7 +37865,8 @@
       "lptrp_nos": [
         3,
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -37444,7 +37878,8 @@
       "lat": 11.21914,
       "lng": 124.992995,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -37837,7 +38272,8 @@
       "lng": 125.007524,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -37851,7 +38287,8 @@
       "lng": 125.007232,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -37864,7 +38301,8 @@
       "lat": 11.225194,
       "lng": 124.994473,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Ninoy Aquino Avenue",
       "barangay": "Apitong",
@@ -37949,7 +38387,8 @@
       "lng": 125.007224,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -37962,7 +38401,8 @@
       "lng": 124.987062,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -38111,7 +38551,8 @@
       "lat": 11.217924,
       "lng": 124.998346,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
@@ -38224,7 +38665,8 @@
       "lng": 125.007894,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Tacloban-Baybay South Road",
       "barangay": "Barangay 77",
@@ -38260,7 +38702,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "Barangay 77",
@@ -38506,7 +38949,8 @@
       "lng": 125.007996,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -38716,7 +39160,8 @@
       "lat": 11.22221,
       "lng": 124.991814,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Apitong Road",
       "barangay": "Apitong",
@@ -38730,7 +39175,8 @@
       "lng": 124.987088,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -38763,7 +39209,8 @@
       "lng": 125.007167,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -38845,7 +39292,8 @@
       "lng": 124.987528,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -38899,7 +39347,8 @@
       "lng": 124.986756,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -38942,7 +39391,8 @@
       "lat": 11.219411,
       "lng": 124.99322,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Maharlika Highway",
       "barangay": "Apitong",
@@ -38978,7 +39428,8 @@
       "lng": 124.987177,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -38992,7 +39443,8 @@
       "lng": 125.007108,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -39195,7 +39647,8 @@
       "lng": 125.007221,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -39297,7 +39750,8 @@
       "lng": 124.986651,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -39484,7 +39938,9 @@
       "kind": "doityourself",
       "lat": 11.23201,
       "lng": 124.988644,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Maharlika Highway",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -39517,7 +39973,8 @@
       "lng": 125.007567,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -39571,7 +40028,8 @@
       "lng": 125.007581,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -39584,7 +40042,8 @@
       "lat": 11.216548,
       "lng": 124.995897,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Governor Benjamin Romualdez Avenue",
       "barangay": "59 Picas",
@@ -39597,7 +40056,8 @@
       "lat": 11.218137,
       "lng": 124.998244,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
@@ -39815,7 +40275,9 @@
       "kind": "school",
       "lat": 11.229537,
       "lng": 124.993021,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "barangay": "Utap",
       "city": "Tacloban City"
     },
@@ -40138,7 +40600,8 @@
       "lng": 125.007057,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "street": "Taboan",
       "barangay": "Barangay 77",
@@ -40218,7 +40681,8 @@
       "lat": 11.218498,
       "lng": 124.997262,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Kalipayan Road",
       "barangay": "59 Picas",
@@ -40270,7 +40734,8 @@
       "lat": 11.222384,
       "lng": 124.989835,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "West Lane",
       "barangay": "Utap",
@@ -40461,7 +40926,8 @@
       "lng": 124.987263,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -40542,7 +41008,8 @@
       "lng": 124.986836,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -40773,7 +41240,8 @@
       "lat": 11.217532,
       "lng": 124.998257,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Teves-Peñalosa Lane",
       "barangay": "Barangay 62-B",
@@ -40817,7 +41285,8 @@
       "lng": 124.986729,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -40849,7 +41318,8 @@
       "lat": 11.21562,
       "lng": 124.996275,
       "lptrp_nos": [
-        3
+        3,
+        19
       ],
       "street": "Caibaan Road",
       "barangay": "Barangay 95",
@@ -41111,7 +41581,8 @@
       "lng": 124.987094,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -41132,7 +41603,9 @@
       "kind": "studio",
       "lat": 11.233299,
       "lng": 124.988223,
-      "lptrp_nos": [],
+      "lptrp_nos": [
+        19
+      ],
       "street": "Congressman Artemio Mate Avenue",
       "barangay": "Abucay",
       "city": "Tacloban City"
@@ -41252,7 +41725,8 @@
       "lng": 124.986748,
       "lptrp_nos": [
         1,
-        8
+        8,
+        19
       ],
       "street": "President Sergio Osmeña Avenue",
       "barangay": "Abucay",
@@ -41315,7 +41789,8 @@
       "lng": 125.007221,
       "lptrp_nos": [
         7,
-        9
+        9,
+        19
       ],
       "barangay": "Barangay 77",
       "city": "Tacloban City"
@@ -41689,7 +42164,8 @@
       "lptrp_nos": [
         3,
         12,
-        13
+        13,
+        19
       ],
       "street": "Calanipawan Road",
       "barangay": "96 Calanipawan",
@@ -41705,7 +42181,8 @@
         3,
         7,
         9,
-        10
+        10,
+        19
       ],
       "street": "San Jose Road",
       "barangay": "83-A Burayan",
