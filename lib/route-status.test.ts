@@ -20,7 +20,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   // with a short stretch (ADR 0026), and waits for the final check: draft
   // pins and a line not yet checked by eye (ADR 0025).
   1: ["checked_line", "accepted_pins"],
-  2: NOTHING_YET,
+  2: ["checked_line", "accepted_pins"],
   // Route 3 comes from its fare guide (ADR 0017), whose two directions
   // overlap downtown (ADR 0028). Its line passes T8 to T11 with a short
   // stretch (ADR 0026), and waits for the final check: draft pins and a line
@@ -36,7 +36,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   9: [],
   // Route 10 comes from its fare guide (ADR 0017), with draft pins and a
   // line that still fails T8 to T11.
-  10: ["route_line", "accepted_pins"],
+  10: ["checked_line", "accepted_pins"],
   11: ["checked_line", "accepted_pins"],
   // Route 12 comes from its fare guide (ADR 0017). Its line passes T8 to T11
   // with two short stretches (ADR 0026), and waits for the final check:
@@ -50,7 +50,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   15: ["checked_line", "accepted_pins"],
   16: ["checked_line", "accepted_pins"],
   17: ["checked_line", "accepted_pins"],
-  18: NOTHING_YET,
+  18: ["checked_line", "accepted_pins"],
   // Route 19 comes from its fare guide (ADR 0017), and its length in the
   // route plan is one way (ADR 0030). Its line passes T8 to T11 with two
   // short stretches (ADR 0026), and waits for the final check: draft pins and

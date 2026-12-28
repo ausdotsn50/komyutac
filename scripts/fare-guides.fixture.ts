@@ -1072,6 +1072,105 @@ export const airconGuide4: FareGuide = {
   ],
 };
 
+export const guide2: FareGuide = {
+  plate: "HVR486",
+  lptrp_no: 2,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "12.00", "9.50"],
+        [2, "Tacloban City Mosque", "12.00", "9.50"],
+        [3, "Rotunda", "12.00", "9.50"],
+        [4, "Flying V Gas Station", "12.00", "9.50"],
+        [5, "SOS Children's Village", "13.75", "11.00"],
+        [6, "Mercyville Junction", "15.50", "12.50"],
+        [7, "Diit", "17.50", "14.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Diit", "0.00", "0.00"],
+        [1, "Diit Police Station", "12.00", "9.50"],
+        [2, "By Pass Road Junction", "12.00", "9.50"],
+        [3, "LMWD", "12.00", "9.50"],
+        [4, "Mango Car Wash Naga Naga", "12.00", "9.50"],
+        [5, "Anibong Overpass", "13.75", "11.00"],
+        [6, "Shell Gas Station", "15.50", "12.50"],
+        [7, "Cor Avenida Veteranos & Paterno St", "17.50", "14.00"],
+        [8, "Cor Justice Romualdez & Sto Niño St", "19.25", "15.25"],
+        [8.6, "Savemore", "20.25", "16.25"],
+      ]),
+    },
+  ],
+};
+
+export const airconGuide2: FareGuide = {
+  plate: "NIL8979",
+  lptrp_no: 2,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "14.00", "11.25"],
+        [2, "Tacloban City Mosque", "14.00", "11.25"],
+        [3, "Rotunda", "14.00", "11.25"],
+        [4, "Flying V Gas Station", "14.00", "11.25"],
+        [5, "SOS Children's Village", "16.20", "13.00"],
+        [6, "Mercyville Junction", "18.50", "14.75"],
+        [7, "Diit", "20.50", "16.50"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Diit", "0.00", "0.00"],
+        [1, "Diit Police Station", "14.00", "11.25"],
+        [2, "By Pass Road Junction", "14.00", "11.25"],
+        [3, "LMWD", "14.00", "11.25"],
+        [4, "Mango Car Wash Naga Naga", "14.00", "11.25"],
+        [5, "Anibong Overpass", "16.25", "13.00"],
+        [6, "Shell Gas Station", "18.50", "14.75"],
+        [7, "Cor Avenida Veteranos & Paterno St", "20.50", "16.50"],
+        [8, "Cor Justice Romualdez & Sto Niño St", "22.75", "18.25"],
+        [8.6, "Savemore", "24.00", "19.25"],
+      ]),
+    },
+  ],
+};
+
+export const guide18: FareGuide = {
+  plate: "HVA641",
+  lptrp_no: 18,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Sto Niño St Junction", "12.00", "9.50"],
+        [2, "Redemptorist Church", "12.00", "9.50"],
+        [3, "Kalipayan Road Junction", "12.00", "9.50"],
+        [4, "Sagkahan National High School", "12.00", "9.50"],
+        [5, "Puregold/Talipapa", "13.75", "11.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Puregold/Talipapa", "0.00", "0.00"],
+        [1, "Sagkahan National High School", "12.00", "9.50"],
+        [2, "Kalipayan Road Junction", "12.00", "9.50"],
+        [3, "Redemptorist Church", "12.00", "9.50"],
+        [4, "Gomez St Junction", "12.00", "9.50"],
+        [5, "Savemore", "13.75", "11.00"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -1114,4 +1213,7 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...airconGuide11, file: "modern", page: 4 },
   { ...nonAirconGuide11, file: "non-aircon-modern", page: 2 },
   { ...airconGuide4, file: "modern", page: 2 },
+  { ...guide2, file: "traditional", page: 4 },
+  { ...airconGuide2, file: "modern", page: 20 },
+  { ...guide18, file: "traditional", page: 8 },
 ];

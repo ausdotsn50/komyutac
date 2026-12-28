@@ -71,6 +71,28 @@ export type GuideRoute = {
   placeIds?: RoutePlaceIds;
 };
 export const GUIDE_ROUTES: Record<number, GuideRoute> = {
+  // The route plan's 8.67 km is taken as one way, for acceptance testing: decided
+  // on 2026-12-28 (#101). Its streets hold 19.86 km both ways. Both guides print
+  // the same landmarks and km. Their km 0 is Diit, and the LPTRP's terminal is
+  // San Roque, farther up the same road (ADR 0035).
+  2: {
+    guides: [
+      { file: "traditional", page: 4 },
+      { file: "modern", page: 20 },
+    ],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // Route 11 has a Diit on Maharlika Highway, farther from downtown by its
+    // guide. "Shell Gas Station" is another one than on the other routes.
+    placeIds: { Diit: "diit-2", "Shell Gas Station": "shell-gas-station-2" },
+    shortStretches: [
+      { fromKm: 10.6, toKm: 12.6, roadKm: 2.04 },
+      // By San Roque, 4 km there and back from Diit.
+      { fromKm: 14.6, toKm: 15.6, roadKm: 4.8 },
+    ],
+  },
   // The LPTRP's streets hold 24.04 km, 1.51 km more than its length. The
   // maintainer named this route for acceptance testing on 2026-12-28 (#71).
   4: {
@@ -165,7 +187,19 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     inbound: 1,
   },
   9: { guides: [{ file: "traditional", page: 26 }], inbound: 1 },
-  10: { guides: [{ file: "traditional", page: 22 }], inbound: 1 },
+  // The LPTRP's streets hold 18.77 km, 1.32 km more than its length. The
+  // maintainer named this route for acceptance testing on 2026-12-28 (#100). Where the
+  // units start and turn at the airport is a question for it.
+  10: {
+    guides: [{ file: "traditional", page: 22 }],
+    inbound: 1,
+    planDecides: true,
+    // The road by San Jose to the airport is longer than the guide's km.
+    shortStretches: [
+      { fromKm: 0, toKm: 3, roadKm: 3.18 },
+      { fromKm: 14.8, toKm: 17.6, roadKm: 3.36 },
+    ],
+  },
   // LTFRB has two pairs of guides for route 12. They differ only at km 6 of
   // the way out. The "V&G (Phase 3 & 6)" pair puts it at the corner of Doña
   // Gorgonia Avenue and Caimito Street, both on the LPTRP's streets. The
@@ -329,6 +363,21 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       { fromKm: 10, toKm: 11, roadKm: 2.17 },
       { fromKm: 13, toKm: 15, roadKm: 2.03 },
     ],
+  },
+  // Its streets hold 10.12 km, close to both documents. The maintainer named
+  // this route for acceptance testing on 2026-12-28 (#102).
+  18: {
+    guides: [{ file: "traditional", page: 8 }],
+    inbound: 1,
+    planDecides: true,
+    // On the way in, the LPTRP takes Esperas Avenue. The guide's Kalipayan Road
+    // Junction and Redemptorist Church are on Real Street, beside it.
+    leftOut: [2, 3],
+    // P. Burgos Street starts where Esperas Avenue meets Real Street, so the
+    // line only touches it at that corner.
+    crossedStreets: [{ street: "Burgos Street", nth: 1 }],
+    // By the road towards Bliss.
+    shortStretches: [{ fromKm: 0, toKm: 1, roadKm: 1.25 }],
   },
   // Both guides print the same landmarks and km ("Robinsons Marasbaras -
   // Robinsons Abucay Terminal"). The traditional one is a blank copy. The

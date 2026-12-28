@@ -78,6 +78,9 @@
     "lptrp_mode": "PUJ Class 2",
     "authorized_units": 17,
     "official_length_km": 8.67,
+    "plan_length_one_way": true,
+    "plan_decides": true,
+    "terminal_road": true,
     "street_sequence": [
       "San Roque",
       "Mercyville",
@@ -95,9 +98,43 @@
       "Maharlika Highway",
       "San Roque"
     ],
-    "fare_guides": [],
+    "circuit_km": 15.6,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "HVR486",
+        "case_no": "VIII-2014-2783"
+      },
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "NIL8979",
+        "case_no": "VIII-2020-0053"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: Return leg skips Mercyville."
+      "LPTRP transcription: Return leg skips Mercyville.",
+      "The LTFRB fare guide (plate HVR486) gives a 15.6 km circuit; the LPTRP gives 8.67 km, taken as one way (ADR 0030). The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate HVR486) gives 2 km from km 10.6 to km 12.6; the LPTRP's streets give 2.04 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate HVR486) gives 1 km from km 14.6 to km 15.6; the LPTRP's streets give 4.8 km. The guide's km and fares are kept as printed (ADR 0032)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 10.6,
+        "to_km": 12.6,
+        "road_km": 2.04
+      },
+      {
+        "from_km": 14.6,
+        "to_km": 15.6,
+        "road_km": 4.8
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "Mercyville",
+        "lat": 11.26196,
+        "lng": 124.96303
+      }
     ]
   },
   {
@@ -497,6 +534,7 @@
     "lptrp_mode": "PUJ Class 2",
     "authorized_units": 55,
     "official_length_km": 17.45,
+    "plan_decides": true,
     "street_sequence": [
       "DZR Airport",
       "Picas-San Jose-DZR Airport Road",
@@ -517,7 +555,21 @@
       }
     ],
     "flags": [
-      "The LTFRB fare guide (plate HVP458) gives a 17.6 km circuit; the LPTRP gives 17.45 km."
+      "The LTFRB fare guide (plate HVP458) gives a 17.6 km circuit; the LPTRP gives 17.45 km. The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate HVP458) gives 3 km from km 0 to km 3; the LPTRP's streets give 3.18 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate HVP458) gives 2.8 km from km 14.8 to km 17.6; the LPTRP's streets give 3.36 km. The guide's km and fares are kept as printed (ADR 0032)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 3,
+        "road_km": 3.18
+      },
+      {
+        "from_km": 14.8,
+        "to_km": 17.6,
+        "road_km": 3.36
+      }
     ]
   },
   {
@@ -1059,6 +1111,7 @@
     "lptrp_mode": "PUJ Class 1",
     "authorized_units": 10,
     "official_length_km": 10.15,
+    "plan_decides": true,
     "street_sequence": [
       "Puregold Calanipawan",
       "Calanipawan Road",
@@ -1075,9 +1128,49 @@
       "Calanipawan Road",
       "Puregold Calanipawan"
     ],
-    "fare_guides": [],
+    "circuit_km": 10,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "HVA641",
+        "case_no": "VIII-2020-0088"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: Source gives turn instructions here: 'Turn Right to Picas-San Jose-DZR Airport Road - Turn Left to the Road going towards Bliss Sagkahan'. The road towards Bliss Sagkahan is unnamed; needs local confirmation."
+      "LPTRP transcription: Source gives turn instructions here: 'Turn Right to Picas-San Jose-DZR Airport Road - Turn Left to the Road going towards Bliss Sagkahan'. The road towards Bliss Sagkahan is unnamed; needs local confirmation.",
+      "The LTFRB fare guide (plate HVA641) gives a 10 km circuit; the LPTRP gives 10.15 km. The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate HVA641) gives 1 km from km 0 to km 1; the LPTRP's streets give 1.25 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The line only crosses \"Burgos Street\" where the LPTRP lists it for the first time. T8 leaves that listing out (ADR 0027)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 1,
+        "road_km": 1.25
+      }
+    ],
+    "crossed_streets": [
+      {
+        "street": "Burgos Street",
+        "nth": 1
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "(unnamed road towards Bliss Sagkahan)",
+        "lat": 11.21627,
+        "lng": 125.00324
+      }
+    ],
+    "left_out_stops": [
+      {
+        "landmark": "Kalipayan Road Junction",
+        "km": 2
+      },
+      {
+        "landmark": "Redemptorist Church",
+        "km": 3
+      }
     ]
   },
   {

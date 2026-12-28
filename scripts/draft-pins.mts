@@ -110,6 +110,11 @@ const JUAN_LUNA_CORNER: { position: Position; note: string } = {
   note: "The point of Real Street nearest to Juan Luna Street on public/map/tacloban.pmtiles",
 };
 
+const PATERNO_CORNER: { position: Position; note: string } = {
+  position: [125.002691, 11.24005],
+  note: "Where Paterno Street meets Avenida Veteranos on public/map/tacloban.pmtiles",
+};
+
 // Routes 4 and 16 print these landmarks at the same km from Savemore.
 // OpenStreetMap places that are probably the guide's landmark, but whose names
 // don't match by the script's rule. Drafts like the rest.
@@ -185,6 +190,24 @@ export const ROUTE_GUIDES: Record<
         position: [124.981472, 11.24511],
         note: "OpenStreetMap Kassel Homes (node/2541926860, a neighbourhood label) west of the Naga-Naga Rotonda",
       },
+    },
+  },
+  2: {
+    file: "traditional",
+    page: 4,
+    inbound: 1,
+    terminal: PLACES["San Roque"]!,
+    kmZero: {
+      position: [124.956381, 11.26455],
+      note: "Km 7 of the way out, on the road to San Roque, by km only",
+    },
+    hints: {
+      ...NORTH_HINTS,
+      "Mercyville Junction": {
+        position: [124.96303, 11.26196],
+        note: "OpenStreetMap bus stop Mercyville-Pope Francis Village, by the road to San Roque",
+      },
+      "Cor Avenida Veteranos & Paterno St": PATERNO_CORNER,
     },
   },
   3: {
@@ -306,10 +329,7 @@ export const ROUTE_GUIDES: Record<
     },
     hints: {
       ...NORTH_HINTS,
-      "Cor Paterno St & Avenida Veteranos": {
-        position: [125.002691, 11.24005],
-        note: "Where Paterno Street meets Avenida Veteranos on public/map/tacloban.pmtiles",
-      },
+      "Cor Paterno St & Avenida Veteranos": PATERNO_CORNER,
       "Cor Juan Luna St & Justice Romualdez St": JUAN_LUNA_CORNER,
     },
   },
@@ -480,6 +500,12 @@ export const ROUTE_GUIDES: Record<
         note: "The maintainer's hand pin for route 11, on Maharlika Highway",
       },
     },
+  },
+  18: {
+    file: "traditional",
+    page: 8,
+    inbound: 1,
+    terminal: PLACES["Puregold Calanipawan"]!,
   },
   19: {
     file: "traditional",

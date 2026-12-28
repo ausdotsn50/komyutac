@@ -64,6 +64,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(3),
     },
   ],
+  2: [
+    {
+      kind: "under 4 km",
+      from: "diit-2",
+      to: "lmwd",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "diit-police-station",
+      to: "cor-paterno-st-and-avenida-veteranos",
+      km: km(6),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "diit-2",
+      to: "savemore",
+      km: km(8.6),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "diit-2",
+      km: km(7),
+    },
+    {
+      kind: "through downtown",
+      from: "cor-paterno-st-and-avenida-veteranos",
+      to: "tacloban-buddhist-temple",
+      km: km(2.6),
+    },
+  ],
   3: [
     {
       kind: "under 4 km",
@@ -475,6 +507,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
   ],
   // Route 19 never goes downtown: its far end is the New Bus Terminal, by
   // Robinsons North.
+  18: [
+    {
+      kind: "under 4 km",
+      from: "savemore",
+      to: "redemptorist-church",
+      km: km(2),
+    },
+    {
+      kind: "over 4 km",
+      from: "sagkahan-national-high-school",
+      to: "corner-sto-nino-st",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "puregold-talipapa",
+      to: "savemore",
+      km: km(5),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "puregold-talipapa",
+      km: km(5),
+    },
+    {
+      kind: "through downtown",
+      from: "gomez-st-junction",
+      to: "redemptorist-church",
+      km: km(3),
+    },
+  ],
   19: [
     {
       kind: "under 4 km",

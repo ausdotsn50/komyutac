@@ -96,6 +96,134 @@
     "matrix_plate": "HVU734"
   },
   {
+    "lptrp_no": 2,
+    "place_id": "diit-2",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "diit-police-station",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "by-pass-road-junction",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "lmwd",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "mango-car-wash-naga-naga",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "anibong-overpass",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "shell-gas-station-2",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "cor-paterno-st-and-avenida-veteranos",
+    "chainage_km": 7,
+    "printed_direction": "inbound",
+    "printed_km": 7,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "cor-justice-romualdez-st-and-sto-nino-st",
+    "chainage_km": 8,
+    "printed_direction": "inbound",
+    "printed_km": 8,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "savemore",
+    "chainage_km": 8.6,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "tacloban-buddhist-temple",
+    "chainage_km": 9.6,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "tacloban-city-mosque",
+    "chainage_km": 10.6,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "rotunda",
+    "chainage_km": 11.6,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 12.6,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 13.6,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "HVR486"
+  },
+  {
+    "lptrp_no": 2,
+    "place_id": "mercyville-junction",
+    "chainage_km": 14.6,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "HVR486"
+  },
+  {
     "lptrp_no": 3,
     "place_id": "rainbow-village-junction",
     "chainage_km": 0,
@@ -2206,6 +2334,70 @@
     "printed_direction": "outbound",
     "printed_km": 8,
     "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "puregold-talipapa",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "sagkahan-national-high-school",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "gomez-st-junction",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "savemore",
+    "chainage_km": 5,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "corner-sto-nino-st",
+    "chainage_km": 6,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "redemptorist-church",
+    "chainage_km": 7,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "kalipayan-road",
+    "chainage_km": 8,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "HVA641"
+  },
+  {
+    "lptrp_no": 18,
+    "place_id": "sagkahan-national-high-school",
+    "chainage_km": 9,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "HVA641"
   },
   {
     "lptrp_no": 19,

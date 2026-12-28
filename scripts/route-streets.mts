@@ -31,6 +31,17 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Justice Romualdez Street": [],
     "Quezon Boulevard": [],
   },
+  2: {
+    "Maharlika Highway": [],
+    "Naga-naga Highway": ["Naga-Naga Rotonda"],
+    "Anibong Road": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Quezon Boulevard": [],
+  },
   3: {
     // OpenStreetMap names the LPTRP's one road by its stretches: San Jose
     // Road from the Coca-Cola Rotonda, then Manlurip Road to the terminal by
@@ -242,6 +253,16 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Trece Martirez Street": [],
     "Quezon Boulevard": [],
   },
+  18: {
+    "Calanipawan Road": [],
+    // As on route 5: the map names this road Governor Benjamin Romualdez Avenue.
+    "Picas-San Jose-DZR Airport Road": ["Governor Benjamin Romualdez Avenue"],
+    "Esperas Avenue": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Rizal Avenue": [],
+    "Avenida Veteranos": [],
+  },
   19: {
     // As on route 7.
     "Tabuan National Highway": ["Tacloban-Baybay South Road"],
@@ -312,6 +333,17 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   "Marasbaras-Palo Border": [125.003327, 11.19008],
   // OpenStreetMap's Santa Elena Barangay Hall.
   "Sta. Elena": [124.93657, 11.34117],
+  // OpenStreetMap's bus stop "San Roque Turning Point".
+  "San Roque": [124.94294, 11.27497],
+  // OpenStreetMap's bus stop "Mercyville-Pope Francis Village", by the road from
+  // Maharlika Highway to San Roque.
+  Mercyville: [124.96303, 11.26196],
+  // Calanipawan Road at OpenStreetMap's Puregold (124.99902, 11.20815).
+  "Puregold Calanipawan": [124.999237, 11.208073],
+  // The LPTRP turns right to the avenue, then left to this road (ADR 0036). It is
+  // the road on the left that leads to Bliss, by Sagkahan National High School. It
+  // has no name on the map. A question for acceptance testing.
+  "(unnamed road towards Bliss Sagkahan)": [125.00324, 11.21627],
   // OpenStreetMap's Cabalawan Barangay Hall.
   Cabalawan: [124.957828, 11.298307],
   // OpenStreetMap's label for Palanog village. The exact terminal is a question

@@ -155,7 +155,9 @@
   {
     "id": "cor-justice-romualdez-st-and-sto-nino-st",
     "name": "Cor Justice Romualdez St & Sto Niño St",
-    "names_seen": [],
+    "names_seen": [
+      "Cor Justice Romualdez & Sto Niño St"
+    ],
     "coords": {
       "lat": 11.244017,
       "lng": 125.004611,
@@ -179,6 +181,150 @@
     "coords": {
       "lat": 11.245472,
       "lng": 124.982843,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "diit-2",
+    "name": "Diit",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.26455,
+      "lng": 124.956381,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "diit-police-station",
+    "name": "Diit Police Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.262355,
+      "lng": 124.965169,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "by-pass-road-junction",
+    "name": "By Pass Road Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.255966,
+      "lng": 124.970733,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "lmwd",
+    "name": "LMWD",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.249841,
+      "lng": 124.977919,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mango-car-wash-naga-naga",
+    "name": "Mango Car Wash Naga Naga",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.246007,
+      "lng": 124.985291,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "anibong-overpass",
+    "name": "Anibong Overpass",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.253047,
+      "lng": 124.990371,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "shell-gas-station-2",
+    "name": "Shell Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.246311,
+      "lng": 124.995694,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cor-paterno-st-and-avenida-veteranos",
+    "name": "Cor Avenida Veteranos & Paterno St",
+    "names_seen": [
+      "Cor Paterno St & Avenida Veteranos"
+    ],
+    "coords": {
+      "lat": 11.24005,
+      "lng": 125.002691,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-buddhist-temple",
+    "name": "Tacloban Buddhist Temple",
+    "names_seen": [
+      "Tacloban Budhist Temple"
+    ],
+    "coords": {
+      "lat": 11.248431,
+      "lng": 124.99396,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-city-mosque",
+    "name": "Tacloban City Mosque",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.250473,
+      "lng": 124.988116,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "rotunda",
+    "name": "Rotunda",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245694,
+      "lng": 124.983643,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "flying-v-gas-station",
+    "name": "Flying V Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.25256,
+      "lng": 124.974763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sos-childrens-village",
+    "name": "SOS Children's Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.258704,
+      "lng": 124.967828,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mercyville-junction",
+    "name": "Mercyville Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.262028,
+      "lng": 124.963031,
       "source": "draft"
     }
   },
@@ -445,16 +591,6 @@
     }
   },
   {
-    "id": "sos-childrens-village",
-    "name": "SOS Children's Village",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.258704,
-      "lng": 124.967828,
-      "source": "draft"
-    }
-  },
-  {
     "id": "quick-trip-gas-station",
     "name": "Quick Trip Gas Station",
     "names_seen": [],
@@ -481,18 +617,6 @@
     "coords": {
       "lat": 11.248624,
       "lng": 124.979344,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "tacloban-buddhist-temple",
-    "name": "Tacloban Budhist Temple",
-    "names_seen": [
-      "Tacloban Buddhist Temple"
-    ],
-    "coords": {
-      "lat": 11.248431,
-      "lng": 124.99396,
       "source": "draft"
     }
   },
@@ -689,46 +813,6 @@
     }
   },
   {
-    "id": "flying-v-gas-station",
-    "name": "Flying V Gas Station",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.25256,
-      "lng": 124.974763,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "rotunda",
-    "name": "Rotunda",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.245261,
-      "lng": 124.982999,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "tacloban-city-mosque",
-    "name": "Tacloban City Mosque",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.250473,
-      "lng": 124.988116,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "cor-paterno-st-and-avenida-veteranos",
-    "name": "Cor Paterno St & Avenida Veteranos",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.24005,
-      "lng": 125.002691,
-      "source": "draft"
-    }
-  },
-  {
     "id": "cor-juan-luna-st-and-justice-romualdez-st",
     "name": "Cor Juan Luna St & Justice Romualdez St",
     "names_seen": [],
@@ -785,8 +869,8 @@
     "name": "DZR Airport",
     "names_seen": [],
     "coords": {
-      "lat": 11.22695,
-      "lng": 125.0253,
+      "lat": 11.226943,
+      "lng": 125.025522,
       "source": "draft"
     }
   },
@@ -795,8 +879,8 @@
     "name": "Fisherman's Village",
     "names_seen": [],
     "coords": {
-      "lat": 11.217414,
-      "lng": 125.021909,
+      "lat": 11.217299,
+      "lng": 125.023899,
       "source": "draft"
     }
   },
@@ -805,8 +889,8 @@
     "name": "Pacific Point Resort",
     "names_seen": [],
     "coords": {
-      "lat": 11.207521,
-      "lng": 125.027646,
+      "lat": 11.212468,
+      "lng": 125.024938,
       "source": "draft"
     }
   },
@@ -815,8 +899,8 @@
     "name": "Cogon Rd Junction",
     "names_seen": [],
     "coords": {
-      "lat": 11.205676,
-      "lng": 125.021318,
+      "lat": 11.205868,
+      "lng": 125.022411,
       "source": "draft"
     }
   },
@@ -825,8 +909,8 @@
     "name": "Villa Corazon (Burayan)",
     "names_seen": [],
     "coords": {
-      "lat": 11.210444,
-      "lng": 125.013479,
+      "lat": 11.210128,
+      "lng": 125.014234,
       "source": "draft"
     }
   },
@@ -835,8 +919,8 @@
     "name": "JVO Dynamic Security Training Academy",
     "names_seen": [],
     "coords": {
-      "lat": 11.216646,
-      "lng": 125.007092,
+      "lat": 11.216192,
+      "lng": 125.007356,
       "source": "draft"
     }
   },
@@ -845,8 +929,8 @@
     "name": "Landbank Real",
     "names_seen": [],
     "coords": {
-      "lat": 11.224709,
-      "lng": 125.002422,
+      "lat": 11.224495,
+      "lng": 125.002526,
       "source": "draft"
     }
   },
@@ -855,8 +939,8 @@
     "name": "Lukban St Junction/Petron Gas Station",
     "names_seen": [],
     "coords": {
-      "lat": 11.233778,
-      "lng": 125.002336,
+      "lat": 11.233827,
+      "lng": 125.002346,
       "source": "draft"
     }
   },
@@ -865,8 +949,8 @@
     "name": "Real St. - Justice Romualdez St Junction",
     "names_seen": [],
     "coords": {
-      "lat": 11.241855,
-      "lng": 125.006651,
+      "lat": 11.242052,
+      "lng": 125.006916,
       "source": "draft"
     }
   },
@@ -875,8 +959,8 @@
     "name": "Shell Gas Station (Burayan)",
     "names_seen": [],
     "coords": {
-      "lat": 11.21075,
-      "lng": 125.01329,
+      "lat": 11.210561,
+      "lng": 125.013202,
       "source": "draft"
     }
   },
@@ -885,8 +969,8 @@
     "name": "Tea Cup Café",
     "names_seen": [],
     "coords": {
-      "lat": 11.213326,
-      "lng": 125.024647,
+      "lat": 11.212885,
+      "lng": 125.024798,
       "source": "draft"
     }
   },
@@ -895,8 +979,8 @@
     "name": "Old Terminal",
     "names_seen": [],
     "coords": {
-      "lat": 11.22422,
-      "lng": 125.02255,
+      "lat": 11.222255,
+      "lng": 125.023719,
       "source": "draft"
     }
   },

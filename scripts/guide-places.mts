@@ -40,6 +40,10 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   "Moderna Hardware": "moderna-hardware-warehouse",
   // Route 16's guide prints one d.
   "Tacloban Budhist Temple": "tacloban-buddhist-temple",
+  // Route 2's guides; routes 6 and 1 print the same corners in other words.
+  "Cor Avenida Veteranos & Paterno St": "cor-paterno-st-and-avenida-veteranos",
+  "Cor Justice Romualdez & Sto Niño St":
+    "cor-justice-romualdez-st-and-sto-nino-st",
   // Route 5's guide: the two spellings of its terminal, and route 10's
   // McDonald's.
   "Imelda Village Terminal": "imelda-village",

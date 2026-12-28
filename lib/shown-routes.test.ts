@@ -28,8 +28,9 @@ describe("the routes a build shows", () => {
           .filter((part) => !allowed.includes(part)),
       ),
     ).toEqual([]);
-    // Route 10 has fares, but its line fails its checks.
-    expect(uat.map((route) => route.lptrp_no)).not.toContain(10);
+    // Routes 14 and 20 have no fare guide, so they have no fares.
+    expect(uat.map((route) => route.lptrp_no)).not.toContain(14);
+    expect(uat.map((route) => route.lptrp_no)).not.toContain(20);
     expect(uat.length).toBeGreaterThan(shown(undefined).length);
   });
 
