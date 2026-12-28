@@ -103,6 +103,13 @@ const NORTH_HINTS: Record<string, { position: Position; note: string }> = {
   },
 };
 
+// The corner itself is a block north of Real Street, which the LPTRP takes on
+// routes 6 and 15. For the final check.
+const JUAN_LUNA_CORNER: { position: Position; note: string } = {
+  position: [125.005854, 11.241023],
+  note: "The point of Real Street nearest to Juan Luna Street on public/map/tacloban.pmtiles",
+};
+
 // Which guide each route takes (ADR 0017), and which of its two printed
 // directions runs from the terminal to downtown (inbound).
 export const ROUTE_GUIDES: Record<
@@ -112,6 +119,11 @@ export const ROUTE_GUIDES: Record<
     page: number;
     inbound: 0 | 1;
     terminal: Position;
+    /**
+     * Where the guide's km 0 is, when the LPTRP's terminal is beyond it (ADR
+     * 0035). Without it, km 0 is the terminal.
+     */
+    kmZero?: { position: Position; note: string };
     hints?: Record<string, { position: Position; note: string }>;
   }
 > = {
@@ -246,6 +258,24 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  6: {
+    file: "traditional",
+    page: 19,
+    inbound: 1,
+    terminal: PLACES["New Kawayan"]!,
+    kmZero: {
+      position: [124.951864, 11.322377],
+      note: "The maintainer's hand pin for route 11, on Tacloban-Babatngon Road",
+    },
+    hints: {
+      ...NORTH_HINTS,
+      "Cor Paterno St & Avenida Veteranos": {
+        position: [125.002691, 11.24005],
+        note: "Where Paterno Street meets Avenida Veteranos on public/map/tacloban.pmtiles",
+      },
+      "Cor Juan Luna St & Justice Romualdez St": JUAN_LUNA_CORNER,
+    },
+  },
   8: {
     file: "traditional",
     page: 3,
@@ -271,6 +301,26 @@ export const ROUTE_GUIDES: Record<
     page: 15,
     inbound: 1,
     terminal: PLACES["Tagpuro Villa Sofia"]!,
+    kmZero: {
+      position: [124.954919, 11.344751],
+      note: "The maintainer's hand pin for route 11, on Tacloban-Babatngon Road",
+    },
+    hints: {
+      ...NORTH_HINTS,
+      // Names that don't match by the script's rule. Drafts like the rest.
+      EVRMC: {
+        position: [124.957667, 11.288838],
+        note: "OpenStreetMap Eastern Visayas Medical Center (way/245231992) by Maharlika Highway",
+      },
+      "Seaoil Gas Station": {
+        position: [124.960484, 11.277407],
+        note: "OpenStreetMap Seaoil (way/1451323089) on Maharlika Highway",
+      },
+      Diit: {
+        position: [124.96635, 11.26303],
+        note: "OpenStreetMap bus stop Crossing Diit on Maharlika Highway",
+      },
+    },
   },
   12: {
     file: "traditional",
@@ -340,12 +390,7 @@ export const ROUTE_GUIDES: Record<
     terminal: PLACES["Sta. Elena"]!,
     hints: {
       ...NORTH_HINTS,
-      // The corner itself is a block north of Real Street, which the LPTRP
-      // takes. For the final check.
-      "Cor Juan Luna St & Justice Romualdez St": {
-        position: [125.005854, 11.241023],
-        note: "The point of Real Street nearest to Juan Luna Street on public/map/tacloban.pmtiles",
-      },
+      "Cor Juan Luna St & Justice Romualdez St": JUAN_LUNA_CORNER,
     },
   },
   16: {
@@ -571,8 +616,8 @@ for (const n of builtRoutes) {
 }
 if (!known.has(stops[0]!.id))
   known.set(stops[0]!.id, {
-    position: config.terminal,
-    how: "terminal, from OpenStreetMap",
+    position: config.kmZero?.position ?? config.terminal,
+    how: config.kmZero?.note ?? "terminal, from OpenStreetMap",
   });
 for (const stop of stops) {
   const hint = config.hints?.[stop.landmark];
@@ -689,11 +734,19 @@ const anchorsOn = (path: Path, pinned: Map<string, { position: Position }>) => {
   for (const stop of stops) {
     const pin = pinned.get(stop.id);
     if (!pin) continue;
-    const at = stop.chainage === 0 ? 0 : kmOnPath(path, pin.position, fromKm);
+    const at =
+      stop.chainage === 0 && !config.kmZero
+        ? 0
+        : kmOnPath(path, pin.position, fromKm);
     anchorAt.push({ chainage: stop.chainage, pathKm: at });
     fromKm = at;
   }
-  anchorAt.push({ chainage: circuitKm, pathKm: path.vertexKm.at(-1)! });
+  anchorAt.push({
+    chainage: circuitKm,
+    pathKm: config.kmZero
+      ? kmOnPath(path, config.kmZero.position, fromKm)
+      : path.vertexKm.at(-1)!,
+  });
   return anchorAt;
 };
 

@@ -503,6 +503,170 @@
     }
   },
   {
+    "id": "north-kawayan-junction",
+    "name": "New Kawayan Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.322366,
+      "lng": 124.951833,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "north-hill-junction",
+    "name": "North Hill Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.316495,
+      "lng": 124.953939,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "st-francis-village-junction",
+    "name": "St Francis Village Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.310592,
+      "lng": 124.955973,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "villa-de-tacloban",
+    "name": "Villa De Tacloban",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.304664,
+      "lng": 124.957882,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "brgy-97-cabalawan-marker",
+    "name": "Brgy 97, Cabalawan Marker",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.298429,
+      "lng": 124.957951,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "san-juanico-bridge-junction",
+    "name": "San Juanico Bridge Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.292457,
+      "lng": 124.958068,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "bagacay-elementary-school",
+    "name": "Bagacay Elementary School",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.283159,
+      "lng": 124.959114,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "moderna-hardware-warehouse",
+    "name": "Moderna Hardware Warehouse",
+    "names_seen": [
+      "Moderna Hardware"
+    ],
+    "coords": {
+      "lat": 11.27361,
+      "lng": 124.961842,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "villa-cesar-townhomes",
+    "name": "Villa Cesar Townhomes",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.265651,
+      "lng": 124.96581,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sos-childrens-village",
+    "name": "SOS Children's Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.258704,
+      "lng": 124.967828,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "flying-v-gas-station",
+    "name": "Flying V Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.25256,
+      "lng": 124.974763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "rotunda",
+    "name": "Rotunda",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245261,
+      "lng": 124.982999,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-city-mosque",
+    "name": "Tacloban City Mosque",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.250473,
+      "lng": 124.988116,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-buddhist-temple",
+    "name": "Tacloban Buddhist Temple",
+    "names_seen": [
+      "Tacloban Budhist Temple"
+    ],
+    "coords": {
+      "lat": 11.248431,
+      "lng": 124.99396,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cor-paterno-st-and-avenida-veteranos",
+    "name": "Cor Paterno St & Avenida Veteranos",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.24005,
+      "lng": 125.002691,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "cor-juan-luna-st-and-justice-romualdez-st",
+    "name": "Cor Juan Luna St & Justice Romualdez St",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.241023,
+      "lng": 125.005854,
+      "source": "draft"
+    }
+  },
+  {
     "id": "new-bus-terminal",
     "name": "New Bus Terminal",
     "names_seen": [
@@ -871,160 +1035,6 @@
     "coords": {
       "lat": 11.339159,
       "lng": 124.948901,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "north-kawayan-junction",
-    "name": "New Kawayan Junction",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.322366,
-      "lng": 124.951833,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "north-hill-junction",
-    "name": "North Hill Junction",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.316495,
-      "lng": 124.953939,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "st-francis-village-junction",
-    "name": "St Francis Village Junction",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.310592,
-      "lng": 124.955973,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "villa-de-tacloban",
-    "name": "Villa De Tacloban",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.304664,
-      "lng": 124.957882,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "brgy-97-cabalawan-marker",
-    "name": "Brgy 97, Cabalawan Marker",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.298429,
-      "lng": 124.957951,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "san-juanico-bridge-junction",
-    "name": "San Juanico Bridge Junction",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.292457,
-      "lng": 124.958068,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "bagacay-elementary-school",
-    "name": "Bagacay Elementary School",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.283159,
-      "lng": 124.959114,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "moderna-hardware-warehouse",
-    "name": "Moderna Hardware Warehouse",
-    "names_seen": [
-      "Moderna Hardware"
-    ],
-    "coords": {
-      "lat": 11.27361,
-      "lng": 124.961842,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "villa-cesar-townhomes",
-    "name": "Villa Cesar Townhomes",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.265651,
-      "lng": 124.96581,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "sos-childrens-village",
-    "name": "SOS Children's Village",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.258704,
-      "lng": 124.967828,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "flying-v-gas-station",
-    "name": "Flying V Gas Station",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.25256,
-      "lng": 124.974763,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "rotunda",
-    "name": "Rotunda",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.245261,
-      "lng": 124.982999,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "tacloban-city-mosque",
-    "name": "Tacloban City Mosque",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.250473,
-      "lng": 124.988116,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "tacloban-buddhist-temple",
-    "name": "Tacloban Buddhist Temple",
-    "names_seen": [
-      "Tacloban Budhist Temple"
-    ],
-    "coords": {
-      "lat": 11.248431,
-      "lng": 124.99396,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "cor-juan-luna-st-and-justice-romualdez-st",
-    "name": "Cor Juan Luna St & Justice Romualdez St",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.241023,
-      "lng": 125.005854,
       "source": "draft"
     }
   },

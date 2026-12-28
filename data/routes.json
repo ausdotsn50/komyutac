@@ -238,6 +238,9 @@
     "lptrp_mode": "PUJ Class 2",
     "authorized_units": 60,
     "official_length_km": 16.56,
+    "plan_length_one_way": true,
+    "plan_decides": true,
+    "terminal_road": true,
     "street_sequence": [
       "New Kawayan",
       "Tacloban City-Babatngon Road",
@@ -258,9 +261,76 @@
       "Tacloban City-Babatngon Road",
       "New Kawayan"
     ],
-    "fare_guides": [],
+    "circuit_km": 29.6,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "084410",
+        "case_no": "VIII-2020-0172"
+      },
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "GAV2679",
+        "case_no": "VIII-2020-0172"
+      },
+      {
+        "vehicle_class": "non_aircon_modern_puj",
+        "plate": "NBB6990",
+        "case_no": "VIII-2017-0097"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: 'New kawayan' normalised to 'New Kawayan'; terminal is New Kawayan though the title says Kawayan."
+      "LPTRP transcription: 'New kawayan' normalised to 'New Kawayan'; terminal is New Kawayan though the title says Kawayan.",
+      "The LTFRB fare guide (plate 084410) gives a 29.6 km circuit; the LPTRP gives 16.56 km, taken as one way (ADR 0030). The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate 084410) gives 5 km from km 0 to km 5; the LPTRP's streets give 3.44 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate 084410) gives 4 km from km 10 to km 14; the LPTRP's streets give 5.63 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate 084410) gives 1.6 km from km 14 to km 15.6; the LPTRP's streets give 2.89 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate 084410) gives 2 km from km 17.6 to km 19.6; the LPTRP's streets give 2.04 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate 084410) gives 5 km from km 24.6 to km 29.6; the LPTRP's streets give 6.44 km. The guide's km and fares are kept as printed (ADR 0032)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 5,
+        "road_km": 3.44
+      },
+      {
+        "from_km": 10,
+        "to_km": 14,
+        "road_km": 5.63
+      },
+      {
+        "from_km": 14,
+        "to_km": 15.6,
+        "road_km": 2.89
+      },
+      {
+        "from_km": 17.6,
+        "to_km": 19.6,
+        "road_km": 2.04
+      },
+      {
+        "from_km": 24.6,
+        "to_km": 29.6,
+        "road_km": 6.44
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "New Bus Terminal",
+        "lat": 11.23905,
+        "lng": 124.98785
+      }
+    ],
+    "left_out_stops": [
+      {
+        "landmark": "Tacloban City Mosque",
+        "km": 12
+      },
+      {
+        "landmark": "Tacloban Buddhist Temple",
+        "km": 13
+      }
     ]
   },
   {

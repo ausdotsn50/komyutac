@@ -111,7 +111,15 @@ const vias: Via[] = existsSync(viaFile) ? readJson<Via[]>(viaFile) : [];
 
 // Each pinned stop in chainage order, its via-points after it, and km 0
 // again at the end to close the circuit. Unpinned stops are skipped.
-const waypoints: Waypoint[] = [];
+// A via-point with an `after_km` below 0 comes before the first stop: the line
+// then starts and ends there, at the route plan's terminal beyond km 0 (ADR
+// 0035).
+const waypoints: Waypoint[] = vias
+  .filter((via) => via.after_km < 0)
+  .map((via) => ({
+    label: `via${via.note ? ` (${via.note})` : ""}`,
+    position: [via.lng, via.lat],
+  }));
 for (const [index, stop] of stops.entries()) {
   const place = pins.get(stop.place_id);
   const replaced = vias.some(
@@ -136,7 +144,7 @@ for (const [index, stop] of stops.entries()) {
 }
 const first = waypoints[0];
 if (!first) throw new Error(`Route ${lptrpNo} has no pinned stops`);
-waypoints.push({ ...first, label: `${first.label} (back to km 0)` });
+waypoints.push({ ...first, label: `${first.label} (back to the start)` });
 
 // ---------- OSRM, asked once ----------
 

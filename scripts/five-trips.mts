@@ -281,6 +281,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5),
     },
   ],
+  6: [
+    {
+      kind: "under 4 km",
+      from: "north-kawayan-junction",
+      to: "villa-de-tacloban",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "san-juanico-bridge-junction",
+      to: "flying-v-gas-station",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "north-kawayan-junction",
+      to: "savemore",
+      km: km(15.6),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "north-kawayan-junction",
+      km: km(14),
+    },
+    {
+      kind: "through downtown",
+      from: "cor-paterno-st-and-avenida-veteranos",
+      to: "tacloban-buddhist-temple",
+      km: km(2.6),
+    },
+  ],
   15: [
     {
       kind: "under 4 km",

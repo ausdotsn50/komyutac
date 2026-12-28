@@ -30,7 +30,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   // Routes 5, 15, 11, 16, 17 and 6 wait for the final check as routes 1 and 3
   // do, each with a one-way length in the route plan (ADR 0030, ADR 0032).
   5: ["checked_line", "accepted_pins"],
-  6: NOTHING_YET,
+  6: ["checked_line", "accepted_pins"],
   7: [],
   8: [],
   9: [],

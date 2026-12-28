@@ -725,6 +725,153 @@ export const airconGuide16: FareGuide = {
   ],
 };
 
+export const guide6: FareGuide = {
+  plate: "084410",
+  lptrp_no: 6,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "12.00", "9.50"],
+        [2, "Tacloban City Mosque", "12.00", "9.50"],
+        [3, "Rotunda", "12.00", "9.50"],
+        [4, "Flying V Gas Station", "12.00", "9.50"],
+        [5, "SOS Children's Village", "13.75", "11.00"],
+        [6, "Villa Cesar Townhomes", "15.50", "12.50"],
+        [7, "Moderna Hardware Warehouse", "17.50", "14.00"],
+        [8, "Bagacay Elementary School", "19.25", "15.25"],
+        [9, "San Juanico Bridge Junction", "21.00", "16.75"],
+        [10, "Brgy 97, Cabalawan Marker", "22.75", "18.25"],
+        [11, "Villa De Tacloban", "24.50", "19.75"],
+        [12, "St Francis Village Junction", "26.50", "21.00"],
+        [13, "North Hill Junction", "28.25", "22.50"],
+        [14, "New Kawayan Junction", "30.00", "24.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "New Kawayan Junction", "0.00", "0.00"],
+        [1, "North Hill Junction", "12.00", "9.50"],
+        [2, "St Francis Village Junction", "12.00", "9.50"],
+        [3, "Villa De Tacloban", "12.00", "9.50"],
+        [4, "Brgy 97, Cabalawan Marker", "12.00", "9.50"],
+        [5, "San Juanico Bridge Junction", "13.75", "11.00"],
+        [6, "Bagacay Elementary School", "15.50", "12.50"],
+        [7, "Moderna Hardware Warehouse", "17.50", "14.00"],
+        [8, "Villa Cesar Townhomes", "19.25", "15.25"],
+        [9, "SOS Children's Village", "21.00", "16.75"],
+        [10, "Flying V Gas Station", "22.75", "18.25"],
+        [11, "Rotunda", "24.50", "19.75"],
+        [12, "Tacloban City Mosque", "26.50", "21.00"],
+        [13, "Tacloban Buddhist Temple", "28.25", "22.50"],
+        [14, "Cor Paterno St & Avenida Veteranos", "30.00", "24.00"],
+        [15, "Cor Juan Luna St & Justice Romualdez St", "31.75", "25.50"],
+        [15.6, "Savemore", "33.00", "26.25"],
+      ]),
+    },
+  ],
+};
+
+export const airconGuide6: FareGuide = {
+  plate: "GAV2679",
+  lptrp_no: 6,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "14.00", "11.25"],
+        [2, "Tacloban City Mosque", "14.00", "11.25"],
+        [3, "Rotunda", "14.00", "11.25"],
+        [4, "Flying V Gas Station", "14.00", "11.25"],
+        [5, "SOS Children's Village", "16.20", "13.00"],
+        [6, "Villa Cesar Townhomes", "18.50", "14.75"],
+        [7, "Moderna Hardware Warehouse", "20.50", "16.50"],
+        [8, "Bagacay Elementary School", "22.75", "18.25"],
+        [9, "San Juanico Bridge Junction", "25.00", "20.00"],
+        [10, "Brgy 97, Cabalawan Marker", "27.25", "21.75"],
+        [11, "Villa De Tacloban", "29.50", "23.50"],
+        [12, "St Francis Village Junction", "31.50", "25.25"],
+        [13, "North Hill Junction", "33.75", "27.00"],
+        [14, "New Kawayan Junction", "36.00", "28.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "New Kawayan Junction", "0.00", "0.00"],
+        [1, "North Hill Junction", "14.00", "11.25"],
+        [2, "St Francis Village Junction", "14.00", "11.25"],
+        [3, "Villa De Tacloban", "14.00", "11.25"],
+        [4, "Brgy 97, Cabalawan Marker", "14.00", "11.25"],
+        [5, "San Juanico Bridge Junction", "16.25", "13.00"],
+        [6, "Bagacay Elementary School", "18.50", "14.75"],
+        [7, "Moderna Hardware Warehouse", "20.50", "16.50"],
+        [8, "Villa Cesar Townhomes", "22.75", "18.25"],
+        [9, "SOS Children's Village", "25.00", "20.00"],
+        [10, "Flying V Gas Station", "27.25", "21.75"],
+        [11, "Rotunda", "29.50", "23.50"],
+        [12, "Tacloban City Mosque", "31.50", "25.25"],
+        [13, "Tacloban Buddhist Temple", "33.75", "27.00"],
+        [14, "Cor Paterno St & Avenida Veteranos", "36.00", "28.75"],
+        [15, "Cor Juan Luna St & Justice Romualdez St", "38.25", "30.50"],
+        [15.6, "Savemore", "39.50", "31.25"],
+      ]),
+    },
+  ],
+};
+
+export const nonAirconGuide6: FareGuide = {
+  plate: "NBB6990",
+  lptrp_no: 6,
+  vehicle_class: "non_aircon_modern_puj",
+  computation: NON_AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "14.00", "11.25"],
+        [2, "Tacloban City Mosque", "14.00", "11.25"],
+        [3, "Rotunda", "14.00", "11.25"],
+        [4, "Flying V Gas Station", "14.00", "11.25"],
+        [5, "SOS Children's Village", "15.80", "12.75"],
+        [6, "Villa Cesar Townhomes", "17.50", "14.00"],
+        [7, "Moderna Hardware Warehouse", "19.50", "15.50"],
+        [8, "Bagacay Elementary School", "21.25", "17.00"],
+        [9, "San Juanico Bridge Junction", "23.00", "18.50"],
+        [10, "Brgy 97, Cabalawan Marker", "24.75", "19.75"],
+        [11, "Villa De Tacloban", "26.50", "21.25"],
+        [12, "St Francis Village Junction", "28.50", "22.75"],
+        [13, "North Hill Junction", "30.25", "24.25"],
+        [14, "New Kawayan Junction", "32.00", "25.50"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "New Kawayan Junction", "0.00", "0.00"],
+        [1, "North Hill Junction", "14.00", "11.25"],
+        [2, "St Francis Village Junction", "14.00", "11.25"],
+        [3, "Villa De Tacloban", "14.00", "11.25"],
+        [4, "Brgy 97, Cabalawan Marker", "14.00", "11.25"],
+        [5, "San Juanico Bridge Junction", "15.75", "12.75"],
+        [6, "Bagacay Elementary School", "17.50", "14.00"],
+        [7, "Moderna Hardware Warehouse", "19.50", "15.50"],
+        [8, "Villa Cesar Townhomes", "21.25", "17.00"],
+        [9, "SOS Children's Village", "23.00", "18.50"],
+        [10, "Flying V Gas Station", "24.75", "19.75"],
+        [11, "Rotunda", "26.50", "21.25"],
+        [12, "Tacloban City Mosque", "28.50", "22.75"],
+        [13, "Tacloban Buddhist Temple", "30.25", "24.25"],
+        [14, "Cor Paterno St & Avenida Veteranos", "32.00", "25.50"],
+        [15, "Cor Juan Luna St & Justice Romualdez St", "33.75", "27.00"],
+        [15.6, "Savemore", "35.00", "28.00"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -760,4 +907,7 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...guide15, file: "traditional", page: 17 },
   { ...airconGuide15, file: "modern", page: 10 },
   { ...airconGuide16, file: "modern", page: 1 },
+  { ...guide6, file: "traditional", page: 19 },
+  { ...airconGuide6, file: "modern", page: 11 },
+  { ...nonAirconGuide6, file: "non-aircon-modern", page: 1 },
 ];

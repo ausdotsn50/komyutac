@@ -653,7 +653,9 @@ export function lineProblems(
  * (`standInPins`), as the wrong-way check places it. Only a stop with neither,
  * on a route with no pinned landmark, falls back to its chainage scaled to
  * the line's length. A pass that wraps past km 0 (Robinsons at km 12 to NIA)
- * runs on from the line's end to its start.
+ * runs on from the line's end to its start. On a line that starts before km 0
+ * (ADR 0035), a ride back to km 0 ends where the line first reaches it, not
+ * after the terminal beyond it.
  */
 export function lineStretch(
   line: RouteLine,
@@ -685,6 +687,17 @@ export function lineStretch(
       .map(([lng, lat]): LngLat => [lng, lat]),
     pointAt(endKm),
   ];
+
+  if (toKm <= fromKm && toKm > 0 && pass.to.chainage_km === 0) {
+    const [lng, lat] = pointAt(toKm);
+    const startKm = Math.max(fromKm, lineKm - toKm - 1);
+    const backKm = kmAlongLine(line, { lat, lng }, startKm, lineKm);
+    if (backKm !== undefined) {
+      const [backLng, backLat] = pointAt(backKm);
+      const offKm = distanceKm({ lat, lng }, { lat: backLat, lng: backLng });
+      if (offKm <= MAX_PASSED_PLACE_KM) return between(fromKm, backKm);
+    }
+  }
 
   return toKm > fromKm
     ? between(fromKm, toKm)

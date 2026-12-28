@@ -312,8 +312,11 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   "New Bus Terminal": [124.98785, 11.23905],
   // The airport road at the terminal (OpenStreetMap Airport Lounge).
   "DZR Airport": [125.0253, 11.22695],
-  // The hand pin.
-  "Tagpuro Villa Sofia": [124.954919, 11.344751],
+  // OpenStreetMap's label for Villa Sofia, by the road from Tagpuro.
+  "Tagpuro Villa Sofia": [124.96581, 11.3442],
+  // OpenStreetMap's New Kawayan Barangay Hall. The exact terminal is a question
+  // for acceptance testing.
+  "New Kawayan": [124.94645, 11.33203],
   // OpenStreetMap's "Kassel City Turning Point" (node/13309824179), the end
   // stop of OpenStreetMap's route 1 relations, on Mindanao Drive. The LPTRP
   // starts route 1 at "Kassel City Mindanao Drive" and ends it at "Mindanao

@@ -138,7 +138,12 @@ console.log(
 );
 const documents = lengthDifference(route)!;
 console.log(
-  `  The fare guide and the route plan are ${documents.km} km apart: ${verdict(documents.overKm, MAX_GUIDE_PLAN_DIFFERENCE_KM)} (ADR 0022).`,
+  `  The fare guide and the route plan are ${documents.km} km apart: ${
+    documents.overKm === undefined &&
+    documents.km > MAX_GUIDE_PLAN_DIFFERENCE_KM
+      ? `over the ${MAX_GUIDE_PLAN_DIFFERENCE_KM} km limit, and the route plan decides (ADR 0032)`
+      : `${verdict(documents.overKm, MAX_GUIDE_PLAN_DIFFERENCE_KM)} (ADR 0022)`
+  }.`,
 );
 
 console.log("\nStreets in order (route plan name, map name, km):");

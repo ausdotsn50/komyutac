@@ -218,6 +218,31 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       { fromKm: 27, toKm: 34, roadKm: 6.86 },
     ],
   },
+  // The route plan's 16.56 km is one way: decided on 2026-12-28, for
+  // acceptance testing (#99). Its 33.12 km and the guides' 29.6 km are 3.52 km
+  // apart. All three guides print the same landmarks and km. Their km 0 is New
+  // Kawayan Junction, and the LPTRP's terminal is New Kawayan (ADR 0035).
+  6: {
+    guides: [
+      { file: "traditional", page: 19 },
+      { file: "modern", page: 11 },
+      { file: "non-aircon-modern", page: 1 },
+    ],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // As on route 15.
+    leftOut: [12, 13],
+    shortStretches: [
+      { fromKm: 0, toKm: 5, roadKm: 3.44 },
+      { fromKm: 10, toKm: 14, roadKm: 5.63 },
+      { fromKm: 14, toKm: 15.6, roadKm: 2.89 },
+      { fromKm: 17.6, toKm: 19.6, roadKm: 2.04 },
+      // By New Kawayan, 2.9 km there and back from its junction.
+      { fromKm: 24.6, toKm: 29.6, roadKm: 6.44 },
+    ],
+  },
   // The route plan's 10.64 km is one way: decided on 2026-12-28, for
   // acceptance testing (#97).
   16: {

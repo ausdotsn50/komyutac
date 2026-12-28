@@ -139,7 +139,7 @@ const KNOWN_PRINT_ERRORS: {
   // fares at km 5.5 are the ones for 6 km.
   {
     vehicle_class: "non_aircon_modern_puj",
-    plates: ["NBQ8155"],
+    plates: ["NBQ8155", "NBB6990", "NBB6994"],
     km: 5,
     printed: "15.80",
     correct: "15.75",
@@ -157,6 +157,44 @@ const KNOWN_PRINT_ERRORS: {
     km: 5.5,
     printed: "14.00",
     correct: "13.50",
+  },
+  // Routes 6 and 11: these discounted fares start from ₱11.20, which is 20% off
+  // ₱14.00, and the guide prints its base as ₱11.25.
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBB6990", "NBB6994"],
+    km: 6,
+    printed: "14.00",
+    correct: "14.25",
+  },
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBB6990", "NBB6994"],
+    km: 10,
+    printed: "19.75",
+    correct: "20.00",
+  },
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBB6990", "NBB6994"],
+    km: 14,
+    printed: "25.50",
+    correct: "25.75",
+  },
+  // Tagpuro, route 11: the fares at km 15.5 are the ones for 16 km.
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBB6994"],
+    km: 15.5,
+    printed: "35.50",
+    correct: "34.75",
+  },
+  {
+    vehicle_class: "non_aircon_modern_puj",
+    plates: ["NBB6994"],
+    km: 15.5,
+    printed: "28.50",
+    correct: "27.75",
   },
 ];
 

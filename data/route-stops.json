@@ -392,6 +392,230 @@
     "matrix_plate": "HVD386"
   },
   {
+    "lptrp_no": 6,
+    "place_id": "north-kawayan-junction",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "north-hill-junction",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "st-francis-village-junction",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "villa-de-tacloban",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "brgy-97-cabalawan-marker",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "san-juanico-bridge-junction",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "bagacay-elementary-school",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "moderna-hardware-warehouse",
+    "chainage_km": 7,
+    "printed_direction": "inbound",
+    "printed_km": 7,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "villa-cesar-townhomes",
+    "chainage_km": 8,
+    "printed_direction": "inbound",
+    "printed_km": 8,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 9,
+    "printed_direction": "inbound",
+    "printed_km": 9,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 10,
+    "printed_direction": "inbound",
+    "printed_km": 10,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "rotunda",
+    "chainage_km": 11,
+    "printed_direction": "inbound",
+    "printed_km": 11,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "cor-paterno-st-and-avenida-veteranos",
+    "chainage_km": 14,
+    "printed_direction": "inbound",
+    "printed_km": 14,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "cor-juan-luna-st-and-justice-romualdez-st",
+    "chainage_km": 15,
+    "printed_direction": "inbound",
+    "printed_km": 15,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "savemore",
+    "chainage_km": 15.6,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "tacloban-buddhist-temple",
+    "chainage_km": 16.6,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "tacloban-city-mosque",
+    "chainage_km": 17.6,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "rotunda",
+    "chainage_km": 18.6,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 19.6,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 20.6,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "villa-cesar-townhomes",
+    "chainage_km": 21.6,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "moderna-hardware-warehouse",
+    "chainage_km": 22.6,
+    "printed_direction": "outbound",
+    "printed_km": 7,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "bagacay-elementary-school",
+    "chainage_km": 23.6,
+    "printed_direction": "outbound",
+    "printed_km": 8,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "san-juanico-bridge-junction",
+    "chainage_km": 24.6,
+    "printed_direction": "outbound",
+    "printed_km": 9,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "brgy-97-cabalawan-marker",
+    "chainage_km": 25.6,
+    "printed_direction": "outbound",
+    "printed_km": 10,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "villa-de-tacloban",
+    "chainage_km": 26.6,
+    "printed_direction": "outbound",
+    "printed_km": 11,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "st-francis-village-junction",
+    "chainage_km": 27.6,
+    "printed_direction": "outbound",
+    "printed_km": 12,
+    "matrix_plate": "084410"
+  },
+  {
+    "lptrp_no": 6,
+    "place_id": "north-hill-junction",
+    "chainage_km": 28.6,
+    "printed_direction": "outbound",
+    "printed_km": 13,
+    "matrix_plate": "084410"
+  },
+  {
     "lptrp_no": 7,
     "place_id": "nia",
     "chainage_km": 0,
