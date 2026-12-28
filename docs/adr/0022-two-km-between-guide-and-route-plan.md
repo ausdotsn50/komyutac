@@ -1,6 +1,6 @@
 # The fare guide and the route plan can differ by up to 2 km
 
-Status: accepted, 2026-12-21
+Status: accepted, 2026-12-21. ADR 0032 lets a person name a route where the route plan decides, and a larger difference is then a flag.
 
 ADR 0021 stops a route when the total of its fare guide and the length in the route plan differ by more than 1.5 km. The limit is now 2 km. Every other rule of ADR 0021 stays.
 
