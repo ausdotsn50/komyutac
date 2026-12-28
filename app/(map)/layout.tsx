@@ -4,10 +4,7 @@ import { InfoNote } from "@/components/InfoNote";
 import { MapLoader } from "@/components/MapLoader";
 import { routeRepository } from "@/lib/data";
 import { routeMapData } from "@/lib/route-map";
-
-// Local development and Vercel previews also show routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
+import { SHOWN_ROUTES } from "@/lib/shown-routes";
 
 /**
  * The map screens (the home, the routes list, the route pages): one map
@@ -15,9 +12,7 @@ const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
  * sheet and buttons over it. The pages work before and without the map.
  */
 export default function MapLayout({ children }: { children: ReactNode }) {
-  const routes = routeRepository.listRoutes({
-    includeIncomplete: showIncomplete,
-  });
+  const routes = routeRepository.listRoutes(SHOWN_ROUTES);
   return (
     <div className="relative mx-auto h-dvh w-full max-w-screen overflow-hidden bg-concrete wide:outline wide:outline-line">
       <MapLoader

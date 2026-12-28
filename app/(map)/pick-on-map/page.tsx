@@ -5,18 +5,13 @@ import { Icon } from "@/components/Icon";
 import { PickOnMap } from "@/components/PickOnMap";
 import { routeRepository } from "@/lib/data";
 import { searchLandmarks } from "@/lib/search";
+import { SHOWN_ROUTES } from "@/lib/shown-routes";
 
 export const metadata: Metadata = { title: "Pick on map – KomyuTac" };
 
-// Local development and Vercel previews also show routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
-
 /** Pick on map (UC01): a still pin over the map, and the landmark under it. */
 export default function PickOnMapPage() {
-  const routes = routeRepository.listRoutes({
-    includeIncomplete: showIncomplete,
-  });
+  const routes = routeRepository.listRoutes(SHOWN_ROUTES);
   return (
     <PickOnMap
       landmarks={searchLandmarks(routeRepository, routes)}

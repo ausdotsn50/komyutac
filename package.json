@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "dev:preview": "NEXT_PUBLIC_SHOW_INCOMPLETE=1 next dev",
+    "dev:uat": "NEXT_PUBLIC_SHOW_INCOMPLETE=uat next dev",
     "build": "next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",

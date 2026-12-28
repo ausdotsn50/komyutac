@@ -2,14 +2,12 @@ import Link from "next/link";
 
 import { Greeting } from "@/components/Greeting";
 import { Icon } from "@/components/Icon";
+import { InfoNote } from "@/components/InfoNote";
 import { MapControls } from "@/components/MapControls";
 import { MapSheet } from "@/components/MapSheet";
 import { RoutesShortcut } from "@/components/RoutesShortcut";
 import { routeRepository } from "@/lib/data";
-
-// Local development and Vercel previews also show routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
+import { IS_TEST_VERSION, SHOWN_ROUTES } from "@/lib/shown-routes";
 
 /**
  * The home: the map of Tacloban with no logo on it; the map's buttons on the
@@ -20,7 +18,7 @@ const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
 export default function HomePage() {
   // The Routes circle shows the first shown route's photo, if one has one.
   const photo = routeRepository
-    .listRoutes({ includeIncomplete: showIncomplete })
+    .listRoutes(SHOWN_ROUTES)
     .map((route) => routeRepository.routePhoto(route))
     .find((found) => found !== undefined);
   return (
@@ -35,6 +33,13 @@ export default function HomePage() {
       <div className="absolute bottom-full left-4 mb-4">
         <RoutesShortcut photo={photo?.src} />
       </div>
+      {IS_TEST_VERSION && (
+        <div className="mt-5">
+          <InfoNote>
+            Test version. Some stops and roads are not confirmed yet.
+          </InfoNote>
+        </div>
+      )}
       <div className="mt-5 mb-3">
         <Greeting />
       </div>

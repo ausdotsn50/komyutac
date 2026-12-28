@@ -14,6 +14,7 @@ import { routeRepository } from "@/lib/data";
 import { routeTitle } from "@/lib/route-words";
 import { isPlaceId } from "@/lib/search";
 import { findOption, optionKey } from "@/lib/trip-options";
+import { IS_TEST_VERSION } from "@/lib/shown-routes";
 
 import { optionsHref, tripOptions } from "../../../trip-data";
 
@@ -105,6 +106,14 @@ export default async function TripDetailsPage({
           />
         }
       >
+        {IS_TEST_VERSION && routeRepository.missingParts(route).length > 0 && (
+          <div className="mt-4">
+            <InfoNote>
+              This route is being tested. Its stops and roads are not confirmed
+              yet.
+            </InfoNote>
+          </div>
+        )}
         <div className="mt-4">
           <Tabs
             label="Trip details"

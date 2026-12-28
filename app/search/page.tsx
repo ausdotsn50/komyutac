@@ -6,21 +6,16 @@ import { Icon } from "@/components/Icon";
 import { TripSearch } from "@/components/TripSearch";
 import { routeRepository } from "@/lib/data";
 import { searchLandmarks } from "@/lib/search";
+import { SHOWN_ROUTES } from "@/lib/shown-routes";
 
 export const metadata: Metadata = { title: "Search – KomyuTac" };
-
-// Local development and Vercel previews also list routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
 
 /**
  * Trip search (UC01): pick where you board, then where you're going. Opened
  * from the search bar on the map; Back returns to the map.
  */
 export default function SearchPage() {
-  const routes = routeRepository.listRoutes({
-    includeIncomplete: showIncomplete,
-  });
+  const routes = routeRepository.listRoutes(SHOWN_ROUTES);
 
   return (
     <div className="mx-auto flex h-dvh w-full max-w-screen flex-col bg-surface wide:outline wide:outline-line">

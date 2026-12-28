@@ -13,8 +13,12 @@ import type {
 } from "./schema";
 
 export type ListRoutesOptions = {
-  /** Also list routes that aren't complete yet. For development and previews only. */
-  includeIncomplete: boolean;
+  /**
+   * Also list routes that aren't complete yet: all of them, or only those that
+   * wait for nothing but their final check (ADR 0025). For development and
+   * previews only.
+   */
+  includeIncomplete: boolean | "awaiting final check";
 };
 
 export interface RouteRepository {
@@ -64,13 +68,22 @@ function placesWithMapNames(dataset: Dataset): Place[] {
   });
 }
 
+// What a person settles in a route's one final check (ADR 0025).
+const FINAL_CHECK: readonly MissingPart[] = ["checked_line", "accepted_pins"];
+
 /** A repository over a dataset that parseDataset has already checked. */
 export function createRouteRepository(dataset: Dataset): RouteRepository {
   const places = placesWithMapNames(dataset);
   return {
     listRoutes: ({ includeIncomplete }) =>
       dataset.routes
-        .filter((route) => includeIncomplete || isComplete(route, dataset))
+        .filter((route) =>
+          includeIncomplete === "awaiting final check"
+            ? missingParts(route, dataset).every((part) =>
+                FINAL_CHECK.includes(part),
+              )
+            : includeIncomplete || isComplete(route, dataset),
+        )
         .sort((a, b) => a.lptrp_no - b.lptrp_no),
     missingParts: (route) => missingParts(route, dataset),
     farePeriods: () => dataset.fares,

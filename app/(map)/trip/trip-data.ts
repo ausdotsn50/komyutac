@@ -22,13 +22,9 @@ import {
   optionKey,
   vehicleFares,
 } from "@/lib/trip-options";
+import { SHOWN_ROUTES } from "@/lib/shown-routes";
 
-// Local development and Vercel previews also show routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
-
-export const shownRoutes = () =>
-  routeRepository.listRoutes({ includeIncomplete: showIncomplete });
+export const shownRoutes = () => routeRepository.listRoutes(SHOWN_ROUTES);
 
 /**
  * Every pair of landmarks on every route in data/, complete or not, so the

@@ -3,14 +3,9 @@
 // one opens /trip/<id>/..., which works out its ride.
 import { routeRepository } from "@/lib/data";
 import { searchPlaceRows } from "@/lib/search";
-
-// Local development and Vercel previews also show routes that aren't complete
-// yet, so screens can be built before every part of a route is in.
-const showIncomplete = process.env.NEXT_PUBLIC_SHOW_INCOMPLETE === "1";
+import { SHOWN_ROUTES } from "@/lib/shown-routes";
 
 export function GET() {
-  const routes = routeRepository.listRoutes({
-    includeIncomplete: showIncomplete,
-  });
+  const routes = routeRepository.listRoutes(SHOWN_ROUTES);
   return Response.json(searchPlaceRows(routeRepository, routes));
 }
