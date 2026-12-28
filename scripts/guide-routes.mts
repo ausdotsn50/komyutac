@@ -187,6 +187,23 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     // Julio Street" on the way back, as on route 12.
     sameRoads: [["Don Julio Street", "V&G Don Julio Street"]],
   },
+  // The route plan's 9.65 km is one way: decided on 2026-12-28, for acceptance
+  // testing (#98). Both documents name Peerless Village as the terminal.
+  17: {
+    guides: [{ file: "traditional", page: 27 }],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // Long stretches (ADR 0032). Downtown, from Plaza Rizal (km 10) to
+    // Savemore (km 11), the LPTRP goes round by Magsaysay Boulevard. The
+    // other two are by the Naga-Naga Rotonda, on the way in and out.
+    shortStretches: [
+      { fromKm: 5, toKm: 7, roadKm: 2.1 },
+      { fromKm: 10, toKm: 11, roadKm: 2.17 },
+      { fromKm: 13, toKm: 15, roadKm: 2.03 },
+    ],
+  },
   // Both guides print the same landmarks and km ("Robinsons Marasbaras -
   // Robinsons Abucay Terminal"). The traditional one is a blank copy. The
   // route plan's 5.03 km is one way: decided on 2026-12-28, for acceptance

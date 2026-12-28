@@ -541,6 +541,45 @@ export const guide5: FareGuide = {
   ],
 };
 
+export const guide17: FareGuide = {
+  plate: "084610",
+  lptrp_no: 17,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Buddhist Temple", "12.00", "9.50"],
+        [2, "Tacloban City Mosque", "12.00", "9.50"],
+        [3, "Rotunda", "12.00", "9.50"],
+        [4, "Flying V Gas Station", "12.00", "9.50"],
+        [5, "SOS Children's Village", "13.75", "11.00"],
+        [6, "Villa Cesar Townhomes", "15.50", "12.50"],
+        [7, "Moderna Hardware", "17.50", "14.00"],
+        [8, "Bagacay Elementary School", "19.25", "15.25"],
+        [9, "Peerless Village", "21.00", "16.75"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Peerless Village", "0.00", "0.00"],
+        [1, "Bagacay Elementary School", "12.00", "9.50"],
+        [2, "Moderna Hardware", "12.00", "9.50"],
+        [3, "Villa Cesar Townhomes", "12.00", "9.50"],
+        [4, "SOS Children's Village", "12.00", "9.50"],
+        [5, "Flying V Gas Station", "13.75", "11.00"],
+        [6, "Rotunda", "15.50", "12.50"],
+        [7, "Tacloban City Mosque", "17.50", "14.00"],
+        [8, "Tacloban Buddhist Temple", "19.25", "15.25"],
+        [9, "St Paul's Hospital", "21.00", "16.75"],
+        [10, "Plaza Rizal", "22.75", "18.25"],
+        [11, "Savemore", "24.50", "19.75"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -572,4 +611,5 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...guide19, file: "traditional", page: 2 },
   { ...nonAirconGuide19, file: "non-aircon-modern", page: 3 },
   { ...guide5, file: "traditional", page: 5 },
+  { ...guide17, file: "traditional", page: 27 },
 ];

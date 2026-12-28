@@ -667,6 +667,9 @@
     "lptrp_mode": "PUJ Class 1",
     "authorized_units": 23,
     "official_length_km": 9.65,
+    "plan_length_one_way": true,
+    "plan_decides": true,
+    "terminal_road": true,
     "street_sequence": [
       "Peerless Village",
       "Maharlika Highway",
@@ -683,10 +686,38 @@
       "Maharlika Highway",
       "Peerless Village"
     ],
-    "fare_guides": [],
+    "circuit_km": 20,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "084610",
+        "case_no": "VIII-2020-0109"
+      }
+    ],
     "flags": [
       "LPTRP transcription: Title says Bagacay but the sequence starts and ends at Peerless Village.",
-      "LPTRP transcription: Return leg skips Naga-naga Highway."
+      "LPTRP transcription: Return leg skips Naga-naga Highway.",
+      "The LTFRB fare guide (plate 084610) gives a 20 km circuit; the LPTRP gives 9.65 km, taken as one way (ADR 0030). The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate 084610) gives 2 km from km 5 to km 7; the LPTRP's streets give 2.1 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate 084610) gives 1 km from km 10 to km 11; the LPTRP's streets give 2.17 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate 084610) gives 2 km from km 13 to km 15; the LPTRP's streets give 2.03 km. The guide's km and fares are kept as printed (ADR 0032)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 5,
+        "to_km": 7,
+        "road_km": 2.1
+      },
+      {
+        "from_km": 10,
+        "to_km": 11,
+        "road_km": 2.17
+      },
+      {
+        "from_km": 13,
+        "to_km": 15,
+        "road_km": 2.03
+      }
     ]
   },
   {

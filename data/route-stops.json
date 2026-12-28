@@ -1008,6 +1008,166 @@
     "matrix_plate": "HVD939"
   },
   {
+    "lptrp_no": 17,
+    "place_id": "peerless-village",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "bagacay-elementary-school",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "moderna-hardware-warehouse",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "villa-cesar-townhomes",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "rotunda",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "tacloban-city-mosque",
+    "chainage_km": 7,
+    "printed_direction": "inbound",
+    "printed_km": 7,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "tacloban-buddhist-temple",
+    "chainage_km": 8,
+    "printed_direction": "inbound",
+    "printed_km": 8,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "st-pauls-hospital",
+    "chainage_km": 9,
+    "printed_direction": "inbound",
+    "printed_km": 9,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "plaza-rizal",
+    "chainage_km": 10,
+    "printed_direction": "inbound",
+    "printed_km": 10,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "savemore",
+    "chainage_km": 11,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "tacloban-buddhist-temple",
+    "chainage_km": 12,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "tacloban-city-mosque",
+    "chainage_km": 13,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "rotunda",
+    "chainage_km": 14,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 15,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 16,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "villa-cesar-townhomes",
+    "chainage_km": 17,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "moderna-hardware-warehouse",
+    "chainage_km": 18,
+    "printed_direction": "outbound",
+    "printed_km": 7,
+    "matrix_plate": "084610"
+  },
+  {
+    "lptrp_no": 17,
+    "place_id": "bagacay-elementary-school",
+    "chainage_km": 19,
+    "printed_direction": "outbound",
+    "printed_km": 8,
+    "matrix_plate": "084610"
+  },
+  {
     "lptrp_no": 19,
     "place_id": "robinsons-south",
     "chainage_km": 0,

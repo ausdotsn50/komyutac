@@ -109,6 +109,9 @@ export function kmAlongLine(
   return best && km(best.along);
 }
 
+/** How far past its km a stop is looked for while the line comes closer. */
+const MAX_LOOK_AHEAD_KM = 2.5;
+
 /** A pinned stop and where it sits along the line. */
 export type StopOnLine = {
   stop: RouteStop;
@@ -122,7 +125,7 @@ export type StopOnLine = {
  * for within 1 km either side of where its chainage puts it, counting on from
  * the previous pinned stop's place on the line, so a place passed twice
  * (Robinsons at km 2 and km 12) is matched on the right pass even when the
- * stops between have no pin. Stops without a pin are left out.
+ * stops between have no pin. The window grows while the line still comes closer. Stops without a pin are left out.
  */
 export function stopsAlongLine(
   line: RouteLine,
@@ -138,12 +141,19 @@ export function stopsAlongLine(
     if (!place || !coords) continue;
     const expectedKm =
       previous.lineKm + (stop.chainage_km - previous.chainageKm);
-    const lineKm = kmAlongLine(
-      line,
-      coords,
-      Math.max(previous.lineKm, expectedKm - 1),
-      expectedKm + 1,
-    );
+    const fromKm = Math.max(previous.lineKm, expectedKm - 1);
+    let endKm = expectedKm + 1;
+    let lineKm = kmAlongLine(line, coords, fromKm, endKm);
+    // Nearest at the very end of the window: the line still comes closer, as
+    // where a long stretch (ADR 0032) holds over 1 km more than the guide.
+    while (
+      lineKm !== undefined &&
+      lineKm > endKm - 0.001 &&
+      endKm < expectedKm + MAX_LOOK_AHEAD_KM
+    ) {
+      endKm += 0.25;
+      lineKm = kmAlongLine(line, coords, fromKm, endKm);
+    }
     found.push({ stop, place: { ...place, coords }, lineKm });
     if (lineKm !== undefined)
       previous = { chainageKm: stop.chainage_km, lineKm };
@@ -541,11 +551,19 @@ export function lineProblems(
       );
     }
   }
-  const onLine = collapse(
-    streets.flatMap((street) =>
-      street.lptrp_name === null ? [] : roadNameOf(route, street.lptrp_name),
-    ),
-  );
+  const namesOf = (pieces: typeof streets) =>
+    collapse(
+      pieces.flatMap((street) =>
+        street.lptrp_name === null ? [] : roadNameOf(route, street.lptrp_name),
+      ),
+    );
+  // A street that the line only touches at a point, such as the Naga-Naga
+  // Rotonda on route 17's way out, counts only where the LPTRP lists it.
+  const allOnLine = namesOf(streets);
+  const onLine =
+    listOf(allOnLine) === listOf(listed)
+      ? allOnLine
+      : namesOf(streets.filter((street) => street.to_km > street.from_km));
   if (listOf(onLine) !== listOf(listed)) {
     problems.push(
       `T8: the line runs ${listOf(onLine)}; the LPTRP lists ${listOf(listed)}`,

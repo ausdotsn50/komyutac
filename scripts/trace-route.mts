@@ -42,7 +42,19 @@ const LOOPS: Record<
 const SIMPLIFY_M = 5;
 
 type Position = [lng: number, lat: number];
-type Via = { after_km: number; lat: number; lng: number; note?: string };
+type Via = {
+  after_km: number;
+  lat: number;
+  lng: number;
+  note?: string;
+  /**
+   * The via-point stands in for the stop at `after_km`, whose pin is on a
+   * street beside the route plan's: Savemore on route 17 is on Justice
+   * Romualdez Street, and the plan passes it on Trece Martirez Street. The pin
+   * itself stays where it is.
+   */
+  instead_of_stop?: true;
+};
 type Waypoint = { label: string; km?: number; position: Position };
 type OsrmRoute = {
   code: string;
@@ -102,7 +114,10 @@ const vias: Via[] = existsSync(viaFile) ? readJson<Via[]>(viaFile) : [];
 const waypoints: Waypoint[] = [];
 for (const [index, stop] of stops.entries()) {
   const place = pins.get(stop.place_id);
-  if (place?.coords) {
+  const replaced = vias.some(
+    (via) => via.instead_of_stop && via.after_km === stop.chainage_km,
+  );
+  if (place?.coords && !replaced) {
     waypoints.push({
       label: place.name,
       km: stop.chainage_km,

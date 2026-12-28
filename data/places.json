@@ -523,7 +523,9 @@
   {
     "id": "st-pauls-hospital",
     "name": "St. Paul's Hospital",
-    "names_seen": [],
+    "names_seen": [
+      "St Paul's Hospital"
+    ],
     "coords": {
       "lat": 11.24158,
       "lng": 125.000741,
@@ -849,6 +851,96 @@
     "coords": {
       "lat": 11.196901,
       "lng": 124.998763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "peerless-village",
+    "name": "Peerless Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.290483,
+      "lng": 124.961967,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "bagacay-elementary-school",
+    "name": "Bagacay Elementary School",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.283159,
+      "lng": 124.959114,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "moderna-hardware-warehouse",
+    "name": "Moderna Hardware",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.27361,
+      "lng": 124.961842,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "villa-cesar-townhomes",
+    "name": "Villa Cesar Townhomes",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.265651,
+      "lng": 124.96581,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "sos-childrens-village",
+    "name": "SOS Children's Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.258704,
+      "lng": 124.967828,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "flying-v-gas-station",
+    "name": "Flying V Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.25256,
+      "lng": 124.974763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "rotunda",
+    "name": "Rotunda",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.245637,
+      "lng": 124.983722,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-city-mosque",
+    "name": "Tacloban City Mosque",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.250473,
+      "lng": 124.988116,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "tacloban-buddhist-temple",
+    "name": "Tacloban Buddhist Temple",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.248431,
+      "lng": 124.99396,
       "source": "draft"
     }
   },

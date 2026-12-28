@@ -35,6 +35,9 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   // Route 19's guides. The route plan lists the New Bus Terminal there, and
   // calls it "New Bus Terminal (Robinsons North)" on route 20.
   "Robinsons Abucay Terminal": "new-bus-terminal",
+  // Route 17's guide; routes 6, 11 and 15 print "Moderna Hardware Warehouse",
+  // also 7 km from Savemore.
+  "Moderna Hardware": "moderna-hardware-warehouse",
   // Route 5's guide: the two spellings of its terminal, and route 10's
   // McDonald's.
   "Imelda Village Terminal": "imelda-village",

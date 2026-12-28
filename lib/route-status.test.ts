@@ -49,7 +49,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   14: NOTHING_YET,
   15: NOTHING_YET,
   16: NOTHING_YET,
-  17: NOTHING_YET,
+  17: ["checked_line", "accepted_pins"],
   18: NOTHING_YET,
   // Route 19 comes from its fare guide (ADR 0017), and its length in the
   // route plan is one way (ADR 0030). Its line passes T8 to T11 with two

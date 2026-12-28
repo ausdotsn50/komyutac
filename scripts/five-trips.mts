@@ -281,6 +281,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5),
     },
   ],
+  17: [
+    {
+      kind: "under 4 km",
+      from: "peerless-village",
+      to: "villa-cesar-townhomes",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "sos-childrens-village",
+      to: "st-pauls-hospital",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "peerless-village",
+      to: "savemore",
+      km: km(11),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "peerless-village",
+      km: km(9),
+    },
+    {
+      kind: "through downtown",
+      from: "plaza-rizal",
+      to: "tacloban-buddhist-temple",
+      km: km(2),
+    },
+  ],
   // Route 19 never goes downtown: its far end is the New Bus Terminal, by
   // Robinsons North.
   19: [

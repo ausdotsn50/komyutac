@@ -295,6 +295,9 @@ export function passedPlaces(
 export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   // Where the city boundary with Palo crosses the highway in OpenStreetMap.
   "Marasbaras-Palo Border": [125.003327, 11.19008],
+  // OpenStreetMap's Peerless Village (way/261051848), a housing site by
+  // Maharlika Highway in Bagacay.
+  "Peerless Village": [124.961908, 11.290527],
   // OpenStreetMap's bus stop "Imelda Village", on Caibaan Road.
   "Imelda Village": [124.99533, 11.19592],
   // The point of the highway nearest to OpenStreetMap's Robinsons Place

@@ -292,6 +292,40 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  17: {
+    file: "traditional",
+    page: 27,
+    inbound: 1,
+    terminal: PLACES["Peerless Village"]!,
+    // OpenStreetMap places that are probably the guide's landmark, but whose
+    // names don't match by the script's rule. Drafts like the rest.
+    hints: {
+      Rotunda: {
+        position: [124.983641, 11.245724],
+        note: "The Naga-Naga Rotonda on public/map/tacloban.pmtiles",
+      },
+      "Flying V Gas Station": {
+        position: [124.974882, 11.252706],
+        note: "OpenStreetMap Flying V (way/821389584) on Maharlika Highway",
+      },
+      "SOS Children's Village": {
+        position: [124.967813, 11.258697],
+        note: "OpenStreetMap SOS Children's Villages Tacloban, by Maharlika Highway",
+      },
+      "Tacloban City Mosque": {
+        position: [124.988085, 11.250488],
+        note: "The maintainer's hand pin for route 11, on Anibong Road",
+      },
+      "Villa Cesar Townhomes": {
+        position: [124.96577, 11.26566],
+        note: "The maintainer's hand pin for route 11, on Maharlika Highway",
+      },
+      "Moderna Hardware": {
+        position: [124.961845, 11.273611],
+        note: "The maintainer's hand pin for route 11, on Maharlika Highway",
+      },
+    },
+  },
   19: {
     file: "traditional",
     page: 2,
