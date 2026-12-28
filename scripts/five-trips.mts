@@ -313,6 +313,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(3),
     },
   ],
+  16: [
+    {
+      kind: "under 4 km",
+      from: "palanog",
+      to: "holy-cross-memorial-gardens",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "holy-cross-memorial-gardens",
+      to: "bos-coffee-avenida-veteranos-ave",
+      km: km(6),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "palanog",
+      to: "savemore",
+      km: km(11),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "palanog",
+      km: km(9),
+    },
+    {
+      kind: "through downtown",
+      from: "bos-coffee-avenida-veteranos-ave",
+      to: "tacloban-buddhist-temple",
+      km: km(3),
+    },
+  ],
   17: [
     {
       kind: "under 4 km",

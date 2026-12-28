@@ -701,6 +701,9 @@
     "lptrp_mode": "PUJ Class 2",
     "authorized_units": 24,
     "official_length_km": 10.64,
+    "plan_length_one_way": true,
+    "plan_decides": true,
+    "terminal_road": true,
     "street_sequence": [
       "Palanog",
       "Sta. Fe-Tacloban Road",
@@ -721,9 +724,62 @@
       "Sta. Fe-Tacloban Road",
       "Palanog"
     ],
-    "fare_guides": [],
+    "circuit_km": 20,
+    "fare_guides": [
+      {
+        "vehicle_class": "aircon_modern_puj",
+        "plate": "NER3668",
+        "case_no": "VIII-2020-0212"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: Source typo 'Trace Martirez' normalised to 'Trece Martirez Street'."
+      "LPTRP transcription: Source typo 'Trace Martirez' normalised to 'Trece Martirez Street'.",
+      "The LTFRB fare guide (plate NER3668) gives a 20 km circuit; the LPTRP gives 10.64 km, taken as one way (ADR 0030). The route plan decides the road (ADR 0032).",
+      "The LTFRB fare guide (plate NER3668) gives 3 km from km 0 to km 3; the LPTRP's streets give 2.43 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate NER3668) gives 4 km from km 5 to km 9; the LPTRP's streets give 5.09 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate NER3668) gives 1 km from km 10 to km 11; the LPTRP's streets give 2.28 km. The guide's km and fares are kept as printed (ADR 0032).",
+      "The LTFRB fare guide (plate NER3668) gives 3 km from km 12 to km 15; the LPTRP's streets give 2.94 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate NER3668) gives 3 km from km 17 to km 20; the LPTRP's streets give 2.47 km. The guide's km and fares are kept as printed (ADR 0026)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 0,
+        "to_km": 3,
+        "road_km": 2.43
+      },
+      {
+        "from_km": 5,
+        "to_km": 9,
+        "road_km": 5.09
+      },
+      {
+        "from_km": 10,
+        "to_km": 11,
+        "road_km": 2.28
+      },
+      {
+        "from_km": 12,
+        "to_km": 15,
+        "road_km": 2.94
+      },
+      {
+        "from_km": 17,
+        "to_km": 20,
+        "road_km": 2.47
+      }
+    ],
+    "passed_places": [
+      {
+        "name": "New Bus Terminal",
+        "lat": 11.23905,
+        "lng": 124.98785
+      }
+    ],
+    "left_out_stops": [
+      {
+        "landmark": "Tacloban Budhist Temple",
+        "km": 8
+      }
     ]
   },
   {

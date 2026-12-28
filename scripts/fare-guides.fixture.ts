@@ -686,6 +686,45 @@ export const airconGuide15: FareGuide = {
   ],
 };
 
+export const airconGuide16: FareGuide = {
+  plate: "NER3668",
+  lptrp_no: 16,
+  vehicle_class: "aircon_modern_puj",
+  computation: AIRCON_MODERN,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "Tacloban Budhist Temple", "14.00", "11.25"],
+        [2, "Star Oil", "14.00", "11.25"],
+        [3, "EP Fuels", "14.00", "11.25"],
+        [4, "Quick Trip Gas Station", "14.00", "11.25"],
+        [5, "MLhuillier Ice Plant and Storage House", "16.20", "13.00"],
+        [6, "Holy Cross Memorial Gardens", "18.50", "14.75"],
+        [7, "Barangay 12 Palanog Chapel", "20.50", "16.50"],
+        [8, "Charap Food Corner", "22.75", "18.25"],
+        [9, "Palanog", "25.00", "20.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Palanog", "0.00", "0.00"],
+        [1, "Charap Food Corner", "14.00", "11.25"],
+        [2, "Barangay 12 Palanog Chapel", "14.00", "11.25"],
+        [3, "Holy Cross Memorial Gardens", "14.00", "11.25"],
+        [4, "MLhuillier Ice Plant and Storage House", "14.00", "11.25"],
+        [5, "Quick Trip Gas Station", "16.25", "13.00"],
+        [6, "EP Fuels", "18.50", "14.75"],
+        [7, "Star Oil", "20.50", "16.50"],
+        [8, "Tacloban Budhist Temple", "22.75", "18.25"],
+        [9, "Bo's Coffee (Avenida - Veteranos Ave.)", "25.00", "20.00"],
+        [10, "Ritz Tower de Leyte", "27.25", "21.75"],
+        [11, "Savemore", "29.50", "23.50"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -720,4 +759,5 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...guide17, file: "traditional", page: 27 },
   { ...guide15, file: "traditional", page: 17 },
   { ...airconGuide15, file: "modern", page: 10 },
+  { ...airconGuide16, file: "modern", page: 1 },
 ];

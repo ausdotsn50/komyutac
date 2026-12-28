@@ -38,6 +38,8 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   // Route 17's guide; routes 6, 11 and 15 print "Moderna Hardware Warehouse",
   // also 7 km from Savemore.
   "Moderna Hardware": "moderna-hardware-warehouse",
+  // Route 16's guide prints one d.
+  "Tacloban Budhist Temple": "tacloban-buddhist-temple",
   // Route 5's guide: the two spellings of its terminal, and route 10's
   // McDonald's.
   "Imelda Village Terminal": "imelda-village",

@@ -1009,7 +1009,9 @@
   {
     "id": "tacloban-buddhist-temple",
     "name": "Tacloban Buddhist Temple",
-    "names_seen": [],
+    "names_seen": [
+      "Tacloban Budhist Temple"
+    ],
     "coords": {
       "lat": 11.248431,
       "lng": 124.99396,
@@ -1023,6 +1025,106 @@
     "coords": {
       "lat": 11.241023,
       "lng": 125.005854,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "palanog",
+    "name": "Palanog",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.254732,
+      "lng": 124.949753,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "charap-food-corner",
+    "name": "Charap Food Corner",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.254972,
+      "lng": 124.955118,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "barangay-12-palanog-chapel",
+    "name": "Barangay 12 Palanog Chapel",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.250684,
+      "lng": 124.956884,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "holy-cross-memorial-gardens",
+    "name": "Holy Cross Memorial Gardens",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.253353,
+      "lng": 124.961386,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mlhuillier-ice-plant-and-storage-house",
+    "name": "MLhuillier Ice Plant and Storage House",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.256752,
+      "lng": 124.968656,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "quick-trip-gas-station",
+    "name": "Quick Trip Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.251459,
+      "lng": 124.976034,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "ep-fuels",
+    "name": "EP Fuels",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.250041,
+      "lng": 124.977689,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "star-oil",
+    "name": "Star Oil",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.248624,
+      "lng": 124.979344,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "bos-coffee-avenida-veteranos-ave",
+    "name": "Bo's Coffee (Avenida - Veteranos Ave.)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.242022,
+      "lng": 125.000179,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "ritz-tower-de-leyte",
+    "name": "Ritz Tower de Leyte",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.241512,
+      "lng": 125.006313,
       "source": "draft"
     }
   },

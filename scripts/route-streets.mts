@@ -297,6 +297,9 @@ export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   "Marasbaras-Palo Border": [125.003327, 11.19008],
   // OpenStreetMap's Santa Elena Barangay Hall.
   "Sta. Elena": [124.93657, 11.34117],
+  // OpenStreetMap's label for Palanog village. The exact terminal is a question
+  // for acceptance testing.
+  Palanog: [124.94931, 11.25429],
   // OpenStreetMap's Peerless Village (way/261051848), a housing site by
   // Maharlika Highway in Bagacay.
   "Peerless Village": [124.961908, 11.290527],

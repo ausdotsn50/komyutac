@@ -218,6 +218,29 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
       { fromKm: 27, toKm: 34, roadKm: 6.86 },
     ],
   },
+  // The route plan's 10.64 km is one way: decided on 2026-12-28, for
+  // acceptance testing (#97).
+  16: {
+    guides: [{ file: "modern", page: 1 }],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // On the way in, the LPTRP takes Sergio Osmeña Avenue and Cong. Mate
+    // Avenue, not Anibong Road, where the temple is.
+    leftOut: [8],
+    // Palanog to Holy Cross is shorter on the streets, both ways. The only
+    // Star Oil on the map is close to Quick Trip, not 2 km from it. By Sergio
+    // Osmeña Avenue, and downtown by Magsaysay Boulevard, the streets are
+    // longer (ADR 0032).
+    shortStretches: [
+      { fromKm: 0, toKm: 3, roadKm: 2.43 },
+      { fromKm: 5, toKm: 9, roadKm: 5.09 },
+      { fromKm: 10, toKm: 11, roadKm: 2.28 },
+      { fromKm: 12, toKm: 15, roadKm: 2.94 },
+      { fromKm: 17, toKm: 20, roadKm: 2.47 },
+    ],
+  },
   // The route plan's 9.65 km is one way: decided on 2026-12-28, for acceptance
   // testing (#98). Both documents name Peerless Village as the terminal.
   17: {

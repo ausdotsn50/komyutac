@@ -48,7 +48,7 @@ const EXPECTED: Record<number, MissingPart[]> = {
   13: ["checked_line", "accepted_pins"],
   14: NOTHING_YET,
   15: ["checked_line", "accepted_pins"],
-  16: NOTHING_YET,
+  16: ["checked_line", "accepted_pins"],
   17: ["checked_line", "accepted_pins"],
   18: NOTHING_YET,
   // Route 19 comes from its fare guide (ADR 0017), and its length in the
