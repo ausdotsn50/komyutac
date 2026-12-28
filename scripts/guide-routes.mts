@@ -99,6 +99,29 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     // before both. So it is a place of route 3 alone, drafted by its km.
     placeIds: { "Sto Niño St Junction": "sto-nino-st-junction-3" },
   },
+  // The route plan's 6.96 km is one way: decided on 2026-12-28, for acceptance
+  // testing (#94).
+  5: {
+    guides: [{ file: "traditional", page: 5 }],
+    inbound: 1,
+    planLengthOneWay: true,
+    // Youngfield (km 5) to Savemore (km 8) on the way in: 3 km in the guide,
+    // against about 2.06 km on the LPTRP's streets. The guide goes by the
+    // Mangonbangon River at Salazar Street, which the LPTRP does not list.
+    // The end of the way out, from Calanipawan Road (km 13) to the terminal,
+    // is 2 km in the guide and about 1.54 km on Caibaan Road.
+    shortStretches: [
+      { fromKm: 5, toKm: 8, roadKm: 2.06 },
+      { fromKm: 13, toKm: 15, roadKm: 1.54 },
+    ],
+    // Route 5 meets Calanipawan Road on Caibaan Road, not on route 3's
+    // avenue. It never passes EVSU on Athletic Road, where route 3 does, so
+    // that landmark is a place of route 5 alone, drafted by its km.
+    placeIds: {
+      "Calanipawan Road Junction": "calanipawan-road-junction-5",
+      EVSU: "evsu-5",
+    },
+  },
   7: {
     guides: [
       { file: "traditional", page: 1 },

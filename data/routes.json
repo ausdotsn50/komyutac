@@ -184,6 +184,7 @@
     "lptrp_mode": "PUJ Class 1",
     "authorized_units": 11,
     "official_length_km": 6.96,
+    "plan_length_one_way": true,
     "street_sequence": [
       "Imelda Village",
       "Caibaan Road",
@@ -203,9 +204,31 @@
       "Caibaan Road",
       "Imelda Village"
     ],
-    "fare_guides": [],
+    "circuit_km": 15,
+    "fare_guides": [
+      {
+        "vehicle_class": "traditional_puj",
+        "plate": "HVD386",
+        "case_no": "VIII-2020-0173"
+      }
+    ],
     "flags": [
-      "LPTRP transcription: 'ImeldaVillage' normalised to 'Imelda Village'."
+      "LPTRP transcription: 'ImeldaVillage' normalised to 'Imelda Village'.",
+      "The LTFRB fare guide (plate HVD386) gives a 15 km circuit; the LPTRP gives 6.96 km, taken as one way (ADR 0030).",
+      "The LTFRB fare guide (plate HVD386) gives 3 km from km 5 to km 8; the LPTRP's streets give 2.06 km. The guide's km and fares are kept as printed (ADR 0026).",
+      "The LTFRB fare guide (plate HVD386) gives 2 km from km 13 to km 15; the LPTRP's streets give 1.54 km. The guide's km and fares are kept as printed (ADR 0026)."
+    ],
+    "short_stretches": [
+      {
+        "from_km": 5,
+        "to_km": 8,
+        "road_km": 2.06
+      },
+      {
+        "from_km": 13,
+        "to_km": 15,
+        "road_km": 1.54
+      }
     ]
   },
   {

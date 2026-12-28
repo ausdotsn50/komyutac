@@ -57,6 +57,20 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     // Street to Paterno Street, which the map calls Athletic Road.
     "Msgr. Gonzaga Avenue": ["Athletic Road"],
   },
+  5: {
+    "Caibaan Road": [],
+    // From Crossing Caibaan to Maharlika Highway by the Picas Triangle, the
+    // map names this road Governor Benjamin Romualdez Avenue. The map's Picas
+    // Road only meets it on the way. To check by eye.
+    "Picas-San Jose-DZR Airport Road": ["Governor Benjamin Romualdez Avenue"],
+    "Maharlika Highway": [],
+    "Ninoy Aquino Avenue": [],
+    "Paterno Street": [],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Justice Romualdez Street": [],
+    "Rizal Avenue": [],
+  },
   7: {
     // OpenStreetMap names the whole road from Marasbaras to Real Street
     // "Tacloban-Baybay South Road"; the LPTRP calls this stretch Tabuan
@@ -207,6 +221,8 @@ export function passedPlaces(
 export const PLACES: Readonly<Record<string, [lng: number, lat: number]>> = {
   // Where the city boundary with Palo crosses the highway in OpenStreetMap.
   "Marasbaras-Palo Border": [125.003327, 11.19008],
+  // OpenStreetMap's bus stop "Imelda Village", on Caibaan Road.
+  "Imelda Village": [124.99533, 11.19592],
   // The point of the highway nearest to OpenStreetMap's Robinsons Place
   // Tacloban (relation/16820706), as its accepted pin (ADR 0024).
   "Robinsons South": [125.008764, 11.207698],

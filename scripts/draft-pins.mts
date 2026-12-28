@@ -173,6 +173,38 @@ export const ROUTE_GUIDES: Record<
       },
     },
   },
+  5: {
+    file: "traditional",
+    page: 5,
+    inbound: 1,
+    terminal: PLACES["Imelda Village"]!,
+    // OpenStreetMap places and street corners that are probably the guide's
+    // landmark, but whose names don't match by the script's rule. Drafts like
+    // the rest.
+    hints: {
+      "Petron Gas Station": {
+        position: [124.993595, 11.219487],
+        note: "OpenStreetMap Petron (node/5124117835) on Maharlika Highway",
+      },
+      Youngfield: {
+        position: [125.00087, 11.23593],
+        note: "OpenStreetMap bus stop Ninoy Aquino Avenue/LNU Youngfield Campus",
+      },
+      // Route 3's drafts: the same places on the same roads.
+      "Mother of Mercy Hospital": {
+        position: [124.999561, 11.231147],
+        note: "OpenStreetMap bus stop Ninoy Aquino Avenue/Mother of Mercy Hospital, as route 3's draft",
+      },
+      "Nitrofuel Gasoline Station": {
+        position: [124.994794, 11.225128],
+        note: "OpenStreetMap Nitrofuel Apitong Station (node/12278369463) on Ninoy Aquino Avenue, as route 3's draft",
+      },
+      "Calanipawan Road Junction": {
+        position: [124.993392, 11.208892],
+        note: "Where Calanipawan Road meets Caibaan Road on public/map/tacloban.pmtiles",
+      },
+    },
+  },
   8: {
     file: "traditional",
     page: 3,

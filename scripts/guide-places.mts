@@ -35,6 +35,10 @@ export const GUIDE_PLACE_IDS: Record<string, string> = {
   // Route 19's guides. The route plan lists the New Bus Terminal there, and
   // calls it "New Bus Terminal (Robinsons North)" on route 20.
   "Robinsons Abucay Terminal": "new-bus-terminal",
+  // Route 5's guide: the two spellings of its terminal, and route 10's
+  // McDonald's.
+  "Imelda Village Terminal": "imelda-village",
+  "MacDonald's Real": "mcdo-real",
 };
 
 /** A landmark's name as an ID: "Tea Cup Café" is "tea-cup-cafe". */

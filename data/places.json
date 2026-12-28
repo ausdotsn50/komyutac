@@ -393,6 +393,116 @@
     }
   },
   {
+    "id": "imelda-village",
+    "name": "Imelda Village Terminal",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.195946,
+      "lng": 124.995365,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "caibaan-road-thessa-variety-store",
+    "name": "Caibaan Road (Thessa Variety Store)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.203878,
+      "lng": 124.992591,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "caibaan-road-tiya-yanings-store",
+    "name": "Caibaan Road (Tiya Yaning's Store)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.212399,
+      "lng": 124.994499,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "petron-gas-station",
+    "name": "Petron Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.21941,
+      "lng": 124.993401,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "phil-fiber-industry-development-authority",
+    "name": "Phil. Fiber Industry Development Authority",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.227217,
+      "lng": 124.996981,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "youngfield",
+    "name": "Youngfield",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.235947,
+      "lng": 125.000817,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mangonbangon-river-salazar-st",
+    "name": "Mangonbangon River (Salazar St)",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.239119,
+      "lng": 125.003876,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "mcdo-real",
+    "name": "MacDonald's Real",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.243017,
+      "lng": 125.005833,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "evsu-5",
+    "name": "EVSU",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.24012,
+      "lng": 125.002601,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "calanipawan-road-junction-5",
+    "name": "Calanipawan Road Junction",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.208892,
+      "lng": 124.993392,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "lee-warehouse",
+    "name": "Lee Warehouse",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.202043,
+      "lng": 124.992505,
+      "source": "draft"
+    }
+  },
+  {
     "id": "new-bus-terminal",
     "name": "New Bus Terminal",
     "names_seen": [

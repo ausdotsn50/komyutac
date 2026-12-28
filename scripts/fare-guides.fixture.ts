@@ -507,6 +507,40 @@ export const nonAirconGuide19: FareGuide = {
   ],
 };
 
+export const guide5: FareGuide = {
+  plate: "HVD386",
+  lptrp_no: 5,
+  vehicle_class: "traditional_puj",
+  computation: TRADITIONAL,
+  directions: [
+    {
+      rows: rows([
+        [0, "Savemore", "0.00", "0.00"],
+        [1, "EVSU", "12.00", "9.50"],
+        [2, "Mother of Mercy Hospital", "12.00", "9.50"],
+        [3, "Nitrofuel Gasoline Station", "12.00", "9.50"],
+        [4, "Angelicum Learning Center", "12.00", "9.50"],
+        [5, "Calanipawan Road Junction", "13.75", "11.00"],
+        [6, "Lee Warehouse", "15.50", "12.50"],
+        [7, "Imelda Village", "17.50", "14.00"],
+      ]),
+    },
+    {
+      rows: rows([
+        [0, "Imelda Village Terminal", "0.00", "0.00"],
+        [1, "Caibaan Road (Thessa Variety Store)", "12.00", "9.50"],
+        [2, "Caibaan Road (Tiya Yaning's Store)", "12.00", "9.50"],
+        [3, "Petron Gas Station", "12.00", "9.50"],
+        [4, "Phil. Fiber Industry Development Authority", "12.00", "9.50"],
+        [5, "Youngfield", "13.75", "11.00"],
+        [6, "Mangonbangon River (Salazar St)", "15.50", "12.50"],
+        [7, "MacDonald's Real", "17.50", "14.00"],
+        [8, "Savemore", "19.25", "15.25"],
+      ]),
+    },
+  ],
+};
+
 /** A guide as guides.json holds it: its file and page, as GUIDE_ROUTES names them. */
 export type PlacedGuide = FareGuide & { file: string; page: number };
 
@@ -537,4 +571,5 @@ export const GUIDES: readonly PlacedGuide[] = [
   { ...airconGuide13, file: "modern", page: 7 },
   { ...guide19, file: "traditional", page: 2 },
   { ...nonAirconGuide19, file: "non-aircon-modern", page: 3 },
+  { ...guide5, file: "traditional", page: 5 },
 ];

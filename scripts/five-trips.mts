@@ -96,6 +96,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(6.7),
     },
   ],
+  5: [
+    {
+      kind: "under 4 km",
+      from: "nitrofuel-gasoline-station",
+      to: "lee-warehouse",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "petron-gas-station",
+      to: "savemore",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "imelda-village",
+      to: "savemore",
+      km: km(8),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "imelda-village",
+      km: km(7),
+    },
+    {
+      kind: "through downtown",
+      from: "mcdo-real",
+      to: "mother-of-mercy-hospital",
+      km: km(3),
+    },
+  ],
   7: [
     {
       kind: "under 4 km",

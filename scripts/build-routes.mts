@@ -213,7 +213,12 @@ for (const [no, config] of Object.entries(GUIDE_ROUTES)) {
   if (!passesEnd) {
     problems.push(`route ${lptrpNo}: outbound doesn't pass where inbound ends`);
   }
-  if (outRows.at(-1)?.landmark !== inRows[0]?.landmark) {
+  // By place, not spelling: route 5 prints "Imelda Village Terminal" at one
+  // end and "Imelda Village" at the other.
+  if (
+    placeIdOn(lptrpNo, outRows.at(-1)?.landmark ?? "") !==
+    placeIdOn(lptrpNo, inRows[0]?.landmark ?? "")
+  ) {
     problems.push(
       `route ${lptrpNo}: outbound doesn't end where inbound starts`,
     );
