@@ -45,6 +45,9 @@ import type { RoutePlaceIds } from "./guide-places.mts";
 // `planDecides` (ADR 0032) lets a route continue when its two lengths differ by
 // more than 2 km, because its road fits the route plan. A person names it.
 //
+// `terminalRoad` (ADR 0033) allows a road with no name on the map between the
+// terminal and the first and last street of the LPTRP. The route gets a flag.
+//
 // A guide with `noPlate` is a blank copy that prints no plate and no case
 // number (ADR 0031). Without it, such a guide stops the route builder.
 type ShortStretch = { fromKm: number; toKm: number; roadKm: number };
@@ -55,6 +58,7 @@ export type GuideRoute = {
   inbound: 0 | 1;
   planLengthOneWay?: true;
   planDecides?: true;
+  terminalRoad?: true;
   shortStretches?: ShortStretch[];
   sameRoads?: string[][];
   crossedStreets?: CrossedStreet[];

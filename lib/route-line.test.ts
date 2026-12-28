@@ -648,6 +648,23 @@ describe("lengthOffOfficial", () => {
     ).toEqual({ source: "route plan", officialKm: 10.06, offKm: 0.05 });
   });
 
+  it("counts the named stretches where the route plan decides (route 17, ADR 0033)", () => {
+    const route17 = {
+      official_length_km: km(9.65),
+      plan_length_one_way: true as const,
+      circuit_km: km(20),
+      short_stretches: [{ from_km: km(10), to_km: km(11), road_km: km(2) }],
+    };
+    expect(lengthOffOfficial(20.69, route17).overKm).toBe(0.19);
+    expect(
+      lengthOffOfficial(20.69, { ...route17, plan_decides: true }),
+    ).toEqual({
+      source: "fare guide with its named stretches",
+      officialKm: 21,
+      offKm: 0.31,
+    });
+  });
+
   const route10 = { official_length_km: km(17.45), circuit_km: km(17.6) };
 
   it("compares a length with the closer of the two official lengths", () => {

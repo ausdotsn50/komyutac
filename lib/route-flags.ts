@@ -52,6 +52,17 @@ export function routeFlags(
             `km ${stretch.from_km} to km ${stretch.to_km} is a ${stretchKind(stretch).words}: ${toMetre(stretch.to_km - stretch.from_km)} km in the fare guide and ${stretch.road_km} km on the LPTRP's streets (${stretchKind(stretch).adr})`,
         )),
   );
+  if (route.terminal_road) {
+    const own = line?.properties.streets ?? [];
+    const lengths = [own[0], own.at(-1)].flatMap((street) =>
+      street && street.osm_name === ""
+        ? [`${toMetre(street.to_km - street.from_km)} km`]
+        : [],
+    );
+    flags.push(
+      `an unnamed road joins the terminal to the streets of the route plan${lengths.length > 0 ? `, ${lengths.join(" and ")}` : ""} (ADR 0033)`,
+    );
+  }
   for (const names of route.same_roads) {
     flags.push(
       `${quoted(names)} are one road on the map, a same road (ADR 0027)`,

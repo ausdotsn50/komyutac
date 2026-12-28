@@ -63,6 +63,7 @@ const DraftSchema = z.strictObject({
       inbound: z.union([z.literal(0), z.literal(1)]),
       planLengthOneWay: z.literal(true).optional(),
       planDecides: z.literal(true).optional(),
+      terminalRoad: z.literal(true).optional(),
       shortStretches: z
         .array(
           z.strictObject({

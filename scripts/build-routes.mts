@@ -493,6 +493,7 @@ function guideRouteRecord(
     official_length_km: official,
     plan_length_one_way: oneWay,
     plan_decides: planDecides,
+    terminal_road: GUIDE_ROUTES[entry.lptrp_no]?.terminalRoad,
     street_sequence: streets,
     circuit_km: guideCircuitKm,
     fare_guides: routeGuides.map((each) => ({

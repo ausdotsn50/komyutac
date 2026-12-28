@@ -110,6 +110,9 @@ export const RouteSchema = z
     // The route plan decides when the fare guide's total is over the 2 km
     // limit (ADR 0032). A person names the route.
     plan_decides: z.literal(true).optional(),
+    // A road that the map has no name for joins the terminal to the first and
+    // last street of the route plan (ADR 0033). A person names the route.
+    terminal_road: z.literal(true).optional(),
     street_sequence: z.array(text).min(2),
     circuit_km: length.optional(),
     // One guide for each vehicle type, in the order they were entered. The

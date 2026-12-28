@@ -46,6 +46,13 @@ describe("routeFlags", () => {
     ]);
   });
 
+  it("names an unnamed road at the terminal (route 15, ADR 0033)", () => {
+    const withRoad = RouteSchema.parse({ ...route7, terminal_road: true });
+    expect(routeFlags(withRoad, undefined, [], [])).toContain(
+      "an unnamed road joins the terminal to the streets of the route plan (ADR 0033)",
+    );
+  });
+
   it("lists none of them when the route names none", () => {
     expect(routeFlags(RouteSchema.parse(route7), undefined, [], [])).toEqual([
       "the fare guide's 14 km and the route plan's 14.22 km are 0.22 km apart (within the 2 km limit)",

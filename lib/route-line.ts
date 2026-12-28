@@ -332,9 +332,28 @@ export function planLoopKm(
     : route.official_length_km;
 }
 
-/** The line's length compared with the closer of the two official lengths. */
+/**
+ * The fare guide's total with each named stretch at its km on the streets
+ * (ADR 0033): route 17's 20 km and a 1 km stretch that is 2 km on the road
+ * make 21 km. Only a route where the route plan decides uses it.
+ */
+function guideOnStreetsKm(
+  route: Pick<Route, "circuit_km" | "plan_decides" | "short_stretches">,
+): Km | undefined {
+  if (!route.plan_decides || route.circuit_km === undefined) return undefined;
+  if (route.short_stretches.length === 0) return undefined;
+  return toMetre(
+    route.short_stretches.reduce(
+      (total, { from_km, to_km, road_km }) =>
+        total + road_km - (to_km - from_km),
+      route.circuit_km as number,
+    ),
+  );
+}
+
+/** The line's length compared with the closest of its expected lengths. */
 export type LengthOffOfficial = {
-  source: "route plan" | "fare guide";
+  source: "route plan" | "fare guide" | "fare guide with its named stretches";
   officialKm: Km;
   /** How far apart they are, to the metre. */
   offKm: Km;
@@ -345,22 +364,36 @@ export type LengthOffOfficial = {
 /**
  * T10: how far a line's length is from the closer official length. The fare
  * guide's total is the circuit; a route without a guide has only the route
- * plan's length.
+ * plan's length. Where the route plan decides, the guide's total with its named
+ * stretches counts too (ADR 0033).
  */
 export function lengthOffOfficial(
   lengthKm: number,
   route: Pick<
     Route,
     "official_length_km" | "plan_length_one_way" | "circuit_km"
-  >,
+  > &
+    Partial<Pick<Route, "plan_decides" | "short_stretches">>,
 ): LengthOffOfficial {
-  const planKm = planLoopKm(route);
   const guideKm = route.circuit_km;
-  const closer =
-    guideKm !== undefined &&
-    Math.abs(lengthKm - guideKm) < Math.abs(lengthKm - planKm)
-      ? { source: "fare guide" as const, officialKm: km(guideKm) }
-      : { source: "route plan" as const, officialKm: km(planKm) };
+  const onStreetsKm = guideOnStreetsKm({ short_stretches: [], ...route });
+  type Expected = Pick<LengthOffOfficial, "source" | "officialKm">;
+  const expected: Expected[] = [
+    { source: "route plan", officialKm: km(planLoopKm(route)) },
+  ];
+  if (guideKm !== undefined) {
+    expected.push({ source: "fare guide", officialKm: km(guideKm) });
+  }
+  if (onStreetsKm !== undefined) {
+    expected.push({
+      source: "fare guide with its named stretches",
+      officialKm: onStreetsKm,
+    });
+  }
+  const offBy = (each: Expected) => Math.abs(lengthKm - each.officialKm);
+  const closer = expected.reduce((best, each) =>
+    offBy(each) < offBy(best) ? each : best,
+  );
   const difference = Math.abs(lengthKm - closer.officialKm);
   const overKm = kmOverLimit(difference, MAX_LENGTH_DIFFERENCE_KM);
   const compared = { ...closer, offKm: toMetre(difference) };
@@ -500,7 +533,8 @@ export function lineProblems(
     if (
       street.lptrp_name === null &&
       lengthKm > MAX_UNLISTED_KM &&
-      !(atAnEnd && isTerminalStreet(route, street.osm_name))
+      !(atAnEnd && isTerminalStreet(route, street.osm_name)) &&
+      !(atAnEnd && route.terminal_road && street.osm_name === "")
     ) {
       problems.push(
         `T8: ${Math.round(lengthKm * 1000)} m on ${street.osm_name || "an unnamed road"} from km ${street.from_km.toFixed(2)}, a street the LPTRP doesn't list`,

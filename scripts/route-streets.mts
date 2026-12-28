@@ -71,6 +71,21 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Justice Romualdez Street": [],
     "Rizal Avenue": [],
   },
+  6: {
+    // The map's name for the road from the Cabalawan Rotonda. To check by eye.
+    "Tacloban City-Babatngon Road": ["Tacloban-Babatngon Road"],
+    "Maharlika Highway": [],
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+    "Cong. Mate Avenue": ["Congressman Artemio Mate Avenue"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Anibong Road": [],
+  },
   7: {
     // OpenStreetMap names the whole road from Marasbaras to Real Street
     // "Tacloban-Baybay South Road"; the LPTRP calls this stretch Tabuan
@@ -152,6 +167,65 @@ export const STREETS: Readonly<Record<number, StreetNames>> = {
     "Justice Romualdez Street": [],
     "Rizal Avenue": [],
     "Avenida Veteranos": [],
+  },
+  11: {
+    // The map's name for the road from the Cabalawan Rotonda. To check by eye.
+    "Tacloban City-Babatngon Road": ["Tacloban-Babatngon Road"],
+    "Maharlika Highway": [],
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+    "Cong. Mate Avenue": ["Congressman Artemio Mate Avenue"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Anibong Road": [],
+  },
+  15: {
+    // The map's name for the road from the Cabalawan Rotonda. To check by eye.
+    "Tacloban City-Babatngon Road": ["Tacloban-Babatngon Road"],
+    "Maharlika Highway": [],
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+    "Cong. Mate Avenue": ["Congressman Artemio Mate Avenue"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Anibong Road": [],
+  },
+  16: {
+    // The map's name for the road from Maharlika Highway to Palanog. To check
+    // by eye.
+    "Sta. Fe-Tacloban Road": ["Tigbao-Santa Fe-San Miguel Road"],
+    "Maharlika Highway": [],
+    "Sergio Osmeña Avenue": ["President Sergio Osmeña Avenue"],
+    "Cong. Mate Avenue": ["Congressman Artemio Mate Avenue"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Anibong Road": [],
+  },
+  17: {
+    "Maharlika Highway": [],
+    // As on route 1.
+    "Naga-naga Highway": ["Naga-Naga Rotonda"],
+    "Anibong Road": [],
+    // As on route 8.
+    "Sabang Road": ["Mendiola Boulevard"],
+    "Avenida Veteranos": [],
+    "Real Street": [],
+    "Magsaysay Boulevard": [],
+    "Trece Martirez Street": [],
+    "Quezon Boulevard": [],
   },
   19: {
     // As on route 7.
