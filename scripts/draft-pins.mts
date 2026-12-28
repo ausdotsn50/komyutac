@@ -243,6 +243,10 @@ export const ROUTE_GUIDES: Record<
         position: [125.00087, 11.23593],
         note: "OpenStreetMap bus stop Ninoy Aquino Avenue/LNU Youngfield Campus",
       },
+      "MacDonald's Real": {
+        position: [125.004299, 11.238806],
+        note: "The maintainer's hand pin for route 11, on Real Street",
+      },
       // Route 3's drafts: the same places on the same roads.
       "Mother of Mercy Hospital": {
         position: [124.999561, 11.231147],
@@ -315,6 +319,10 @@ export const ROUTE_GUIDES: Record<
       "Seaoil Gas Station": {
         position: [124.960484, 11.277407],
         note: "OpenStreetMap Seaoil (way/1451323089) on Maharlika Highway",
+      },
+      "McDonald's Real": {
+        position: [125.004299, 11.238806],
+        note: "The maintainer's hand pin for route 11, on Real Street",
       },
       Diit: {
         position: [124.96635, 11.26303],

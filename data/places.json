@@ -457,18 +457,20 @@
     "name": "Mangonbangon River (Salazar St)",
     "names_seen": [],
     "coords": {
-      "lat": 11.239119,
-      "lng": 125.003876,
+      "lat": 11.238984,
+      "lng": 125.00185,
       "source": "draft"
     }
   },
   {
     "id": "mcdo-real",
     "name": "MacDonald's Real",
-    "names_seen": [],
+    "names_seen": [
+      "McDonald's Real"
+    ],
     "coords": {
-      "lat": 11.243017,
-      "lng": 125.005833,
+      "lat": 11.238796,
+      "lng": 125.004293,
       "source": "draft"
     }
   },
@@ -829,6 +831,136 @@
     }
   },
   {
+    "id": "tagpuro",
+    "name": "Tagpuro",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.344559,
+      "lng": 124.954913,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "new-hope-village",
+    "name": "New Hope Village",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.339271,
+      "lng": 124.949016,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "fuel-link-gas-station",
+    "name": "Fuel Link Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.330608,
+      "lng": 124.949346,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "gma",
+    "name": "GMA",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.322342,
+      "lng": 124.951841,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "balamban-liempo",
+    "name": "Balamban Liempo",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.314169,
+      "lng": 124.954763,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "san-juanico-spring-water",
+    "name": "San Juanico Spring Water",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.305952,
+      "lng": 124.957582,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "encarnacion-enterprises",
+    "name": "Encarnacion Enterprises",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.297321,
+      "lng": 124.957972,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "evrmc",
+    "name": "EVRMC",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.288928,
+      "lng": 124.958441,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "seaoil-gas-station",
+    "name": "Seaoil Gas Station",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.277342,
+      "lng": 124.960291,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "js-cocolumber",
+    "name": "JS Cocolumber",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.27023,
+      "lng": 124.963862,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "diit",
+    "name": "Diit",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.263006,
+      "lng": 124.966284,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "als-hardware",
+    "name": "ALS Hardware",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.254281,
+      "lng": 124.972695,
+      "source": "draft"
+    }
+  },
+  {
+    "id": "benloi",
+    "name": "Benloi",
+    "names_seen": [],
+    "coords": {
+      "lat": 11.247014,
+      "lng": 124.98122,
+      "source": "draft"
+    }
+  },
+  {
     "id": "melon-st",
     "name": "Melon St.",
     "names_seen": [],
@@ -1025,16 +1157,6 @@
     "coords": {
       "lat": 11.341098,
       "lng": 124.936656,
-      "source": "draft"
-    }
-  },
-  {
-    "id": "new-hope-village",
-    "name": "New Hope Village",
-    "names_seen": [],
-    "coords": {
-      "lat": 11.339159,
-      "lng": 124.948901,
       "source": "draft"
     }
   },

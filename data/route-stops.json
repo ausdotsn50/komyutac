@@ -1000,6 +1000,246 @@
     "matrix_plate": "HVP458"
   },
   {
+    "lptrp_no": 11,
+    "place_id": "tagpuro",
+    "chainage_km": 0,
+    "printed_direction": "inbound",
+    "printed_km": 0,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "new-hope-village",
+    "chainage_km": 1,
+    "printed_direction": "inbound",
+    "printed_km": 1,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "fuel-link-gas-station",
+    "chainage_km": 2,
+    "printed_direction": "inbound",
+    "printed_km": 2,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "gma",
+    "chainage_km": 3,
+    "printed_direction": "inbound",
+    "printed_km": 3,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "balamban-liempo",
+    "chainage_km": 4,
+    "printed_direction": "inbound",
+    "printed_km": 4,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "san-juanico-spring-water",
+    "chainage_km": 5,
+    "printed_direction": "inbound",
+    "printed_km": 5,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "encarnacion-enterprises",
+    "chainage_km": 6,
+    "printed_direction": "inbound",
+    "printed_km": 6,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "evrmc",
+    "chainage_km": 7,
+    "printed_direction": "inbound",
+    "printed_km": 7,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "seaoil-gas-station",
+    "chainage_km": 8,
+    "printed_direction": "inbound",
+    "printed_km": 8,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "js-cocolumber",
+    "chainage_km": 9,
+    "printed_direction": "inbound",
+    "printed_km": 9,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "diit",
+    "chainage_km": 10,
+    "printed_direction": "inbound",
+    "printed_km": 10,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "als-hardware",
+    "chainage_km": 11,
+    "printed_direction": "inbound",
+    "printed_km": 11,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "benloi",
+    "chainage_km": 12,
+    "printed_direction": "inbound",
+    "printed_km": 12,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "mcdo-real",
+    "chainage_km": 16,
+    "printed_direction": "inbound",
+    "printed_km": 16,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "savemore",
+    "chainage_km": 17.4,
+    "printed_direction": "outbound",
+    "printed_km": 0,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "tacloban-buddhist-temple",
+    "chainage_km": 18.4,
+    "printed_direction": "outbound",
+    "printed_km": 1,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "tacloban-city-mosque",
+    "chainage_km": 19.4,
+    "printed_direction": "outbound",
+    "printed_km": 2,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "rotunda",
+    "chainage_km": 20.4,
+    "printed_direction": "outbound",
+    "printed_km": 3,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "flying-v-gas-station",
+    "chainage_km": 21.4,
+    "printed_direction": "outbound",
+    "printed_km": 4,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "sos-childrens-village",
+    "chainage_km": 22.4,
+    "printed_direction": "outbound",
+    "printed_km": 5,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "villa-cesar-townhomes",
+    "chainage_km": 23.4,
+    "printed_direction": "outbound",
+    "printed_km": 6,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "moderna-hardware-warehouse",
+    "chainage_km": 24.4,
+    "printed_direction": "outbound",
+    "printed_km": 7,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "bagacay-elementary-school",
+    "chainage_km": 25.4,
+    "printed_direction": "outbound",
+    "printed_km": 8,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "san-juanico-bridge-junction",
+    "chainage_km": 26.4,
+    "printed_direction": "outbound",
+    "printed_km": 9,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "brgy-97-cabalawan-marker",
+    "chainage_km": 27.4,
+    "printed_direction": "outbound",
+    "printed_km": 10,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "villa-de-tacloban",
+    "chainage_km": 28.4,
+    "printed_direction": "outbound",
+    "printed_km": 11,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "st-francis-village-junction",
+    "chainage_km": 29.4,
+    "printed_direction": "outbound",
+    "printed_km": 12,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "north-hill-junction",
+    "chainage_km": 30.4,
+    "printed_direction": "outbound",
+    "printed_km": 13,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "north-kawayan-junction",
+    "chainage_km": 31.4,
+    "printed_direction": "outbound",
+    "printed_km": 14,
+    "matrix_plate": "084409"
+  },
+  {
+    "lptrp_no": 11,
+    "place_id": "new-hope-village",
+    "chainage_km": 32.4,
+    "printed_direction": "outbound",
+    "printed_km": 15,
+    "matrix_plate": "084409"
+  },
+  {
     "lptrp_no": 12,
     "place_id": "melon-st",
     "chainage_km": 0,

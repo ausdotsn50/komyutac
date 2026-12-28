@@ -227,6 +227,38 @@ export const FIVE_TRIPS: Record<number, FiveTrips> = {
       km: km(5.8),
     },
   ],
+  11: [
+    {
+      kind: "under 4 km",
+      from: "tagpuro",
+      to: "gma",
+      km: km(3),
+    },
+    {
+      kind: "over 4 km",
+      from: "evrmc",
+      to: "benloi",
+      km: km(5),
+    },
+    {
+      kind: "full trip to downtown",
+      from: "tagpuro",
+      to: "savemore",
+      km: km(17.4),
+    },
+    {
+      kind: "full trip back",
+      from: "savemore",
+      to: "tagpuro",
+      km: km(15.5),
+    },
+    {
+      kind: "through downtown",
+      from: "mcdo-real",
+      to: "tacloban-buddhist-temple",
+      km: km(2.4),
+    },
+  ],
   12: [
     {
       kind: "under 4 km",

@@ -193,6 +193,35 @@ export const GUIDE_ROUTES: Record<number, GuideRoute> = {
     // Julio Street" on the way back, as on route 12.
     sameRoads: [["Don Julio Street", "V&G Don Julio Street"]],
   },
+  // The route plan's 18.85 km is one way: decided on 2026-12-28, for
+  // acceptance testing (#96). Its 37.7 km and the guides' 32.9 km are 4.8 km
+  // apart. All three guides print the same landmarks and km. Their km 0 is
+  // Tagpuro, and the LPTRP's terminal is Villa Sofia (ADR 0035).
+  11: {
+    guides: [
+      { file: "traditional", page: 15 },
+      { file: "modern", page: 4 },
+      { file: "non-aircon-modern", page: 2 },
+    ],
+    inbound: 1,
+    planLengthOneWay: true,
+    planDecides: true,
+    terminalRoad: true,
+    // On the way in, the LPTRP takes Sergio Osmeña Avenue and Cong. Mate
+    // Avenue. JE Mondejar and the MV Eva Jocelyn Shrine are on Anibong Road,
+    // Torres Junction is on the part of Avenida Veteranos that it skips, and
+    // Unicity is not on its streets downtown.
+    leftOut: [13, 14, 15, 17],
+    shortStretches: [
+      { fromKm: 0, toKm: 7, roadKm: 6.7 },
+      { fromKm: 7, toKm: 10, roadKm: 3.06 },
+      { fromKm: 10, toKm: 16, roadKm: 7.38 },
+      { fromKm: 16, toKm: 17.4, roadKm: 2.67 },
+      { fromKm: 19.4, toKm: 21.4, roadKm: 2.04 },
+      // By Villa Sofia, 2.8 km there and back from Tagpuro.
+      { fromKm: 26.4, toKm: 32.9, roadKm: 9.2 },
+    ],
+  },
   // The route plan's 17.88 km is one way: decided on 2026-12-28, for
   // acceptance testing (#95). Both guides print the same landmarks and km.
   15: {
