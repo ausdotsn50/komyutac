@@ -514,6 +514,60 @@ export function shortStretchFlags(
   return stretchResults(route, line, stops, places).flags;
 }
 
+/** Whether the LPTRP lists a road by its lack of a name, as on route 18. */
+export const isUnnamedListing = (name: string) =>
+  /^\(unnamed road\b/i.test(name);
+
+/**
+ * Whether an unnamed piece of the line is the unnamed road that the LPTRP
+ * lists: it passes the position that a person gave for it (ADR 0036).
+ */
+function isUnnamedPlanRoad(
+  route: Route,
+  line: RouteLine,
+  street: RouteLine["properties"]["streets"][number],
+): boolean {
+  if (street.osm_name !== "") return false;
+  return route.passed_places.some((place) => {
+    if (!isUnnamedListing(place.name)) return false;
+    const nearest = kmAlongLine(line, place, street.from_km, street.to_km);
+    if (nearest === undefined) return false;
+    const [lng, lat] = pointAtKm(line, vertexKms(line), nearest);
+    const offKm = distanceKm(place, { lat, lng });
+    return kmOverLimit(offKm, MAX_PASSED_PLACE_KM) === undefined;
+  });
+}
+
+/**
+ * The LPTRP's names along the line, without each link of `MAX_UNLISTED_KM` or
+ * less on a listed street that is not the next one in the list: 50 m of Real
+ * Street joins Calanipawan Road and Esperas Avenue on route 18 (ADR 0036). A
+ * street that the LPTRP lists once is in the downtown loop, and always counts,
+ * so T9 still finds a loop run twice.
+ */
+function withoutLinks(
+  streets: RouteLine["properties"]["streets"],
+  listed: readonly string[],
+  route: Route,
+): string[] {
+  const names: string[] = [];
+  for (const { lptrp_name, from_km, to_km } of streets) {
+    if (lptrp_name === null) continue;
+    const name = roadNameOf(route, lptrp_name);
+    if (names.at(-1) === name) continue;
+    const inLoop = listed.indexOf(name) === listed.lastIndexOf(name);
+    if (
+      !inLoop &&
+      name !== listed[names.length] &&
+      to_km - from_km <= MAX_UNLISTED_KM
+    ) {
+      continue;
+    }
+    names.push(name);
+  }
+  return names;
+}
+
 /**
  * What's wrong with a route's line, one line per problem, each starting with
  * the test it fails. Empty when the line passes T8 to T11.
@@ -544,7 +598,8 @@ export function lineProblems(
       street.lptrp_name === null &&
       lengthKm > MAX_UNLISTED_KM &&
       !(atAnEnd && isTerminalStreet(route, street.osm_name)) &&
-      !(atAnEnd && route.terminal_road && street.osm_name === "")
+      !(atAnEnd && route.terminal_road && street.osm_name === "") &&
+      !isUnnamedPlanRoad(route, line, street)
     ) {
       problems.push(
         `T8: ${Math.round(lengthKm * 1000)} m on ${street.osm_name || "an unnamed road"} from km ${street.from_km.toFixed(2)}, a street the LPTRP doesn't list`,
@@ -558,12 +613,14 @@ export function lineProblems(
       ),
     );
   // A street that the line only touches at a point, such as the Naga-Naga
-  // Rotonda on route 17's way out, counts only where the LPTRP lists it.
+  // Rotonda on route 17's way out, counts only where the LPTRP lists it. So
+  // does a short link on a listed street, out of its turn (ADR 0036).
   const allOnLine = namesOf(streets);
+  const longer = streets.filter((street) => street.to_km > street.from_km);
   const onLine =
-    listOf(allOnLine) === listOf(listed)
-      ? allOnLine
-      : namesOf(streets.filter((street) => street.to_km > street.from_km));
+    [allOnLine, namesOf(longer), withoutLinks(longer, listed, route)].find(
+      (names) => listOf(names) === listOf(listed),
+    ) ?? namesOf(longer);
   if (listOf(onLine) !== listOf(listed)) {
     problems.push(
       `T8: the line runs ${listOf(onLine)}; the LPTRP lists ${listOf(listed)}`,

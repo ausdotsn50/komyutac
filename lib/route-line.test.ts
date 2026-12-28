@@ -366,6 +366,73 @@ describe("lineProblems with a place between the terminals", () => {
   });
 });
 
+// ADR 0036: route 18's plan lists a road that has no name, on the map or in the
+// plan, and its line uses a short piece of a street out of its turn.
+describe("lineProblems with an unnamed road of the plan and short links", () => {
+  const NAME = "(unnamed road towards Bliss Sagkahan)";
+  const withPiece =
+    (name: string, lng: number, kmLong: number, osm = "") =>
+    (raw: ReturnType<typeof completeDataset>) => {
+      const sequence = [...route7.street_sequence];
+      sequence.splice(3, 0, name, "Real Street");
+      raw.routes = [
+        {
+          ...route7,
+          street_sequence: sequence,
+          passed_places: [{ name, lat: 11.2303, lng }],
+        },
+      ];
+      const line = structuredClone(route7Line);
+      const streets = line.properties.streets;
+      const at = streets.findIndex((s) => s.lptrp_name === "Real Street");
+      const real = streets[at]!;
+      // The middle of the piece is the point of the line nearest to the place.
+      const middle = kmAlongLine(
+        parse().line,
+        { lat: 11.2303, lng: 125.0016 },
+        real.from_km,
+        real.to_km,
+      )!;
+      streets.splice(
+        at,
+        1,
+        { ...real, to_km: middle - kmLong / 2 },
+        {
+          lptrp_name: osm === "" ? null : osm,
+          osm_name: osm,
+          from_km: middle - kmLong / 2,
+          to_km: middle + kmLong / 2,
+        },
+        { ...real, from_km: middle + kmLong / 2 },
+      );
+      raw.lines["7.geojson"] = line;
+    };
+
+  it("allows an unnamed road over the limit at the position of the listing", () => {
+    expect(problemsWith(withPiece(NAME, 125.0016, 0.3))).toEqual([]);
+  });
+
+  it("still rejects an unnamed road by a place that has a name", () => {
+    expect(problemsWith(withPiece("Old Terminal", 125.0016, 0.3))).toEqual([
+      expect.stringMatching(/^T8: 300 m on an unnamed road/),
+    ]);
+  });
+
+  it("still rejects an unnamed road away from the position", () => {
+    expect(problemsWith(withPiece(NAME, 125.0036, 0.3))).toContainEqual(
+      expect.stringMatching(/^T8: 300 m on an unnamed road/),
+    );
+  });
+
+  it("leaves out a short link on a listed street, and rejects a longer one", () => {
+    const highway = "Tabuan National Highway";
+    expect(problemsWith(withPiece(NAME, 125.0016, 0.1, highway))).toEqual([]);
+    expect(
+      problemsWith(withPiece(NAME, 125.0016, 0.3, highway)),
+    ).toContainEqual(expect.stringMatching(/^T8: the line runs/));
+  });
+});
+
 describe("roadSequence", () => {
   it("keeps the terminals, maps each same road, drops a crossed listing and counts a road in a row once", () => {
     expect(

@@ -5,6 +5,7 @@
 // each crossed street (ADR 0027). `pnpm data:status` prints them.
 import { lengthDifference, MAX_GUIDE_PLAN_DIFFERENCE_KM } from "./completeness";
 import {
+  isUnnamedListing,
   kmOverLimit,
   planLoopKm,
   shortStretchFlags,
@@ -66,6 +67,12 @@ export function routeFlags(
     );
     flags.push(
       `an unnamed road joins the terminal to the streets of the route plan${lengths.length > 0 ? `, ${lengths.join(" and ")}` : ""} (ADR 0033)`,
+    );
+  }
+  for (const { name } of route.passed_places) {
+    if (!isUnnamedListing(name)) continue;
+    flags.push(
+      `the route plan lists "${name}": a person chose this road on the map (ADR 0036)`,
     );
   }
   for (const names of route.same_roads) {

@@ -15,7 +15,7 @@ These are the steps that every route follows, from the official documents to the
 
 Nobody changes a number in an official document to make a check pass. The reasons are in ADR 0017, ADR 0018, ADR 0021 and ADR 0022.
 
-If a person decides that the route plan is the document to follow for a route, ADR 0032 to ADR 0035 apply to that route only. The entry of the route in `GUIDE_ROUTES` names each exception, and `pnpm data:status` prints a flag for it. Each flag becomes a question in the final check.
+If a person decides that the route plan is the document to follow for a route, ADR 0032 to ADR 0036 apply to that route only. The entry of the route in `GUIDE_ROUTES` names each exception, and `pnpm data:status` prints a flag for it. Each flag becomes a question in the final check.
 
 ## The two stages
 

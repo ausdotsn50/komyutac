@@ -50,6 +50,7 @@ The limits that `pnpm data:status` checks (ADR 0021, ADR 0022, ADR 0026, ADR 002
 - A long stretch (ADR 0032) is the opposite: the streets of the route plan hold more km than the guide. Name it in the same `shortStretches` list, with a `roadKm` above the guide's km.
 - `planDecides: true` (ADR 0032) lets a route continue when its two lengths differ by more than 2 km. The difference is then a flag. Only a person names such a route, and T8 and T10 still apply.
 - `leftOut` (ADR 0034) lists the km along the loop of each guide stop that the route plan's road does not pass on that way. The route has no such stop, and `pnpm data:status` prints a flag for it.
+- A road that the route plan lists without a name (ADR 0036), as on route 18, takes its position in `PLACES`, under the name that the plan gives it. T8 then allows the unnamed piece of the line that passes within 50 m of it.
 - `terminalRoad: true` (ADR 0033) allows a road with no name on the map between the terminal and the first and last street of the route plan. `pnpm data:status` prints its length as a flag.
 - Where the route plan decides, T10 also takes the guide's total with each named stretch at its `roadKm` (ADR 0033).
 - A guide's way out starts where its way in ends. Where the way out starts earlier and passes that place later (route 3: Gomez St Junction, then Savemore at its km 1), it starts that many km before, so the shared km count once (ADR 0028). The route builder, the pin drafts and the fare check share `outboundStartKm` in `scripts/guide-loop.mts`.
